@@ -1,0 +1,51 @@
+{
+  "version": 2,
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T10:08:37.344Z",
+  "timezone": "UTC",
+  "status": "partial",
+  "searchWindow": {
+    "start": "2026-11-17",
+    "end": "2026-11-30"
+  },
+  "sources": [
+    {
+      "name": "bioRxiv",
+      "status": "ok",
+      "records": 522
+    },
+    {
+      "name": "Europe PMC",
+      "status": "unavailable",
+      "records": 0,
+      "error": "The operation was aborted due to timeout"
+    }
+  ],
+  "selection": "All newly discovered matching records in this collection; no fixed paper-count quota.",
+  "papers": [
+    {
+      "id": "doi:10.1101/2024.10.24.619799",
+      "title": "Single-cell profiling of the lung immune cells of diabetes-tuberculosis comorbidity reveals reduced type-II interferon and elevated Th17 responses.",
+      "authors": "Chaudhary, S.; Sravya, M.; Pahwa, F.; V, S.; Singh, P.; Chaturvedi, S.; Mohanty, D.; Dash, D.; Nanda, R.",
+      "abstract": "Understanding the perturbed lung immune cells distribution and its functionality in tuberculosis (TB) is well documented; however, limited reports have covered their disruption, if any, in diabetes-tuberculosis (DM-TB) comorbid conditions. Here, we employed single-cell RNA-seq to investigate the molecular mechanisms that govern the heterogeneity in host immune response in DM-TB comorbid conditions. Diabetes is associated with chronic hyperinflammation and reduced lung-infiltrating immune cells, which delays the immune response to Mycobacterial infection. scRNA-seq of lung CD3 and CD11c cells revealed compromised adaptive and innate immunity, with decreased Th1 and M1 macrophage populations in DM-TB mice. A dampened immune response, marked by increased IL-16 signaling and reduced TNF and IFN-II responses, was observed in DM-TB. This study highlights chronic inflammation, hyperglycemia, and dyslipidemia associated with diabetes impairing anti-TB immunity. Selective inhibition of aberrant IL-16 secretion and Th17 cell activation might provide strategies for better managing DM-TB comorbidity.",
+      "date": "2026-11-29",
+      "dateLabel": "Posted / revised",
+      "doi": "10.1101/2024.10.24.619799",
+      "url": "https://doi.org/10.1101/2024.10.24.619799",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "4",
+      "license": "cc_by_nc_nd",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/11/29/2024.10.24.619799.source.xml",
+      "categories": [
+        "Single-cell immunology"
+      ],
+      "relevanceScore": 10,
+      "firstSeen": "2026-11-30"
+    }
+  ]
+}
