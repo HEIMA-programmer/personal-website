@@ -1,0 +1,150 @@
+{
+  "version": 2,
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T15:33:02.817Z",
+  "timezone": "UTC",
+  "status": "partial",
+  "searchWindow": {
+    "start": "2026-11-27",
+    "end": "2026-12-10"
+  },
+  "sources": [
+    {
+      "name": "bioRxiv",
+      "status": "ok",
+      "records": 615
+    },
+    {
+      "name": "Europe PMC",
+      "status": "unavailable",
+      "records": 0,
+      "error": "HTTP 503"
+    }
+  ],
+  "selection": "All newly discovered matching records in this collection; no fixed paper-count quota.",
+  "papers": [
+    {
+      "id": "doi:10.64898/2026.12.06.771777",
+      "title": "Accounting for memory crowding prioritizes antigen-driven T-cell clones from single repertoire snapshots",
+      "authors": "Asiaee, A.; Bombina, P.; Coombes, K. R.",
+      "abstract": "After vaccination or infection, a single blood draw cannot easily reveal which T-cell clones just expanded, because lifelong viral exposures fill top ranks with persistent memory clones. Across 560 healthy repertoires from 485 donors, dominant-clone concentration rises with age and is 3.25-fold higher in cytomegalovirus-seropositive than seronegative donors, adjusting for age, sex, and depth. Newly expanding responders instead occupy intermediate clone sizes. We built DecrowdTCR, a single-sample Bayesian ranker combining each donor's clone-size tail crowding with excess within-sample receptor clustering above healthy blood. In young yellow-fever vaccinees, it lifts verified responders among the top 25 clones from 26.7% by abundance to 58.0%. Frozen and applied across 64 external SARS-CoV-2 patients (1,600 top-25 slots), it recovers 206 top-25 hits versus 122 for abundance and 183 for a constant-tail control. Provided bulk sequencing is deep enough to capture receptor clusters, single-draw screens should adjust for memory crowding rather than clone size alone.",
+      "date": "2026-12-09",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.12.06.771777",
+      "url": "https://doi.org/10.64898/2026.12.06.771777",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "1",
+      "license": "cc_by",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/09/2026.12.06.771777.source.xml",
+      "categories": [
+        "Repertoire & clonal dynamics"
+      ],
+      "relevanceScore": 12,
+      "firstSeen": "2026-12-10"
+    },
+    {
+      "id": "doi:10.64898/2026.06.23.733927",
+      "title": "DNA-barcode labelled MHCII multimers for detection of antigen-specific CD4 T cells across large libraries of epitopes",
+      "authors": "Basavaraju, Y.; Dijkstra, S.; Tamhane, T.; Skadborg, S. K.; Nos, G.; Lu, L.; Kwok, W. W.; Stern, L. J.; Lauer, G. M.; Hadrup, S. R.",
+      "abstract": "CD4 T cells play a central role in the host response to infection, but methods for broad-scale detection of antigen-specific CD4 T cells are lacking due to high HLA diversity, low binding affinities and low frequencies of ex vivo antigen-specific CD4 T cells compared to antigen-specific CD8 T cells, together with challenges in production and peptide exchange of MHCII monomers. Here we multimerized peptide-loaded MHCII (pMHCII) proteins on a barcode- and fluorophore-labelled dextran backbone, and loaded 150 peptides derived from human cytomegalo virus (CMV), Epstein barr virus (EBV), Influenza (Flu), SARS CoV 1/2 and Hepatitis B virus (HBV), and Hepatitis C virus (HCV) onto HLA-DRB1*01:01 and DRB1*04:01 to screen for CD4 T cell recognition in peripheral blood mononuclear cells (PBMC). In 16 participants with HCV infection, the method detected ex vivo frequencies as low as 0.004% of CD4 T cells and identified 12 distinct HCV epitopes, 9 previously not used in such assays. This method was compatible with single-cell RNA sequencing, linking specificity to phenotype and retrieving TCR clonotype. This platform enables large-scale MHCII epitope discovery and deep profiling of CD4 T cell responses.",
+      "date": "2026-12-09",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.06.23.733927",
+      "url": "https://doi.org/10.64898/2026.06.23.733927",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "2",
+      "license": "cc_by",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/09/2026.06.23.733927.source.xml",
+      "categories": [
+        "Repertoire & clonal dynamics",
+        "Single-cell immunology",
+        "Antigen & receptor prediction"
+      ],
+      "relevanceScore": 11,
+      "firstSeen": "2026-12-10"
+    },
+    {
+      "id": "doi:10.64898/2026.12.07.771909",
+      "title": "Integrated single-cell and bulk transcriptomic analysis identifies a UPS-stratified cell-derived prognostic signature for triple-negative breast cancer",
+      "authors": "Kar, S. S.; Kumar, R.",
+      "abstract": "Triple-negative breast cancer (TNBC) carries a poor prognosis, and its tumor cells depend heavily on the ubiquitin-proteasome system (UPS) to survive. Prognostic signatures based on the UPS have been derived from bulk tumors, mainly on the basis of predefined UPS genes; therefore, they reflect the average of malignant and nonmalignant cells. In this study, using single-cell data, we defined malignant epithelial cells through inferred copy number changes, scored their UPS activity (AUCell), and stratified them according to their median value (UPS-high versus UPS-low). We selected genes that were differentially expressed between these two groups and were associated with survival. These genes were applied to 117 combinations of machine learning models, and a six-gene (i.e., KRT16, ASPHD1, EXOSC4, PUF60, RARRES1, HELLS) UPS-stratified cell-derived prognostic signature was developed. This signature stratified overall survival in the TCGA training cohort and gse58812 and gse96058 validation cohorts independently of age and stage. Applied to tumor epithelium from a spatial cohort, it stratified patients based on survival outcomes (AUC 0.70). High-risk tumors were enriched for ribosome biogenesis, OXPHOS, and MYC target programs, showed decreased interferon and cytotoxic signaling, and exhibited generally low predicted drug sensitivity, except for PI3K/mTOR and growth factor receptor inhibitors. UPS-high cells transmitted stronger MIF-CD74 and weaker MHC-II signals to the microenvironment. UCPS links expression differences between UPS-High and UPS-Low malignant cells to prognosis in TNBC, and is available as a web-based risk calculator (https://project.iith.ac.in/cgntlab/TNBC_risk_calculator/).",
+      "date": "2026-12-09",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.12.07.771909",
+      "url": "https://doi.org/10.64898/2026.12.07.771909",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "1",
+      "license": "cc_by_nc",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/09/2026.12.07.771909.source.xml",
+      "categories": [
+        "Single-cell immunology",
+        "Antigen & receptor prediction"
+      ],
+      "relevanceScore": 7,
+      "firstSeen": "2026-12-10"
+    },
+    {
+      "id": "doi:10.64898/2026.07.01.735930",
+      "title": "IFNγ regulation of iron metabolism and lipid peroxidation, recapitulated by synergistic small-molecule targeting, prevents IFN-I-driven macrophage susceptibility to Mycobacterium tuberculosis",
+      "authors": "Araveti, P. B.; Yabaji, S. M.; Arifin, M. Z.; Lata, S.; Alekseyev, Y. O.; Gimelbrant, A. A.; Bishai, W. R.; Zhernovkov, V.; Rukhlenko, O. S.; Kholodenko, B. N.; Kramnik, I.",
+      "abstract": "Type I interferons (IFN-I) and IFN{gamma} exert divergent effects during tuberculosis, but the mechanisms that determine whether macrophage activation promotes host defense or inflammatory pathology remain incompletely understood. Here, we dissect the interplay between IFN-I and IFN{gamma} in macrophage activation using genetically susceptible B6.Sst1S macrophages. We show that, during tumor necrosis factor (TNF) stimulation, susceptible macrophages enter a persistent pathological activation state (pPAS) characterized by sustained lipid peroxidation and super-induction of IFN-I responses. This pathological state is maintained by autocrine IFN-I signaling. In contrast, IFN{gamma} priming prevents pPAS development by enhancing macrophage resilience to oxidative stress, in part through regulation of iron metabolism and induction of ferritin expression. Computational cell state transition assessment and regulation (cSTAR) analysis identified pathways and small molecules predicted to promote the transition of susceptible macrophages toward an IFN{gamma}-induced, Mtb-resistant state. Consistent with these predictions, the CDK4/6 inhibitor trilaciclib reduced lipid peroxidation by regulating iron metabolism, whereas retinoic acid signaling enhanced GPX4 expression and lipid biosynthesis programs. Combined CDK4/6 inhibition and retinoic acid receptor activation efficiently prevented the pathological activation state. Together, these findings delineate a mechanism of IFN-I/IFN{gamma} crosstalk during macrophage activation and identify potential pharmacologic strategies to prevent the lipid peroxidation- and IFN-I-sustained cycle of pathological macrophage activation.",
+      "date": "2026-12-09",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.07.01.735930",
+      "url": "https://doi.org/10.64898/2026.07.01.735930",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "2",
+      "license": "cc_by_nc",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/09/2026.07.01.735930.source.xml",
+      "categories": [
+        "Systems immunology"
+      ],
+      "relevanceScore": 5,
+      "firstSeen": "2026-12-10"
+    },
+    {
+      "id": "doi:10.64898/2026.08.09.743793",
+      "title": "What Makes a Good Vaccine Antigen Target? Defining Key Features and Predicting Candidates in the Staphylococcus aureus Proteome",
+      "authors": "Prasetyo, N. K.; Langley, R. J.; Radcliff, F. J.; Gardner, P. P.",
+      "abstract": "The rapid advancement of computational methods is transforming vaccine development by enabling faster, data-driven identification of promising antigens. In this study, we applied an in-silico pipeline to assess 87 sequence, structure, localisation, and immunology-derived features across 3,054 bacterial proteins and determine which most effectively discriminate antigens from non-antigens in bacteria. Using these insights, we identified bacterial proteins with high potential as vaccine antigens using a random forest model with a ROC-AUC score of 0.92. Applied to Staphylococcus aureus, this approach computationally prioritized candidate antigens isdB, efeB, sspP, the exotoxin (A0A166JT38), potD, and uncharacterized proteins with promising antigenicity profile. Furthermore, we highlight SSLs, nutrient acquisition factors, and cell wall-associated enzymes as proteins with high antigen potential. While these findings demonstrate the potential of bioinformatics-guided antigen discovery, experimental validation remains essential. This work underscores the growing role of integrated computational and machine-learning approaches in accelerating next-generation vaccine design.",
+      "date": "2026-12-09",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.08.09.743793",
+      "url": "https://doi.org/10.64898/2026.08.09.743793",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "2",
+      "license": "cc_by",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/09/2026.08.09.743793.source.xml",
+      "categories": [
+        "Systems immunology"
+      ],
+      "relevanceScore": 5,
+      "firstSeen": "2026-12-10"
+    }
+  ]
+}
