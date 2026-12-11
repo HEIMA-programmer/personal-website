@@ -1,0 +1,198 @@
+{
+  "version": 2,
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T16:38:43.125Z",
+  "timezone": "UTC",
+  "status": "partial",
+  "searchWindow": {
+    "start": "2026-11-27",
+    "end": "2026-12-11"
+  },
+  "sources": [
+    {
+      "name": "bioRxiv",
+      "status": "ok",
+      "records": 675
+    },
+    {
+      "name": "Europe PMC",
+      "status": "unavailable",
+      "records": 0,
+      "error": "The operation was aborted due to timeout"
+    }
+  ],
+  "selection": "All newly discovered matching records in this collection; no fixed paper-count quota.",
+  "papers": [
+    {
+      "id": "doi:10.64898/2026.12.09.772597",
+      "title": "Intermediate monocytes show increased size variability after ex vivo LPS exposure in human blood",
+      "authors": "Pantham, S.; Supple, M. D.; Karabacak, N. M.; Goverman, J.; Irimia, D.; Yarmush, M.; Nazemidashtarjandi, S.",
+      "abstract": "Circulating monocytes comprise functionally distinct subsets that undergo rapid morphologic and transcriptional remodeling during systemic inflammation, but the subset responsible for cell-size heterogeneity and its cellular basis remains unknown. Here, we tested whether endotoxin-induced size heterogeneity originates from a specific monocyte subset. To do so, we left healthy-donor whole blood untreated or exposed for 4 h to lipopolysaccharide (LPS), resolvin D2 (RvD2), or LPS in the presence of RvD2. We integrated analyzer-derived MDW measurements, subset-resolved flow cytometry, and single-cell RNA sequencing of CD14 monocytes. We observed that LPS increased MDW, whereas immediate RvD2 cotreatment attenuated this response. Flow cytometry localized the LPS-associated increase in forward-scatter height variability to intermediate monocytes, with no change in classical monocytes. Treatment-by-subset analysis showed that the LPS response was largely shared across subsets, with IDO1, TNIP3, EBI3, IL12B, and SLAMF7 increased and NGFR, HSPA4L, and HBEGF decreased in all three, and no gene restricted to a single subset. Gene-set enrichment linked LPS-treated intermediate monocytes to bacterial and viral responses, cytokine signaling, inflammation, leukocyte activation, and migration. RvD2 cotreatment attenuated the morphologic response, returned most LPS-regulated genes toward untreated levels (less completely in intermediate monocytes), and redistributed immune and metabolic and mitochondrial programs, providing a subset-resolved framework for understanding MDW and nominating candidate genes, including the ion channels KCNJ2 and P2RX4, for functional validation.",
+      "date": "2026-12-11",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.12.09.772597",
+      "url": "https://doi.org/10.64898/2026.12.09.772597",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "1",
+      "license": "cc_no",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/11/2026.12.09.772597.source.xml",
+      "categories": [
+        "Single-cell immunology"
+      ],
+      "relevanceScore": 7,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "doi:10.64898/2026.12.09.772087",
+      "title": "LeukoFlux: Zero-Shot Perturbation Modeling for Drug Sensitivity and CAR-T Priming in AML",
+      "authors": "Bayindir, Y.",
+      "abstract": "Acute myeloid leukemia (AML) exhibits extensive genetic heterogeneity and frequent relapse driven by variable cell-surface antigen density, limiting the durability of chimeric antigen receptor T-cell (CAR-T) and antibody-drug conjugate (ADC) therapies. Although single-cell perturbation foundation models capture gene-regulatory responses in immortalized cell lines, their zero-shot transferability to primary patient transcriptomes and rational immunotherapy priming remains largely unestablished. We present LeukoFlux, a zero-shot computational framework built on the autoregressive transcriptional foundation model CellGemma-E4B and a log(1 + CP10K)-calibrated continuous expression decoder. We first benchmarked transcriptional residual prediction across a two-tier single-cell Perturb-seq hierarchy, establishing both in-lineage myeloid accuracy in K562 cells and cross-lineage generalization to pluripotent H1 human embryonic stem cells. Projecting this framework zero-shot onto primary patient RNA-seq profiles from the BeatAML 2.0 cohort (n = 707), predicted leukemic signature reversal stratified ex vivo drug sensitivity (AUC) across clinically active agents, including venetoclax (r = -0.49, p = 0.030, sharpening to r = -0.72 in NPM1-mutant blasts) and sorafenib (r = -0.37; pooled standardized r = -0.42, p = 0.0042), while maintaining null calibration on the inactive AML control palbociclib (r = 0.03, p = 0.90). Finally, we screened 233 FDA-approved oncology and epigenetic compounds across five quantile-calibrated myeloid contexts (K562, bulk BeatAML reference, TP53-mutant, FLT3-ITD, and NPM1-mutant; 1,165 simulations) to identify selective inducers of CD33, IL3RA (CD123), CLEC12A, and FLT3 penalized against housekeeping perturbation and acute cytotoxicity. LeukoFlux prioritized low-toxicity immune-priming BTK inhibitors (tirabrutinib, ibrutinib), the pan-HDAC inhibitor belinostat, and genotype-selective antigen inducers including rucaparib (IL3RA log2FC = +0.022) and trifarotene, with preranked gene set enrichment confirming robust activation of chemokine and interferon-gamma signaling pathways across sensitivity cutoffs (FDR < 0.05).",
+      "date": "2026-12-11",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.12.09.772087",
+      "url": "https://doi.org/10.64898/2026.12.09.772087",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "1",
+      "license": "cc_by",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/11/2026.12.09.772087.source.xml",
+      "categories": [
+        "Single-cell immunology",
+        "Immunotherapy"
+      ],
+      "relevanceScore": 4,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "doi:10.64898/2026.12.08.771982",
+      "title": "A history of infectious mononucleosis shapes a distinct EBV-specific antibody profile and co-recognition of human peptides that share sequence homology",
+      "authors": "Ganta, K. K.; McManus, M.; Chandramouli, S.; Paris, R.; Yalcin, D.; McNamara, R. P.; Luzuriaga, K.",
+      "abstract": "Epstein-Barr virus (EBV) infection, and in particular symptomatic primary infection (infectious mononucleosis; IM), are associated with increased subsequent risk of autoimmune diseases. Molecular mimicry has been proposed as a contributing mechanism based on the detection of antibodies cross-reactive to EBV and human proteins that share sequence homology. We used VirScan and human peptidome phage immunoprecipitation sequencing (PhIP-seq) to simultaneously examine antibody responses to 2,263 EBV-derived peptides and 259,345 human-derived peptides in plasma samples from individuals with IM (Acute IM and 1 year post IM; n=67), EBV-seropositive individuals with (n=20) or without (n=30) a prior history of IM, and EBV-seronegative controls (n=10). In acute IM, antibody responses primarily focused on lytic and structural EBV antigens. By one year, the strongest longitudinal increases were concentrated among latent antigens, including EBNA1 (aa 393-448), EBNA1 (aa 589-641), and EBNA4 (aa 1-56). Two peptides remained significant after correction for multiple testing, both from EBNA1: EBNA1 (aa 393-448 [AG876], q = 0.002) and EBNA1 (aa 589-641 [AG876], q = 0.050). Antibody profiles one year post-IM did not differ significantly from those of seropositive individuals with a history of IM. Antibody responses in EBV seropositive individuals without a history of IM were less broad and focused on different antigens than those in EBV seropositive individuals with a prior history of IM. Co-recognition of EBV and human peptides sharing sequence homology was detected at one year following IM and in EBV seropositive individuals, particularly those with a history of IM. Several of the co-recognized peptides have been previously reported as targets of antibody responses in individuals with multiple sclerosis and other autoimmune disorders. In summary, we demonstrate the evolution of EBV-specific antibody responses following IM. A broader EBV epitope-specific antibody repertoire was detected following IM than that observed in individuals who have not experienced IM. This included antibody co-recognition of EBV and human peptides that share sequence homology and that have been previously implicated in autoimmune diseases, including multiple sclerosis and primary sclerosing cholangitis.",
+      "date": "2026-12-10",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.12.08.771982",
+      "url": "https://doi.org/10.64898/2026.12.08.771982",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "1",
+      "license": "cc_by_nc_nd",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/10/2026.12.08.771982.source.xml",
+      "categories": [
+        "Repertoire & clonal dynamics",
+        "Antigen & receptor prediction"
+      ],
+      "relevanceScore": 11,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "doi:10.64898/2026.08.16.745116",
+      "title": "AFilter: Improved Antibody Epitope Prediction by Machine Learning-Optimized Interface Energy Filtering of AlphaFold3-Predicted Complex",
+      "authors": "Liu, X.; Gong, P.; Liu, C.; Church, G.; Wang, Y. Y.",
+      "abstract": "AlphaFold3 (AF3) predicts protein-complex structures from sequence with near-experimental accuracy on many targets, substantially lowering the cost of mechanistic and therapeutic discovery. However, application to antibody epitope prediction is hampered by an approximately 63% failure rate. Comparing successful and failed AF3 predictions across antibody-antigen and nanobody-antigen complexes, we found that failed predictions share a distinctive energetic signature: distorted CDR-loop geometries and elevated van der Waals repulsion at the interface. Building upon these observations, we developed a machine learning-based interface energy filtering framework, designated AFilter, capable of eliminating over 90% of erroneous predictions while retaining approximately 90% of true positives on held-out validation data and 80-82% on an independent test set of complexes determined after the training-data cutoff. Because AFilter scores the structure itself rather than a predictor's confidence in its own sample, the criterion applies to coordinates of any origin: a variant of AFilter trained only on AF3 predictions, having never seen an experimental structure, accepted 93-95% of held-out crystal structures while rejecting roughly 78% of incorrectly docked AF3 poses, whereas AF3's ipTM accepted only 60% of those same crystal structures. On the validation set AFilter retained 97.1% of correctly docked nanobody-antigen and 92.5% of antibody-antigen conformations, against 69.8% and 63.1% for ipTM at its conventional 0.8 cutoff, at false positive rates of 1.4% and 7.5% versus 4.3% and 4.2%. In a like-for-like comparison restricted to AF3 predictions, with PDB entries held out of training, the two are of comparable discriminative power, so the advantage lies in recall and in portability across structure sources rather than in raw ranking. When applied to NeuroMab antibodies of unknown structure, AFilter prioritized high-confidence epitope predictions that AF3 sampling alone could not reliably surface. As a lightweight post-hoc filter (<5% computational overhead) that requires no re-docking, AFilter is directly compatible with existing AF3 prediction pipelines and, in principle, transferable to other diffusion-based complex predictors, providing a practical quality-assurance layer for antibody epitope mapping in early-stage drug discovery.",
+      "date": "2026-12-10",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.08.16.745116",
+      "url": "https://doi.org/10.64898/2026.08.16.745116",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "2",
+      "license": "cc_by_nc_nd",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/10/2026.08.16.745116.source.xml",
+      "categories": [
+        "Antigen & receptor prediction"
+      ],
+      "relevanceScore": 8,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "doi:10.64898/2026.12.09.772602",
+      "title": "Shared and unique type I IFN responses across organs and single cells in mice",
+      "authors": "Ortiz, M. E.; Wells, A. I.; Caballero Van Dyke, M. C.; Schoggins, J. W.",
+      "abstract": "Type I Interferons (IFNs) induce a transcriptional response that promotes antiviral, antiproliferative, and adaptive immune responses. IFN-induced gene repertoires have been examined in numerous cell types and species. However, comparative assessment of IFN responses across and within the major organs of a living animal is lacking. Here, we profile systemic IFN responses across 80 samples, including bulk RNA-seq of 68 samples from 10 mouse organs and scRNA-seq of over 108,000 cells from 12 liver and lung samples. IFN induced a shared core transcriptional program across organs, but the breadth, magni-tude, and coordination of gene induction varied, with heart and liver contributing disproportionately to cross-organ differences. In the liver, scRNA-seq revealed variation in IFN responses among individual hepatocytes. However, the coordinated response to IFN was broadly similar across hepatic lobule zones, and no individual genes differed in their induction between zones. Lung scRNA-seq revealed broad varia-tion in IFN responses across 24 cell types, with fewer than 100 to more than 1,000 genes induced per population. Five alveolus-associated cell types exhibited strongly correlated core IFN gene programs but substantial differences in the magnitude of induction of individual genes. Collectively, these data provide an in vivo atlas of shared and unique responses to IFNs across diverse organs and cell types.",
+      "date": "2026-12-10",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.12.09.772602",
+      "url": "https://doi.org/10.64898/2026.12.09.772602",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "1",
+      "license": "cc_by",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/10/2026.12.09.772602.source.xml",
+      "categories": [
+        "Repertoire & clonal dynamics",
+        "Single-cell immunology"
+      ],
+      "relevanceScore": 8,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "doi:10.64898/2026.12.08.772438",
+      "title": "Mapping Extracellular Vesicle Communication Across Human Single-Cell Atlases with EVChat",
+      "authors": "Asiaee, A.; Long, J. P.; Pua, H. H.",
+      "abstract": "Identifying the cellular targets of extracellular vesicles (EVs) is essential to understanding their effects in health and disease, yet general tools to predict signaling from measured EV proteomes are lacking. We developed EVChat to compute ligand-receptor compatibility scores (Z) between EV proteomes and 656 healthy human and 47 lung-tumor cell types from CELLxGENE using CellChatDB. Because EVs are acellular, EVChat separately evaluates EV ligand signaling to recipient receptors and EV receptor docking onto recipient ligands. Replacing whole-cell lysates with paired EV proteomes altered predicted targets across 73% of healthy cell types in bladder cancer (478/656, 5% FDR). Relative to parent cells, bladder EVs shifted toward endothelial (+6.2 replicate SD) and epithelial (+6.0 SD) cells and away from T and NK cells (-8.4 SD). Full-panel rankings correlated across carcinomas (rho = 0.77), although colorectal T/NK direction reversed on 27 shared pairs; bladder shifts persisted after depth matching and membrane restriction, and curated pairings exceeded shuffled pairings in discovery count. After controlling for bovine serum carryover, proteome depth, and EV marker enrichment, solid-tumor EVs favored macrophages over endothelium relative to non-tumor EVs (Delta Z = +2.75, p = 2.1 x 10^-5). Conversely, primary human T-cell EVs predicted dendritic-cell docking that rose after activation (Delta Z = +7.21, attenuated by depth adjustment). EVChat provides an open-source framework to prioritize EV targets and receptors across proteomics datasets.",
+      "date": "2026-12-10",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.12.08.772438",
+      "url": "https://doi.org/10.64898/2026.12.08.772438",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "1",
+      "license": "cc_by",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/10/2026.12.08.772438.source.xml",
+      "categories": [
+        "Single-cell immunology"
+      ],
+      "relevanceScore": 7,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "doi:10.64898/2026.12.09.772267",
+      "title": "Introducing Multi-Task Adaptations for Tabular Foundation Models to Predict HIV Resistance to Broadly Neutralizing Antibodies",
+      "authors": "Hellmig, J.; Bieber, J.; Behling, D.; Kreuer, J.; Bizu, S.; Pfeifer, N.",
+      "abstract": "Motivation: Broadly neutralizing antibodies (bNAbs) are promising agents for the treatment and prevention of HIV infection. Therefore, predicting whether a given bNAb neutralizes a particular viral strain is valuable for personalized treatment recommendations. Neutralization measurements are expensive and time consuming, and there are insufficient samples to train machine learning models with high accuracy for individual antibodies. Sharing information across related antibodies through multi-task learning could improve model performance. Results: We present a multi-task extension of the tabular foundation model TabPFN-2.5 that injects bNAb similarity as a bias into the model's sample attention. Restricting shared training data to antibodies of the same epitope-binding class and adding a statistics-derived Jaccard-similarity bias both improve performance. Our model outperforms the GNL method on 29 of the 30 and the ENS (LBUM) method on 22 of 33 bnABs. We further show that the model predicts neutralization for bNAbs unseen during training with only small losses in performance. Availability and Implementation: https://github.com/JuHe0311/MT-TabPFN HIV-bNAb-neutralization.git",
+      "date": "2026-12-10",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.12.09.772267",
+      "url": "https://doi.org/10.64898/2026.12.09.772267",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "1",
+      "license": "cc_by_nc",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/10/2026.12.09.772267.source.xml",
+      "categories": [
+        "Antigen & receptor prediction"
+      ],
+      "relevanceScore": 5,
+      "firstSeen": "2026-12-11"
+    }
+  ]
+}
