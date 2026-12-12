@@ -1,19 +1,19 @@
 {
   "version": 2,
   "coverageStart": "2026-10-01",
-  "updatedThrough": "2026-12-11",
-  "generatedAt": "2026-12-11T16:38:43.040Z",
+  "updatedThrough": "2026-12-12",
+  "generatedAt": "2026-12-12T15:47:43.103Z",
   "timezone": "UTC",
   "status": "partial",
   "searchWindow": {
     "start": "2026-11-27",
-    "end": "2026-12-11"
+    "end": "2026-12-12"
   },
   "sources": [
     {
       "name": "bioRxiv",
       "status": "ok",
-      "records": 675
+      "records": 694
     },
     {
       "name": "Europe PMC",
@@ -24,6 +24,31 @@
   ],
   "selection": "All retrieved papers with computational methods and a substantive immunology focus: immune terminology in the title, receptor-specific evidence, or multiple immune concepts or sentences in the abstract. Automatic topical relevance, not scientific-quality scoring. Dates are publication or preprint posting/revision dates, not historical website editions.",
   "papers": [
+    {
+      "id": "doi:10.64898/2026.12.09.772501",
+      "title": "Single-cell perturbation and outcome prediction in CAR-T therapy with CAR-CellGemma",
+      "authors": "Ling, R.; Zhang, C.; Zhou, G.; Xiong, G.; Li, K.; Chen, D.; Chen, M.; Zhou, R.",
+      "abstract": "Chimeric antigen receptor T-cell (CAR-T) therapy induces durable remissions in hematologic malignancies and refractory autoimmune diseases, yet clinical efficacy remains constrained by T-cell exhaustion, variable co-stimulatory signaling, and immunosuppressive tumor microenvironments. Here, we harmonize 49 human single-cell RNA sequencing cohorts comprising 5,553,113 quality-controlled cells, 546 patients or donors, and 19,662 paired transitions across 20,273 genes to train CAR-CellGemma, a language-conditioned continuous perturbation model built on a low-rank adapted CellGemma-E4B backbone and bounded feature-wise linear modulation (FiLM). CAR-CellGemma predicts whole-transcriptome perturbation residuals in a single forward pass. Across held-out benchmarks, it surpasses linear, graph, and single-cell foundation-model baselines on unseen genetic perturbations and generalizes across six external clinical centers. Removing the language backbone degrades six-module CAR pathway concordance sixfold (+0.301 versus +0.050). Applied zero-shot to a blind clinical lymphoma infusion product, an in silico screen of 36 edits and CAR constructs recovers validated epigenetic and checkpoint enhancers of stemness (SUV39H1, DNMT3A, PDCD1, TCF7, ID3, NR4A1) over T-cell receptor and effector knockout controls (8/8 controls negative; P = 0.0063). Transferred without exposure to clinical outcome labels across 446 baseline patients, CAR-CellGemma stratifies clinical response (AUROC = 0.638) and complete response (AUROC = 0.640) across unseen hospitals, and early post-infusion landmark updating improves progression-free survival stratification (disease-stratified C-index = 0.747; Harrell C = 0.778).",
+      "date": "2026-12-11",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.12.09.772501",
+      "url": "https://doi.org/10.64898/2026.12.09.772501",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "1",
+      "license": "cc_by_nc_nd",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/11/2026.12.09.772501.source.xml",
+      "categories": [
+        "Single-cell immunology",
+        "Immunotherapy"
+      ],
+      "relevanceScore": 7,
+      "firstSeen": "2026-12-12"
+    },
     {
       "id": "doi:10.64898/2026.12.09.772597",
       "title": "Intermediate monocytes show increased size variability after ex vivo LPS exposure in human blood",
@@ -46,6 +71,8 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 7,
+      "figure": null,
+      "figureCheckedAt": "",
       "firstSeen": "2026-12-11"
     },
     {
@@ -71,6 +98,8 @@
         "Immunotherapy"
       ],
       "relevanceScore": 4,
+      "figure": null,
+      "figureCheckedAt": "",
       "firstSeen": "2026-12-11"
     },
     {
@@ -96,6 +125,8 @@
         "Antigen & receptor prediction"
       ],
       "relevanceScore": 11,
+      "figure": null,
+      "figureCheckedAt": "",
       "firstSeen": "2026-12-11"
     },
     {
@@ -120,6 +151,8 @@
         "Antigen & receptor prediction"
       ],
       "relevanceScore": 8,
+      "figure": null,
+      "figureCheckedAt": "",
       "firstSeen": "2026-12-11"
     },
     {
@@ -145,6 +178,8 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 8,
+      "figure": null,
+      "figureCheckedAt": "",
       "firstSeen": "2026-12-11"
     },
     {
@@ -169,6 +204,8 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 7,
+      "figure": null,
+      "figureCheckedAt": "",
       "firstSeen": "2026-12-11"
     },
     {
@@ -193,6 +230,8 @@
         "Antigen & receptor prediction"
       ],
       "relevanceScore": 5,
+      "figure": null,
+      "figureCheckedAt": "",
       "firstSeen": "2026-12-11"
     },
     {
@@ -1834,11 +1873,23 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 10,
-      "figure": null,
-      "figureCheckedAt": "",
-      "figureCheckStatus": "source-unavailable",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9eec/13838269/0597190bd339/pone.0361183.g001.webp",
+        "label": "Fig 1",
+        "caption": "Identification and characterization of the candidate genes. (A) Volcano plots for the bulk DEGs (adj. p 1). (B) Heatmaps for the bulk DEGs (adj. p 1). (C) The key bulk genes identified from the intersection of the bulk DEGs and ICRTAGs. (D) The 119 candidate genes identified from the intersection of 3 PPI algorithms (MCC, Stress, and DMNC). (E) A PPI network for the proteins encoded by the candidate genes (confidence score > 0.4). (F) GO analysis of the 119 candidate genes (adj. p (G) KEGG enrichment analysis of the 119 candidate genes (adj. p",
+        "sourceUrl": "https://europepmc.org/articles/PMC13838269#pone.0361183.g001",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "© 2026 Liang et al",
+        "verifiedAt": "2026-12-12T15:41:58.495Z"
+      },
+      "figureCheckedAt": "2026-12-12",
+      "figureCheckStatus": "verified",
       "firstSeen": "2026-12-06",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figurePolicyVersion": 2
     },
     {
       "id": "epmc:PMC:PMC13830189",
@@ -3964,7 +4015,7 @@
       "figure": null,
       "figureCheckedAt": "2026-12-04",
       "figurePolicyVersion": 2,
-      "figureCheckStatus": "no-reusable-figure",
+      "figureCheckStatus": "source-unavailable",
       "firstSeen": "2026-12-04",
       "jatsUrl": ""
     },
@@ -5470,7 +5521,7 @@
       ],
       "relevanceScore": 7,
       "figure": null,
-      "figureCheckedAt": "2026-12-04",
+      "figureCheckedAt": "2026-12-12",
       "figurePolicyVersion": 2,
       "figureCheckStatus": "no-reusable-figure",
       "firstSeen": "2026-12-04",
@@ -6070,7 +6121,7 @@
       "figure": null,
       "figureCheckedAt": "2026-12-04",
       "figurePolicyVersion": 2,
-      "figureCheckStatus": "no-reusable-figure",
+      "figureCheckStatus": "source-unavailable",
       "firstSeen": "2026-12-04",
       "jatsUrl": ""
     },
@@ -7168,7 +7219,7 @@
       ],
       "relevanceScore": 4,
       "figure": null,
-      "figureCheckedAt": "2026-12-04",
+      "figureCheckedAt": "2026-12-12",
       "figurePolicyVersion": 2,
       "figureCheckStatus": "no-reusable-figure",
       "firstSeen": "2026-11-12",
@@ -19438,7 +19489,7 @@
       "figure": null,
       "figureCheckedAt": "2026-12-04",
       "figurePolicyVersion": 2,
-      "figureCheckStatus": "no-reusable-figure",
+      "figureCheckStatus": "source-unavailable",
       "firstSeen": "2026-12-04",
       "jatsUrl": ""
     },
@@ -44649,9 +44700,9 @@
       ],
       "relevanceScore": 4,
       "figure": null,
-      "figureCheckedAt": "2026-11-17",
+      "figureCheckedAt": "2026-12-12",
       "figurePolicyVersion": 2,
-      "figureCheckStatus": "source-unavailable",
+      "figureCheckStatus": "no-reusable-figure",
       "firstSeen": "2026-10-31",
       "jatsUrl": ""
     },
@@ -50441,9 +50492,9 @@
       ],
       "relevanceScore": 10,
       "figure": null,
-      "figureCheckedAt": "2026-11-12",
+      "figureCheckedAt": "2026-12-12",
       "figurePolicyVersion": 2,
-      "figureCheckStatus": "source-unavailable",
+      "figureCheckStatus": "no-reusable-figure",
       "firstSeen": "2026-11-12",
       "jatsUrl": ""
     },
@@ -55881,9 +55932,9 @@
       ],
       "relevanceScore": 7,
       "figure": null,
-      "figureCheckedAt": "2026-11-19",
+      "figureCheckedAt": "2026-12-12",
       "figurePolicyVersion": 2,
-      "figureCheckStatus": "source-unavailable",
+      "figureCheckStatus": "no-reusable-figure",
       "firstSeen": "2026-11-10",
       "jatsUrl": ""
     },
