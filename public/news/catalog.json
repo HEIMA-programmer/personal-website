@@ -1,19 +1,19 @@
 {
   "version": 2,
   "coverageStart": "2026-10-01",
-  "updatedThrough": "2026-12-12",
-  "generatedAt": "2026-12-12T15:47:43.103Z",
+  "updatedThrough": "2026-12-13",
+  "generatedAt": "2026-12-13T14:38:21.269Z",
   "timezone": "UTC",
   "status": "partial",
   "searchWindow": {
     "start": "2026-11-27",
-    "end": "2026-12-12"
+    "end": "2026-12-13"
   },
   "sources": [
     {
       "name": "bioRxiv",
       "status": "ok",
-      "records": 694
+      "records": 699
     },
     {
       "name": "Europe PMC",
@@ -24,6 +24,31 @@
   ],
   "selection": "All retrieved papers with computational methods and a substantive immunology focus: immune terminology in the title, receptor-specific evidence, or multiple immune concepts or sentences in the abstract. Automatic topical relevance, not scientific-quality scoring. Dates are publication or preprint posting/revision dates, not historical website editions.",
   "papers": [
+    {
+      "id": "doi:10.64898/2026.12.09.772751",
+      "title": "Herbal medicine knowledge-guided representation learning identifies botanical modulators of PD-L1 blockade",
+      "authors": "Zhang, Z.; Liu, R.; Xu, W.; Zhang, J.; Peng, L.; Zhang, Y.; Sun, X.; Kong, D.; Tan, N.; Tang, Y.; Gan, X.; Tang, J.; Wang, Y.",
+      "abstract": "Immune checkpoint blockade has transformed cancer treatment, yet durable responses remain limited by tumor heterogeneity and immune variability. Herbal medicines hold potential to work as immune-modulating adjuncts, but their rational combination with PD-1/PD-L1 antibodies is hindered by the lack of computational representations that can place multi-component herbs and single drugs in a shared pharmacological space. Here, we develop HerbNetSpace, a knowledge-guided representation learning framework that integrates herb-target, drug-target, disease-gene, protein-protein interaction, and semantic similarity relationships into a unified herb-drug-disease embedding space. The drug combination prediction model based on HerbNetSpace representation outperforms existing biomedical models (such as Biolink, BioLORD, and SapBERT). Applied to PD-L1 blockade, the model prioritized Cuscuta chinensis as a potential combination with atezolizumab to improve the drug sensitivity. In a syngeneic lung cancer model, Cuscuta enhanced the antitumor effect of anti-PD-L1 therapy without direct cytotoxicity toward tumor cells. Single-cell virtual perturbation analysis linked this synergy to antigen-presentation-associated stromal remodeling, and flow cytometry confirmed increased tumor-infiltrating CD11b+ cells and CD8+ T cells. Additionally, retrospective real-world validation on 17,318 patients with cancer and 235,547 clinical records confirmed the clinical benefit and safety of the combination of atezolizumab and Cuscuta chinensis. These findings establish a generalizable framework for interpretable botanical drug discovery and provide a rational route for designing immune checkpoint combinations with botanical medicines.",
+      "date": "2026-12-12",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.12.09.772751",
+      "url": "https://doi.org/10.64898/2026.12.09.772751",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "1",
+      "license": "cc_no",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/12/2026.12.09.772751.source.xml",
+      "categories": [
+        "Single-cell immunology",
+        "Immunotherapy"
+      ],
+      "relevanceScore": 7,
+      "firstSeen": "2026-12-13"
+    },
     {
       "id": "doi:10.64898/2026.12.09.772501",
       "title": "Single-cell perturbation and outcome prediction in CAR-T therapy with CAR-CellGemma",
@@ -47,6 +72,8 @@
         "Immunotherapy"
       ],
       "relevanceScore": 7,
+      "figure": null,
+      "figureCheckedAt": "",
       "firstSeen": "2026-12-12"
     },
     {
@@ -6555,10 +6582,11 @@
       ],
       "relevanceScore": 4,
       "figure": null,
-      "figureCheckedAt": "",
-      "figureCheckStatus": "source-unavailable",
+      "figureCheckedAt": "2026-12-13",
+      "figureCheckStatus": "no-reusable-figure",
       "firstSeen": "2026-12-05",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figurePolicyVersion": 2
     },
     {
       "id": "doi:10.1002/alz71965_005716",
@@ -6966,7 +6994,7 @@
       "figure": null,
       "figureCheckedAt": "2026-12-05",
       "figurePolicyVersion": 2,
-      "figureCheckStatus": "no-reusable-figure",
+      "figureCheckStatus": "source-unavailable",
       "firstSeen": "2026-12-02",
       "jatsUrl": ""
     },
