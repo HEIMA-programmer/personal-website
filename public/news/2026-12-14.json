@@ -1,0 +1,150 @@
+{
+  "version": 2,
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T15:52:08.065Z",
+  "timezone": "UTC",
+  "status": "partial",
+  "searchWindow": {
+    "start": "2026-11-27",
+    "end": "2026-12-14"
+  },
+  "sources": [
+    {
+      "name": "bioRxiv",
+      "status": "ok",
+      "records": 736
+    },
+    {
+      "name": "Europe PMC",
+      "status": "unavailable",
+      "records": 0,
+      "error": "HTTP 503"
+    }
+  ],
+  "selection": "All newly discovered matching records in this collection; no fixed paper-count quota.",
+  "papers": [
+    {
+      "id": "doi:10.64898/2026.12.08.770043",
+      "title": "Identification of genes that predict T cell receptor activation in single cells",
+      "authors": "Woods, M. L.; Rooney, C.; Sharma, S.; Shafer, P.; Crooks, N.; Fracasso, R.; Mosquera, A.; Hoyos, V.; Brenner, M.",
+      "abstract": "Tumor antigen (TA) specific T cells are promising for cancer treatment, but their selective expansion is limited by the low frequency of circulating precursors, tumor induced dysfunction, and outgrowth of antigen-irrelevant bystander cells. Recombinant expression of TA specific T cell receptors (TCRs) could overcome this problem and facilitate the availability of antigen directed therapies, but identifying rare, functional TCR clonotypes within polyclonal populations remains challenging. To develop a transcriptional approach for identifying antigen responsive TCRs, we performed paired single-cell RNA and TCR sequencing of in vitro expanded T cells with specificity for both Epstein Barr virus (EBV) and cytomegalovirus (CMV), stimulated separately with CMV or EBV antigens. This patchy stimulation model enabled comparison of computational methods for assigning antigen responsiveness to individual clonotypes. IFN gamma; transcript expression alone showed limited specificity and sensitivity because of variable baseline expression, bystander activation, and the small size of many clonotypes. Unsupervised dimension reduction and clone level differential expression approaches were also strongly influenced by clonotype abundance and global transcriptional programs. We therefore developed a multigene TCR activation response score (TAS) derived from coordinated early (3 hour) response gene expression. The TAS identified candidate antigen responsive clonotypes, including low frequency clonotypes that could not be evaluated reliably using conventional clone-level statistical methods. When applied to T cell populations expanded against viral, tumor associated, and neo antigens, the score more accurately prioritized functionally reactive recombinant TCRs than IFN gamma; expression alone and the TAS correlated with functional avidity in the TCRs tested. These findings support the use of coordinated transcriptional activation signatures, rather than individual response genes, to nominate rare antigen responsive TCRs from polyclonal T cell populations for subsequent functional validation.",
+      "date": "2026-12-14",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.12.08.770043",
+      "url": "https://doi.org/10.64898/2026.12.08.770043",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "1",
+      "license": "cc_by_nc_nd",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/14/2026.12.08.770043.source.xml",
+      "categories": [
+        "Repertoire & clonal dynamics",
+        "Single-cell immunology"
+      ],
+      "relevanceScore": 11,
+      "firstSeen": "2026-12-14"
+    },
+    {
+      "id": "doi:10.64898/2026.06.23.733936",
+      "title": "Context-dependent correlation reversals in transcriptomic network inference across bulk and single-cell data",
+      "authors": "Asiaee, A.; Bombina, P.; McGee, R. L.; Reed, J.; Abrams, Z. B.; Abruzzo, L. V.; Coombes, K. R.",
+      "abstract": "Background. Correlation is a standard input to co-expression analysis and a common proxy in miRNA-target inference. Both rely on an implicit assumption: a Pearson coefficient pooled across heterogeneous samples, whether tissues, cancer types, or cell types, estimates one biologically meaningful quantity. Simpson's paradox makes this assumption fragile in principle, since between-group mean shifts can dominate or reverse within-group associations. How often this happens in real transcriptomic data has not been quantified. Results. For each feature pair, we compared the pooled correlation across all samples (r_global) with the within-context correlations computed separately inside each cancer cohort, tissue, or cell type, focusing on pairs with |r_global| [&ge;] 0.2 and a non-tied majority of within-context correlation signs. Across 8,890 TCGA samples from 31 cancer cohorts (one million high-variance miRNA-mRNA pairs), 13.3% of these pairs had a pooled correlation whose sign opposed the majority of within-cohort correlations (14.9% when restricted to primary tumors). Within-cohort correlations also varied substantially from one cancer type to another (median across-cohort heterogeneity I2 = 0.86), and only 0.9% of 692,770 experimentally validated miRTarBase target pairs were negatively correlated in every cohort. Evaluated by the same criterion across bulk normal tissues and single-cell modalities, the pooled correlation opposed the majority of within-context correlations for 6.2% of mRNA-mRNA pairs across GTEx tissues, 10.7% of gene pairs across PBMC cell types, and 22.4% of CITE-seq protein-RNA pairs across multimodal cell clusters. Within breast cancer alone, this reversal rate depended on how subtypes were defined (5.7% across molecular PAM50 subtypes versus 0.4% across clinical IHC receptor groups), and in a controlled PBMC comparison holding cells and gene pairs fixed, subdividing T cells into finer transcriptomic subtypes left the reversal rate unchanged. Conclusions. A single pooled correlation coefficient can have the opposite sign from its within-context correlations at rates that are not negligible. Correlations should be reported with their context: the within-context distribution, a heterogeneity statistic, and a diagnostic that separates between-context mean shifts from within-context association. We provide a small R interface that computes these summaries.",
+      "date": "2026-12-14",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.06.23.733936",
+      "url": "https://doi.org/10.64898/2026.06.23.733936",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "2",
+      "license": "cc_by",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/14/2026.06.23.733936.source.xml",
+      "categories": [
+        "Single-cell immunology"
+      ],
+      "relevanceScore": 7,
+      "firstSeen": "2026-12-14"
+    },
+    {
+      "id": "doi:10.64898/2026.09.18.752097",
+      "title": "Hepatic cholinergic T cell signaling mediates an adaptive response to alcohol-induced liver stress",
+      "authors": "Liu, S.; Li, J.; Kim, E. J.; Szczepanski, J. M.; Angstman, B. J.; Kennedy, R. T.; Knights, A. J.; Wu, J.",
+      "abstract": "Alcohol-associated liver disease (ALD) is a major cause of liver-related morbidity and mortality, yet targeted, disease-modifying therapies are lacking and the immune mechanisms driving disease progression remain poorly defined. Acetylcholine-producing immune cells regulate homeostasis across tissues and in disease, but their role in alcohol-induced hepatic stress is unknown. Here, we characterized the hepatic cholinergic immune landscape during alcohol-induced stress using flow cytometry and single-cell RNA-sequencing of choline acetyltransferase (ChAT-eGFP) reporter mice, and examined pharmacologic and cell-type selective genetic modulation of cholinergic signaling in preclinical ALD. Alcohol feeding expanded hepatic cholinergic immune cells; T cells formed a substantial, dynamic fraction of this population, exhibiting broadly increased acetylcholine signaling and a shift towards a repressed, anergy-like transcriptional state. Rivastigmine, an acetylcholine degradation inhibitor, protected ALD mice against alcohol-induced liver injury and inflammation. T cell-specific ChAT deletion worsened ALD symptoms. Together, these findings identify cholinergic T cell signaling as a previously unrecognized adaptive response to alcohol-induced liver stress, demonstrate its functional significance in ALD, and nominate candidate therapeutic targets for this highly morbid disease that is marred by limited treatment options.",
+      "date": "2026-12-14",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.09.18.752097",
+      "url": "https://doi.org/10.64898/2026.09.18.752097",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "2",
+      "license": "cc_by_nc",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/14/2026.09.18.752097.source.xml",
+      "categories": [
+        "Single-cell immunology"
+      ],
+      "relevanceScore": 7,
+      "firstSeen": "2026-12-14"
+    },
+    {
+      "id": "doi:10.64898/2026.12.10.773106",
+      "title": "Dissecting cellular remodeling and molecular responses in human immune aging with PRIMORA",
+      "authors": "Xu, W.; Zhang, Z.; Wu, J.; Zhuang, Y.; Zhang, Y.; Gao, Y.; Gu, W.; Ye, X.; Yang, Y.; Nakai, K.",
+      "abstract": "Single-cell atlases are a common reference for human immune aging, yet annotating new data directly, separating proportion shifts from continuous within-type changes, and linking gene changes to aging states remain difficult. These limitations share one cause: atlas cells are observed and labeled rather than placed in a unified, interpretable, and editable representation. To address this, we present PRIMORA, a foundation model atlas pretrained on 30.8 million human blood cells that aligns gene expression with natural language while keeping it editable. Using this representation, PRIMORA annotates new data without reintegration, separates compositional shifts from continuous state drift, and perturbs genes to yield interpretable molecular responses. Applying this framework across the human lifespan reveals that naive CD4 T cells remain stable in abundance yet drift as one population toward memory states. Furthermore, module exchange links this drift to continuum genes including TSHZ2 and AFF3, whereas effector T-cell shifts center on cytotoxic programs. PRIMORA enables immune assessment across cohorts and interventions and prioritizes candidate aging genes.",
+      "date": "2026-12-14",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.12.10.773106",
+      "url": "https://doi.org/10.64898/2026.12.10.773106",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "1",
+      "license": "cc_by_nc_nd",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/14/2026.12.10.773106.source.xml",
+      "categories": [
+        "Single-cell immunology"
+      ],
+      "relevanceScore": 7,
+      "firstSeen": "2026-12-14"
+    },
+    {
+      "id": "doi:10.64898/2026.12.08.772446",
+      "title": "Compartmentalization of Epstein-Barr virus-associated immunity in multiple sclerosis",
+      "authors": "Asiaee, A.; Kaskow, B.; Kermode, A. G.; Phillips, E. J.; Mallal, S. A.",
+      "abstract": "Epstein-Barr virus infection precedes nearly all cases of multiple sclerosis, yet lifelong viral persistence rarely culminates in neurological disease. How the immune mechanisms governing viral containment relate to those underlying clinical relapse and intrathecal inflammation remains poorly understood. We integrated 10 publicly available human datasets encompassing population-scale immunogenetics and viral serology, longitudinal B-cell transcriptomes, paired blood and cerebrospinal fluid single-cell profiles, and T-cell receptor repertoires. Analyses accounted for sequencing-platform confounding, unequal repertoire sampling depth, and selection bias in antigen-stimulation assays. Across eight Epstein-Barr virus-to-multiple sclerosis biobank pairings, human leukocyte antigen (HLA) class I HLA-A associations with blood viral DNA and disease susceptibility were concordant, largely anchored by protective HLA-A*02:01. In contrast, the major disease-associated class II alleles HLA-DRB1*15:01 and HLA-DQB1*06:02 conferred susceptibility with little corresponding increase in circulating viral DNA. Across 22 class II alleles, viral DNA associations correlated positively with antibodies against lytic capsid antigens yet negatively with antibodies against latent Epstein-Barr nuclear antigen 1 (latent minus lytic correlation difference, -0.995; adjusted P = 0.0047). In longitudinal samples collected within 90 days before relapse, circulating B cells upregulated costimulatory and survival programs in 16 of 18 patients alongside increased classical class I gene expression. Single-cell blood B-cell analyses distinguished CD11c-high activated memory B cells enriched for costimulatory molecules from atypical B cells enriched for multiple sclerosis genetic susceptibility genes. Both patients and controls exhibited a GZMK- and CXCR6-associated T-cell surveillance program in cerebrospinal fluid. However, patients with multiple sclerosis or clinically isolated syndrome exhibited higher intrathecal CD4+ T-cell expression of B-cell-helping genes (ICOS, PDCD1, and CXCL13). In parallel, patient cerebrospinal fluid showed higher myeloid HLA class II expression alongside lower border-associated macrophage proportions. Depth-matched repertoire analysis identified intrathecal CD4+ clonal expansion relative to paired blood, while publicly documented Epstein-Barr virus-specific T-cell receptors matched only five of 3,198 cerebrospinal fluid CD8+ T cells. These findings support a compartmentalized model of Epstein-Barr virus-associated multiple sclerosis in which genetic determinants of viral containment are partly distinct from immune programs associated with relapse and intrathecal inflammation. Peripheral B-cell costimulation and intrathecal CD4+ helper and myeloid antigen-presentation programs emerge as candidate biomarkers for longitudinal disease monitoring and prospective mechanistic trials.",
+      "date": "2026-12-12",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.12.08.772446",
+      "url": "https://doi.org/10.64898/2026.12.08.772446",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "1",
+      "license": "cc_by_nc_nd",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/12/2026.12.08.772446.source.xml",
+      "categories": [
+        "Repertoire & clonal dynamics",
+        "Single-cell immunology",
+        "Antigen & receptor prediction"
+      ],
+      "relevanceScore": 13,
+      "firstSeen": "2026-12-14"
+    }
+  ]
+}
