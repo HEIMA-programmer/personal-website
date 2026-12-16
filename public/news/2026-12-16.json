@@ -1,0 +1,173 @@
+{
+  "version": 2,
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T12:44:49.727Z",
+  "timezone": "UTC",
+  "status": "partial",
+  "searchWindow": {
+    "start": "2026-11-27",
+    "end": "2026-12-16"
+  },
+  "sources": [
+    {
+      "name": "bioRxiv",
+      "status": "ok",
+      "records": 847
+    },
+    {
+      "name": "Europe PMC",
+      "status": "unavailable",
+      "records": 0,
+      "error": "HTTP 503"
+    }
+  ],
+  "selection": "All newly discovered matching records in this collection; no fixed paper-count quota.",
+  "papers": [
+    {
+      "id": "doi:10.64898/2026.12.14.773835",
+      "title": "AbI: an agentic framework for therapeutic antibody optimisation",
+      "authors": "Ziv, Y.; Capel, H. L.; Clarke, B.; Tierney, S.; Buick, R. J.; Marsden, B.; Deane, C. M.",
+      "abstract": "Therapeutic antibody development is inherently a multi-objective optimisation problem, requiring candidate antibodies to satisfy a range of developability requirements while preserving target binding. Although computational tools exist to assess many of these properties individually, combining their outputs and identifying sequence changes that improve developability without compromising function remains largely expert-driven. Here we present AbI, an agentic framework that can coordinate the Oxford Protein Informatics Group's antibody tools through a natural-language interface. AbI operates a wide range of computational tools, including sequence design and numbering, humanness assessment and developability scoring, and structure prediction, and is able to assess their outputs. AbI can combine these tools into multi-step antibody discovery and optimisation workflows. Using AbI, a researcher can specify an optimisation objective and design constraints; AbI selects and executes appropriate analyses, interprets their results, and iteratively redesigns candidates within a protocol-guided workflow that can operate autonomously or be inspected and steered by the researcher throughout. We experimentally evaluated AbI's optimisation capabilities in two settings: improving existing antibody designs and developing therapeutic candidates from antibody precursors. Across three antibody systems -- omalizumab, lorvotuzumab, and an AI-generated anti-IL-3 antibody -- AbI generated candidates that resolved developability flags without modifying any of the six CDRs. Experimental validation identified functional antigen binders in all three systems, with several candidates exhibiting improved expression or binding affinity relative to the antibodies from which they were derived. These findings demonstrate AbI's ability to integrate computational tools to produce experimentally viable antibody designs across different optimisation settings. AbI runs locally and is openly available, with its optimisation protocol and tool definitions provided as editable files.",
+      "date": "2026-12-16",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.12.14.773835",
+      "url": "https://doi.org/10.64898/2026.12.14.773835",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "1",
+      "license": "cc_by",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/16/2026.12.14.773835.source.xml",
+      "categories": [
+        "Systems immunology"
+      ],
+      "relevanceScore": 5,
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "doi:10.64898/2026.12.14.773932",
+      "title": "Fast and Accurate Peptidome-Wide Prediction of TCR Cross-Reactive HLA-Presented Peptides with SCoPETCR",
+      "authors": "Ifashe, K.; Greenshields-Watson, A.; Barnbrook, K.; Fernandes, R. A.; Harper, S.; Deane, C. M.; Cagiada, M.",
+      "abstract": "T cell receptor (TCR) cross-reactivity presents a major safety challenge for engineered immunotherapies, yet identifying potential off-target peptides remains difficult. Here, we introduce SCoPETCR (Structure-Based Classifier of TCR Peptide Epitopes), a framework integrating peptide backbone conformation and sequence similarity to prioritise cross-reactive candidates across the HLA-A*02:01-restricted human peptide repertoire. We mapped 180,644 predicted 9-mer pHLA complexes into conformational clusters, which SCoPETCR uses to identify and rank potential cross-reactive candidates based on conformational and BLOSUM62 sequence similarity. Validation across known TCR cross-reactivity systems showed that SCoPETCR recovered experimentally confirmed off-targets, including sequence-divergent structural mimics. Experimental evaluation across three TCR systems demonstrated that SCoPETCR can guide candidate selection for experimental testing, enriching for cross-reactive peptides and retaining binders deprioritised by sequence-based prediction. Furthermore, mapping experimental binding onto the structural and chemical similarity landscape revealed differences in the breadth of cross-reactivity between TCRs. Overall, by extending off-target screening beyond sequence similarity alone, SCoPETCR provides a scalable framework for more comprehensive preclinical safety assessment of engineered TCR therapeutics. SCoPETCR is openly available on GitHub (https://github.com/oxpig/ScopeTCR) and through a web application (https://scope-tcr.opig.stats.ox.ac.uk/).",
+      "date": "2026-12-15",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.12.14.773932",
+      "url": "https://doi.org/10.64898/2026.12.14.773932",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "1",
+      "license": "cc_by",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/15/2026.12.14.773932.source.xml",
+      "categories": [
+        "Repertoire & clonal dynamics",
+        "Antigen & receptor prediction",
+        "Immunotherapy"
+      ],
+      "relevanceScore": 9,
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "doi:10.64898/2026.02.16.706247",
+      "title": "Integrated single cell multiomic profiling and functional validation reveal distinct cellular routes to human plasma cell differentiation.",
+      "authors": "Fields, C.; Elnady, N.; Read, J. F.; Coffman, H.; Petrow, E.; Lee, B. T.; Bosco, A.; Bhattacharya, D.",
+      "abstract": "Upon activation, B cells undergo profound transcriptional, epigenetic, and metabolic reprogramming to form antibody secreting plasma cells bearing little resemblance to their progenitors. Here, we used single cell RNA and ATAC sequencing of primary and in vitro differentiating human B cells to identify multiple distinct plasma cell subsets and differentiation routes depending on the starting cell type. In primary tonsils, we observed two distinct plasma cell subsets distinguished by expression of CD44 variant 9 (CD44v9), CD38, CD31, and CD10. A transient and rare CD30+ intermediate was identified both in primary tonsils and in vitro. CD40, TLR9, and cytokine stimulation of naive and memory B cells yielded CD30+ cells, which then formed plasma cells that were exclusively CD44v9+. CD30+ intermediates were not generated from primary germinal center B cells as they differentiated into plasma cells, which mostly lacked expression of CD44v9. Analysis of single cell multiomic data and pharmacological inhibition experiments demonstrated that the CD30+ intermediate was promoted by the transcription factor MEF2C. BAFF and APRIL promoted further maturation of these cells to CD44v9+ plasma cells. These data suggest that human germinal center-independent and -dependent ontogenies are biased towards distinct differentiation routes and terminal plasma cells.",
+      "date": "2026-12-15",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.02.16.706247",
+      "url": "https://doi.org/10.64898/2026.02.16.706247",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "2",
+      "license": "cc_by",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/15/2026.02.16.706247.source.xml",
+      "categories": [
+        "Single-cell immunology"
+      ],
+      "relevanceScore": 7,
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "doi:10.64898/2026.04.29.721531",
+      "title": "SpatialBenchHighRes: Comparative cross-platform benchmarking of high-resolution spatial transcriptomics using matched mouse lymphoid tissue",
+      "authors": "Solano, A. N.; Yip, R. K. H.; Wang, C.; Amann-Zalcenstein, D.; Rajasekhar, P.; Zaman, I.; Motyer, A.; Cmero, M.; Xu, Y.; Pan, Y.; Anttila, C. J. A.; Studniberg, S. I.; Hickey, P. F.; Wang, L.; Sargeant, C. J.; Ling, L.; Chen, Y.; Mishi, R. D.; Ioannidis, L. J.; Good-Jacobson, K. L.; King, H. W.; Rogers, K. L.; Hansen, D. S.; Bowden, R.; Ritchie, M. E.",
+      "abstract": "Spatial transcriptomics (ST) has rapidly expanded with the introduction of multiple high-resolution platforms, yet cross-platform benchmarking remains limited and largely focused on technical performance. Here we present SpatialBenchHighRes, a matched multi-platform resource comprising Visium HD, Xenium and MERSCOPE data with single-cell and single-nucleus references from a malaria-challenged wild-type and B cell-specific Tbx21 knockout mouse spleen model. Loss of T-bet in B cells disrupts germinal center (GC) polarization and antibody maturation, providing a biologically grounded benchmark for technology comparison. Across platforms, immune organization and Tbx21-associated programs were consistently recovered, indicating robustness of major biological signals. Platforms differed in biological resolution, Visium HD enabled transcriptome-scale GC characterization and, with Xenium, resolved dark and light zone organization, whereas GC zonation was not resolved in MERSCOPE (v1 chemistry), consistent with differences in transcript detection sensitivity. SpatialBenchHighRes provides a reference dataset for ST evaluation, method development, and studies of GC spatial organization.",
+      "date": "2026-12-15",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.04.29.721531",
+      "url": "https://doi.org/10.64898/2026.04.29.721531",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "2",
+      "license": "cc_by",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/15/2026.04.29.721531.source.xml",
+      "categories": [
+        "Single-cell immunology"
+      ],
+      "relevanceScore": 7,
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "doi:10.64898/2026.12.14.773821",
+      "title": "Sex-specific effects of antibiotics on uropathogenic E. coli and immunity in urinary tract infection",
+      "authors": "Costas, A.; Chisholm, L. J.; Grolimund, J.; Schagerlund, H.; Ramirez Finn, L.; Amoura, A.; El Meouche, I.; Soderstrom, B.; Ingersoll, M. A.",
+      "abstract": "Treatment failure is a common outcome for women and men who suffer from urinary tract infection (UTI), although it is not always known why treatment fails. Treatment failure can be driven by diverse bacterial mechanisms of antibiotic non-response, which encompass genetic resistance, or the less-well understood mechanisms of tolerance and persistence. Indeed, while resistance mechanisms are relatively well characterised, whether and how tolerance and persistence, collectively known as recalcitrance to distinguish them from genetic resistance, contribute to treatment failure of UTI remains poorly understood. To determine whether tolerance and persistence impact UTI, we assessed bacterial replication and survival in a mouse model, treating infected female and male C57BL/6 mice with diverse antibiotics commonly used to treat UTI. Using a uropathogenic Escherichia coli (UPEC) reporter strain that distinguishes between replicating and non-replicating bacteria, we found that fosfomycin, ciprofloxacin, and trimethoprim-sulfamethoxazole varied in their capacity to eradicate UPEC from female or male bladders. We observed that in both sexes, bacteria were not replicating following treatment, regardless of the antibiotic used, whereas UPEC were predominantly replicating in control-treated animals. Interestingly, fosfomycin had a sex-specific impact of reducing immune cell infiltration only in female mice. We used high-resolution imaging of UPEC-infected urothelial cells treated with these antibiotics to assess bacterial killing at a single-cell resolution. All three antibiotics failed to eradicate UPEC inside urothelial cells, although we observed antibiotic entering the cell. Our data suggest that tolerance or persistence are mechanisms of bacterial escape of antibiotic killing, potentially leading to treatment failure in UTI. This study highlights the need to better understand the molecular mechanisms driving all mechanisms of bacterial non-response to antibiotics between the sexes to improve bacterial eradication and minimise recurrent infection.",
+      "date": "2026-12-15",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.12.14.773821",
+      "url": "https://doi.org/10.64898/2026.12.14.773821",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "1",
+      "license": "cc_by",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/15/2026.12.14.773821.source.xml",
+      "categories": [
+        "Single-cell immunology"
+      ],
+      "relevanceScore": 7,
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "doi:10.64898/2026.12.09.772689",
+      "title": "FcγR2A Glycosylation Interferes with Tumor-Associated Macrophage Antibody-Dependent Cell Phagocytosis",
+      "authors": "Barnes, R. W.; Dolatshahi, S.",
+      "abstract": "Monoclonal antibody (mAb) therapy reduces solid tumor burden by blocking key tumor survival pathways and facilitating immune-mediated clearance of tumor cells via Fc{gamma} receptor (Fc{gamma}R)-bearing effector cells. Macrophages, among the most abundant immune cells in tumor microenvironments (TMEs), are often regarded as immunosuppressive. Despite their high expression of the phagocytosis-mediating receptor Fc{gamma}R2A, antibody-dependent cellular phagocytosis (ADCP) is not thought to be a major mechanism of mAb anti-tumor response. Previous genome-wide CRISPR screens showed that eliminating global cell sialylation increases macrophage ADCP. Here, we investigate Fc{gamma}R2A-specific sialylation as a mechanism suppressing macrophage ADCP. Secondary analysis of publicly available datasets revealed that TME-associated cytokines modulate macrophage sialyltransferase expression, complemented by in vitro quantification of surface sialylation in cytokine-stimulated THP-1-derived macrophages. Computational analysis across multiple cancer types revealed increased sialylation pathway activity in tumor-associated macrophages (TAMs) compared with normal tissue-resident macrophages. Enzymatic manipulation of surface sialylation in THP-1-derived and primary human macrophages supported its inhibitory role in ADCP, extending these results to antibody-opsonized tumor cells. Using a novel experimental pipeline combining precisely timed genetic manipulation of Fc{gamma}R2A with enzymatic glycan engineering, we provide functional evidence that Fc{gamma}R2A sialylation, rather than overall cell surface sialylation, suppresses ADCP. Macrophages from patients with T cell expansion following immune checkpoint inhibition exhibited increased sialylation pathway activity, accompanied by a heightened ADCP gene expression signature. These findings identify receptor-specific glycosylation as an underappreciated mechanism of TAM regulation, suggesting that selectively modulating Fc{gamma}R2A sialylation could enhance macrophage-mediated clearance of tumor cells during mAb therapy.",
+      "date": "2026-12-15",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.12.09.772689",
+      "url": "https://doi.org/10.64898/2026.12.09.772689",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "1",
+      "license": "cc_by",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/15/2026.12.09.772689.source.xml",
+      "categories": [
+        "Immunotherapy"
+      ],
+      "relevanceScore": 5,
+      "firstSeen": "2026-12-16"
+    }
+  ]
+}
