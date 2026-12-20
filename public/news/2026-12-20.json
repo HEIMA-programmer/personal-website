@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T06:32:27.184Z",
+  "timezone": "UTC",
+  "status": "partial",
+  "searchWindow": {
+    "start": "2026-12-07",
+    "end": "2026-12-20"
+  },
+  "sources": [
+    {
+      "name": "bioRxiv",
+      "status": "ok",
+      "records": 573
+    },
+    {
+      "name": "Europe PMC",
+      "status": "unavailable",
+      "records": 0,
+      "error": "The operation was aborted due to timeout"
+    }
+  ],
+  "selection": "All newly discovered matching records in this collection; no fixed paper-count quota.",
+  "papers": []
+}

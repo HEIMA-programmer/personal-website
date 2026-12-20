@@ -1,24 +1,25 @@
 {
   "version": 2,
   "coverageStart": "2026-10-01",
-  "updatedThrough": "2026-12-19",
-  "generatedAt": "2026-12-19T06:32:34.364Z",
+  "updatedThrough": "2026-12-20",
+  "generatedAt": "2026-12-20T06:32:27.043Z",
   "timezone": "UTC",
-  "status": "complete",
+  "status": "partial",
   "searchWindow": {
-    "start": "2026-11-27",
-    "end": "2026-12-19"
+    "start": "2026-12-07",
+    "end": "2026-12-20"
   },
   "sources": [
     {
       "name": "bioRxiv",
       "status": "ok",
-      "records": 1003
+      "records": 573
     },
     {
       "name": "Europe PMC",
-      "status": "ok",
-      "records": 1441
+      "status": "unavailable",
+      "records": 0,
+      "error": "The operation was aborted due to timeout"
     }
   ],
   "selection": "All retrieved papers with computational methods and a substantive immunology focus: immune terminology in the title, receptor-specific evidence, or multiple immune concepts or sentences in the abstract. Automatic topical relevance, not scientific-quality scoring. Dates are publication or preprint posting/revision dates, not historical website editions.",
@@ -46,6 +47,8 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 13,
+      "figure": null,
+      "figureCheckedAt": "",
       "firstSeen": "2026-12-19"
     },
     {
@@ -201,6 +204,8 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 7,
+      "figure": null,
+      "figureCheckedAt": "",
       "firstSeen": "2026-12-19"
     },
     {
@@ -225,6 +230,8 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 7,
+      "figure": null,
+      "figureCheckedAt": "",
       "firstSeen": "2026-12-19"
     },
     {
@@ -250,6 +257,8 @@
         "Immunotherapy"
       ],
       "relevanceScore": 7,
+      "figure": null,
+      "figureCheckedAt": "",
       "firstSeen": "2026-12-19"
     },
     {
@@ -275,6 +284,8 @@
         "Immunotherapy"
       ],
       "relevanceScore": 7,
+      "figure": null,
+      "figureCheckedAt": "",
       "firstSeen": "2026-12-19"
     },
     {
@@ -347,6 +358,8 @@
         "Systems immunology"
       ],
       "relevanceScore": 5,
+      "figure": null,
+      "figureCheckedAt": "",
       "firstSeen": "2026-12-19"
     },
     {
@@ -371,6 +384,8 @@
         "Antigen & receptor prediction"
       ],
       "relevanceScore": 5,
+      "figure": null,
+      "figureCheckedAt": "",
       "firstSeen": "2026-12-19"
     },
     {
@@ -395,6 +410,8 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 4,
+      "figure": null,
+      "figureCheckedAt": "",
       "firstSeen": "2026-12-19"
     },
     {
@@ -522,6 +539,8 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 9,
+      "figure": null,
+      "figureCheckedAt": "",
       "firstSeen": "2026-12-19"
     },
     {
@@ -832,6 +851,8 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 7,
+      "figure": null,
+      "figureCheckedAt": "",
       "firstSeen": "2026-12-19"
     },
     {
@@ -934,6 +955,8 @@
         "Systems immunology"
       ],
       "relevanceScore": 5,
+      "figure": null,
+      "figureCheckedAt": "",
       "firstSeen": "2026-12-19"
     },
     {
@@ -1042,6 +1065,8 @@
         "Immunotherapy"
       ],
       "relevanceScore": 11,
+      "figure": null,
+      "figureCheckedAt": "",
       "firstSeen": "2026-12-19"
     },
     {
@@ -1385,6 +1410,8 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 7,
+      "figure": null,
+      "figureCheckedAt": "",
       "firstSeen": "2026-12-19"
     },
     {
@@ -1410,6 +1437,8 @@
         "Antigen & receptor prediction"
       ],
       "relevanceScore": 7,
+      "figure": null,
+      "figureCheckedAt": "",
       "firstSeen": "2026-12-19"
     },
     {
@@ -1460,6 +1489,8 @@
         "Antigen & receptor prediction"
       ],
       "relevanceScore": 6,
+      "figure": null,
+      "figureCheckedAt": "",
       "firstSeen": "2026-12-19"
     },
     {
@@ -1648,6 +1679,8 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 4,
+      "figure": null,
+      "figureCheckedAt": "",
       "firstSeen": "2026-12-19"
     },
     {
@@ -6157,11 +6190,23 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 9,
-      "figure": null,
-      "figureCheckedAt": "",
-      "figureCheckStatus": "source-unavailable",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2e1c/13849402/516bd0837d47/KJM2-9999-e70329-g001.webp",
+        "label": "FIGURE 1",
+        "caption": "PRISMA 2020 flow diagram adapted for the structured scoping review of public MASLD transcriptomic datasets. Bibliographic databases (PubMed/MEDLINE, Web of Science Core Collection, and Scopus) and public transcriptomic repositories (NCBI GEO, EMBL‐EBI ArrayExpress/BioStudies, SRA/ENA, dbGaP, EGA, NGDC GSA, UQ eSpace, and Zenodo) were searched using contemporary (MASLD, MASH) and historical (NAFLD, NASH) disease terms combined with platform‐specific terms (Supplementary Table S1 ). Following deduplication, dual‐author screening, exclusion of ineligible records (Supplementary Table S3 ), and accession‐level reconciliation of SuperSeries/SubSeries, technical replicates, longitudinal biopsies, and overlapping cohorts (Supplementary Table S5 ), 71 transcriptomic dataset entries representing 63 independent biological cohort groups from 62 primary studies were included across four platforms: 18 microarray entries (16 cohort groups; Table 1 ), 25 bulk RNA‐seq entries (25 cohort groups; Table 2 ), 18 sc/snRNA‐seq entries (17 net‐new cohort groups; Table 3 ), and 10 spatial transcriptomic/multi‐omic entries (5 net‐new cohort groups; Table 4 ).",
+        "sourceUrl": "https://europepmc.org/articles/PMC13849402#kjm270329-fig-0001",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "© 2026 The Author(s). The Kaohsiung Journal of Medical Sciences published by John Wiley & Sons Australia, Ltd on behalf of Kaohsiung Medical University.",
+        "verifiedAt": "2026-12-20T06:31:25.960Z"
+      },
+      "figureCheckedAt": "2026-12-20",
+      "figureCheckStatus": "verified",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figurePolicyVersion": 2
     },
     {
       "id": "doi:10.1016/j.ccell.2026.11.006",
@@ -6517,11 +6562,23 @@
         "Immunotherapy"
       ],
       "relevanceScore": 7,
-      "figure": null,
-      "figureCheckedAt": "",
-      "figureCheckStatus": "source-unavailable",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7a88/13870727/1278be5235c9/fimmu-17-2016215-g001.webp",
+        "label": "Figure 1",
+        "caption": "Bidirectional immune regulation in the tumor-draining lymph node (TdLN). Activating programs (left) include CCR7 + cDC1-mediated support of the proposed TdLN-TTSM–Tpex differentiation trajectory, T follicular helper–germinal center responses, and T cell egress to the tumor. Kaede photoconversion studies in mice also demonstrate Tpex trafficking from the tumor back to the TdLN. Suppressive programs (right) include metastatic colonization, tolerogenic DC–Treg niches, TLR4–fibroblastic reticular cell signaling with CCL2/CCL7-mediated recruitment of CCR2 + suppressive monocytes, and VEGF-C/D-associated lymphangiogenic remodeling, together promoting systemic tolerance. The central balance is conceptual: activating and suppressive niches may coexist, and the figure does not define binary nodal states or assign surgical management.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13870727#f1",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "Copyright © 2026 Guo, Huang, Zhang, Zheng and Qiao.",
+        "verifiedAt": "2026-12-20T06:31:51.412Z"
+      },
+      "figureCheckedAt": "2026-12-20",
+      "figureCheckStatus": "verified",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figurePolicyVersion": 2
     },
     {
       "id": "doi:10.34133/csbj.0298",
@@ -9475,7 +9532,8 @@
       "figure": null,
       "figureCheckedAt": "",
       "firstSeen": "2026-12-06",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "doi:10.1016/j.ultsonch.2026.108129",
@@ -9608,7 +9666,8 @@
       "figure": null,
       "figureCheckedAt": "",
       "firstSeen": "2026-12-07",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "doi:10.1152/ajprenal.90111.2026",
