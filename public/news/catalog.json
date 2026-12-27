@@ -1,28 +1,78 @@
 {
   "version": 2,
   "coverageStart": "2026-10-01",
-  "updatedThrough": "2026-12-26",
-  "generatedAt": "2026-12-26T07:28:57.015Z",
+  "updatedThrough": "2026-12-27",
+  "generatedAt": "2026-12-27T07:26:21.231Z",
   "timezone": "UTC",
   "status": "complete",
   "searchWindow": {
-    "start": "2026-12-13",
-    "end": "2026-12-26"
+    "start": "2026-12-14",
+    "end": "2026-12-27"
   },
   "sources": [
     {
       "name": "bioRxiv",
       "status": "ok",
-      "records": 518
+      "records": 508
     },
     {
       "name": "Europe PMC",
       "status": "ok",
-      "records": 680
+      "records": 613
     }
   ],
   "selection": "All retrieved papers with computational methods and a substantive immunology focus: immune terminology in the title, receptor-specific evidence, or multiple immune concepts or sentences in the abstract. Automatic topical relevance, not scientific-quality scoring. Dates are publication or preprint posting/revision dates, not historical website editions.",
   "papers": [
+    {
+      "id": "doi:10.64898/2026.12.17.774902",
+      "title": "Self-reactive TCRs recognizing diverse antigen-presenting molecules drive differentiation along the human unconventional PD-1+ CD8αα+ TCRαβ+ lineage",
+      "authors": "Zhang, K.; Michiels, T.; Pascal, E.; Deseins, L.; Goetgeluk, G.; De Vos, R.; Ingels, J.; Vandamme, N.; Vermijlen, D.; De Munter, S.; Vandekerckhove, B.",
+      "abstract": "Human PD-1+ CD8+ TCR{beta}+ unconventional T cells (UTCs) form a polyclonal, agonist-selected lineage related to murine CD8 intestinal intraepithelial lymphocytes. The specificity of the T-cell receptor (TCR) and its role in lineage choice remain unclear. Here, we studied thymic UTC and their phenotypically and transcriptionally similar counterparts generated in ThymoSpheres Cultures (TSC). We show that precursors transduced with UTC-derived TCRs (uTCRs), but not those transduced with conventional T cell-derived TCRs, differentiate to mature UTCs. Genetic disruption of antigen-presentation pathways identifies {beta}-microglobulin-dependent, MHC class II-dependent and CD1c-dependent uTCRs. UTC-derived TCRs seem to recognize nonpolymorphic epitopes, as reactivity has been observed against autologous and allogeneic human cells. Finally, uTCRs reacted to cells harvested from developing TSCs and fresh thymocytes, suggesting that the ligand was presented by hematopoietic cells. Our findings suggest that human PD-1+ CD8+ TCR{beta}+ UTCs share a TCR-dependent developmental pathway while retaining diverse recognition properties, linking thymic agonist selection to a broadly self-reactive TCR repertoire.",
+      "date": "2026-12-26",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.12.17.774902",
+      "url": "https://doi.org/10.64898/2026.12.17.774902",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "1",
+      "license": "cc_by_nc_nd",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/26/2026.12.17.774902.source.xml",
+      "categories": [
+        "Repertoire & clonal dynamics",
+        "Antigen & receptor prediction"
+      ],
+      "relevanceScore": 9,
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "id": "doi:10.1080/2162402x.2026.2781720",
+      "title": "SLC7A11/GCLC-associated glutathione metabolism in relation to CXCL10 expression and CD8⁺ T-cell infiltration in immunotherapy-treated HNSCC.",
+      "authors": "Wang Y, Li R, Ma Y, Wu Y, Li K, Xie P, Liao G, Zhang K, Lu H, Liang Y.",
+      "abstract": "Malignant epithelial cells in head and neck squamous cell carcinoma (HNSCC) exhibit metabolic heterogeneity, but its relationship to local immunity remains unclear. We analyzed single-cell RNA-sequencing data from 16 patients receiving neoadjuvant pembrolizumab in GSE301741 and applied consensus non-negative matrix factorization to 6165 high-confidence malignant epithelial cells. Metabolic scoring, flux inference, and transcription factor activity analysis characterized a malignant-cell program termed P1. Associations were evaluated in TCGA-HNSC, GSE159067, and surgical specimens from 25 patients treated with neoadjuvant immunochemotherapy. DepMap analysis assessed GCLC dependency. In the full cohort, P1 showed higher amino acid transport and NRF2-linked glutathione/cystine branch scores. Without LSCC21, we recovered a similar program, but the patient-weighted P1 versus non-P1 difference in the composite glutathione/cystine score was near zero. Greater P1 abundance was associated with lower T/NK-cell activation and inflammatory myeloid activity in post-treatment tumors. Within P1, higher glutathione/cystine scores were associated with lower CXCL9 and CXCL10 expression. Glutathione-related expression scores were inversely associated with CXCL10 expression in bulk cohorts. In post-treatment specimens, major pathological response was associated with lower SLC7A11 and GCLC staining, higher CXCL10 staining, and greater CD8⁺ T-cell density. In IFN- γ -stimulated HSC3 cells, adding BSO reduced intracellular GSH, increased p -STAT1 and IRF1, and raised supernatant CXCL10 by 47%. Supernatant CXCL10 was higher with combined treatment than with IFN- γ alone in all three independent FaDu experiments, although the difference was not statistically significant. Together, these results link a glutathione-associated malignant-cell program to reduced chemokine expression and weaker local immune activity in HNSCC.",
+      "date": "2026-12-26",
+      "dateLabel": "Published",
+      "doi": "10.1080/2162402x.2026.2781720",
+      "url": "https://doi.org/10.1080/2162402x.2026.2781720",
+      "source": "Europe PMC",
+      "venue": "Oncoimmunology",
+      "publicationType": "Journal article",
+      "version": "",
+      "license": "",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": false,
+      "inEuropePmc": false,
+      "categories": [
+        "Single-cell immunology",
+        "Immunotherapy"
+      ],
+      "relevanceScore": 7,
+      "firstSeen": "2026-12-27"
+    },
     {
       "id": "doi:10.1080/14737159.2026.2785571",
       "title": "From fusion to signature: machine learning in the molecular diagnosis of B-cell precursor acute lymphoblastic leukemia.",
@@ -45,7 +95,108 @@
         "Systems immunology"
       ],
       "relevanceScore": 8,
-      "firstSeen": "2026-12-26"
+      "figure": null,
+      "figureCheckedAt": "",
+      "firstSeen": "2026-12-26",
+      "jatsUrl": ""
+    },
+    {
+      "id": "doi:10.1002/advs.79427",
+      "title": "CDH6 Functions as a Macrophage-Responsive Regulator That Transduces Macrophage-Derived Paracrine Signals to Drive Endometrial Stem Cell Regeneration.",
+      "authors": "Min EK, Kim SR, Lee CM, Na K, Park CH, Jung Y, Hong IS.",
+      "abstract": "Macrophage polarization critically regulates tissue repair; however, the stem cell-intrinsic mechanisms that translate immune-derived cues into coordinated regenerative programs remain incompletely defined. We identified cadherin-6 (CDH6) as a macrophage-responsive regulator that mediates polarization-dependent regenerative reprogramming of human endometrial stem cells. Transcriptomic profiling identified CDH6 as the principal macrophage-responsive regulator induced by M2 macrophage-derived paracrine signals. M2 macrophage-derived secretory factors enhanced self-renewal, migration, and multilineage differentiation while suppressing senescence both in vitro and in vivo, effects that were abrogated by genetic loss of CDH6. Mechanistically, CDH6 functions upstream of parallel FAK-ERK1/2 and PI3K-AKT cascades, whereas dominant M2-derived ligands including HB-EGF, TGF-β2, and VEGF-R3 converge on this axis to drive stem cell activation. In vivo, CDH6-dependent secretome priming enhanced uterine homing and endometrial tissue repair. Single-cell transcriptomic analysis of patient endometria revealed that recurrent implantation failure is associated with inflammatory rewiring of macrophage-stem cell communication, reduced CDH6 expression, and CDH6-dependent regenerative signaling attenuation. Collectively, these findings establish CDH6 as a macrophage-responsive regulator of endometrial stem cell regenerative competence and link reduced CDH6 expression to reproductive failure.",
+      "date": "2026-12-25",
+      "dateLabel": "Published",
+      "doi": "10.1002/advs.79427",
+      "url": "https://doi.org/10.1002/advs.79427",
+      "source": "Europe PMC",
+      "venue": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "publicationType": "Journal article",
+      "version": "",
+      "license": "",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": false,
+      "inEuropePmc": false,
+      "categories": [
+        "Single-cell immunology"
+      ],
+      "relevanceScore": 7,
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "id": "doi:10.1016/j.canlet.2026.219051",
+      "title": "Serial thermal ablation induces systemic antitumor immunity and reveals adaptive myeloid remodeling in pancreatic ductal adenocarcinoma.",
+      "authors": "Strickland LN, Demmel MV, Liu W, Waller AM, Turabi K, Dash S, Mardik NR, Van Kirk CJ, O'Brien B, Rowe J, Cen P, Klute KA, Cox JL, Zhao Z, Hingorani SR, Wray CJ, Thosani NC, Bailey-Lundberg JM.",
+      "abstract": "Pancreatic ductal adenocarcinoma (PDAC) remains resistant to immunotherapy despite strategies that promote tumor antigen release and immune activation. Although radiofrequency ablation (RFA) can induce systemic antitumor responses, the mechanisms that constrain durable immunity after serial ablations remain undefined. Here, we demonstrate that serial RFA establishes a dual immune state characterized by enhanced cytotoxic lymphocyte activation and compensatory myeloid remodeling. In a bilateral KPC PDAC model, serial RFA promoted systemic tumor control through CD8-dependent immunity and increased infiltration of CD8+ and GzmB+ T-cells and NK cells. However, single-cell transcriptomic and proteomic profiling revealed concurrent activation of a CSF1/CSF1R-associated myeloid program characterized by immunosuppressive neutrophil and macrophage signatures. Therapeutic reprogramming of this myeloid response using CSF1R inhibition alone did not enhance the therapeutic efficacy of RFA or increase the infiltration of cytotoxic CD8+ T-cells. However, CSF1R inhibition in combination with PD-L1 blockade and CD73 inhibition enhanced the efficacy of serial RFA, increased cytotoxic lymphocyte and NK cell infiltration, and improved control of ablated and distant contralateral tumors. Human PDAC specimens following endoscopic ultrasound-guided RFA (EUS-RFA) demonstrated corresponding immune remodeling consisting of increased CD8+ T cells, and fewer PD-L1+ cells and fewer CD163+ macrophages in long-term survivors. These findings identify adaptive myeloid remodeling as a limiting mechanism of RFA-induced immunity and provide a rationale for myeloid-directed strategies to unlock the systemic antitumor potential of tumor ablation.",
+      "date": "2026-12-25",
+      "dateLabel": "Published",
+      "doi": "10.1016/j.canlet.2026.219051",
+      "url": "https://doi.org/10.1016/j.canlet.2026.219051",
+      "source": "Europe PMC",
+      "venue": "Cancer letters",
+      "publicationType": "Journal article",
+      "version": "",
+      "license": "",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": false,
+      "inEuropePmc": false,
+      "categories": [
+        "Single-cell immunology",
+        "Immunotherapy"
+      ],
+      "relevanceScore": 7,
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "id": "doi:10.1016/j.jaut.2026.103682",
+      "title": "FCRL4 + DUSP4 + atypical memory B cells exhibit an IL-10-associated immunoregulatory signature and spatially associate with CD8 + T cells in oral lichen planus.",
+      "authors": "Yang X, Dai A, Li X, Deng Y, Pan L, Lai Y, Wang Z, Sun L, Tang G, Chen J, Wang Y.",
+      "abstract": "Background Oral lichen planus (OLP) is a chronic immune-mediated disease in which cytotoxic CD8 + T cells drive epithelial injury. The tissue immune programs that restrain this response remain incompletely defined. Methods Human OLP lesions were studied by single-cell RNA sequencing, spatial transcriptomics, multiplex immunofluorescence and independent transcriptomic cohorts. Functional studies used induced murine DUSP4 + IL-10 + B cells, a CD8 + T cell-mediated epithelial inflammation model, ex vivo co-culture, B-cell-specific Atf3 deletion, chromatin immunoprecipitation and FCRL4/DUSP4 signaling assays. Results FCRL4 + DUSP4 + atypical memory B cells were enriched in erosive OLP and localized to epithelial-adjacent, CD8 + T cell-rich lymphoid aggregates. These cells expressed an IL-10-associated program together with inhibitory and costimulatory molecules and shared core transcriptional features with tissue-associated and circulating atypical memory B cells. Using induced DUSP4 + IL-10 + B cells as a murine surrogate, transfer reduced clinical and histologic inflammation and diminished OT-I CD8 + T-cell IFN-γ production ex vivo; IL-10 neutralization partially reversed this effect. ATF3 occupied the Il10 promoter and B-cell-specific Atf3 deletion impaired induction of Il10 and Pdcd1. In heterologous cells, FCRL4 expression increased ATF3 abundance, while DUSP4 phosphatase activity was associated with ATF3 maintenance. FCRL4/DUSP4 expression correlated with an ATF3/IL10-associated module in independent OLP cohorts. Conclusions Erosive OLP harbors a FCRL4 + DUSP4 + atypical memory B-cell state linked to an ATF3-IL-10 program. Murine experiments support a regulatory role for DUSP4 + IL-10 + B cells in CD8 + T cell-mediated epithelial inflammation.",
+      "date": "2026-12-25",
+      "dateLabel": "Published",
+      "doi": "10.1016/j.jaut.2026.103682",
+      "url": "https://doi.org/10.1016/j.jaut.2026.103682",
+      "source": "Europe PMC",
+      "venue": "Journal of autoimmunity",
+      "publicationType": "Journal article",
+      "version": "",
+      "license": "",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": false,
+      "inEuropePmc": false,
+      "categories": [
+        "Single-cell immunology"
+      ],
+      "relevanceScore": 7,
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "id": "doi:10.1136/gutjnl-2026-340191",
+      "title": "Prevotella intermedia rewires tumour proteostasis through STIP1 succinylation to drive immune exclusion in colorectal cancer.",
+      "authors": "Wang C, Yang C, Xu X, Zhao S, Zhu M, Xiong N, Ma C, Gao Z, Wang S, Ye Y, Shen Z.",
+      "abstract": "Background The gut microbiota influences colorectal cancer (CRC) progression and therapeutic response but how microbial metabolites reshape tumour-cell protein modifications and antitumour immunity remains unclear. Objective To determine whether gut microbiota-associated metabolites regulate tumour-cell protein modifications and shape CRC progression and antitumour immunity. Design We integrated microbial profiling, transcriptomics, metabolomics, lysine succinyl-proteomics and single-cell transcriptomic analyses with functional studies using CRC models, patient-derived organoids, murine tumour models and human CRC cohorts. We also evaluated antimicrobial intervention in combination with immune checkpoint blockade. Results Multi-omics analyses identified Prevotella intermedia as a CRC-associated bacterium with tumour-promoting and immunomodulatory effects. Succinate associated with P. intermedia exposure promoted stress-induced phosphoprotein 1 (STIP1) K277 succinylation. This modification enhanced STIP1 interaction with the molecular chaperone HSP90α, remodelling chaperone-mediated proteostasis by limiting ubiquitin-dependent YAP1 degradation and increasing YAP1 stability. Enhanced YAP1 activity was associated with increased COX2 expression and an immunosuppressive tumour microenvironment. Metronidazole treatment reduced intratumoural P. intermedia abundance and attenuated tumour growth while enhancing the antitumour effect of PD-1 blockade in mouse models. Exogenous succinate partially restored the tumour-promoting phenotype following metronidazole treatment, supporting a functional contribution of succinate to this pathway. Spatial multiplex immunofluorescence analyses of human CRC tissues further demonstrated a spatial association among STIP1 K277 succinylation, COX2 expression and immune-excluded tumour regions. Conclusions This study identifies a microbiota-associated succinate-STIP1 succinylation axis linking a CRC-associated bacterium to tumour-cell protein homeostasis and immune suppression, providing a rationale for investigating microbiota-directed interventions in combination with immunotherapy.",
+      "date": "2026-12-25",
+      "dateLabel": "Published",
+      "doi": "10.1136/gutjnl-2026-340191",
+      "url": "https://doi.org/10.1136/gutjnl-2026-340191",
+      "source": "Europe PMC",
+      "venue": "Gut",
+      "publicationType": "Journal article",
+      "version": "",
+      "license": "",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": false,
+      "inEuropePmc": false,
+      "categories": [
+        "Single-cell immunology",
+        "Immunotherapy"
+      ],
+      "relevanceScore": 7,
+      "firstSeen": "2026-12-27"
     },
     {
       "id": "doi:10.1021/acs.jproteome.6c00947",
@@ -69,7 +220,10 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 6,
-      "firstSeen": "2026-12-26"
+      "figure": null,
+      "figureCheckedAt": "",
+      "firstSeen": "2026-12-26",
+      "jatsUrl": ""
     },
     {
       "id": "doi:10.64898/2026.04.29.721744",
@@ -93,7 +247,81 @@
         "Repertoire & clonal dynamics"
       ],
       "relevanceScore": 6,
+      "figure": null,
+      "figureCheckedAt": "",
       "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "doi:10.1002/advs.79223",
+      "title": "Zolpidem Restores GABA A R Function to Prevent Cognitive and Ictal Pathology in In Silico, In Vitro and In Vivo Models of Autoimmune Encephalitis.",
+      "authors": "Upadhya M, Alobaidi Z, Hall J, Wilson MA, Kreye J, Bill RM, Badhan R, Greenhill S, Prϋss H, Woodhall GL, Wright SK.",
+      "abstract": "Autoimmune encephalitis mediated by antibodies to the GABA A receptor (GABA A R) α1 subunit causes status epilepticus, cognitive dysfunction and high mortality despite immunotherapy. Although patient-derived monoclonal antibodies reproduce these phenotypes in animal models, strategies to counteract antibody-induced receptor dysfunction remain undefined. Here, structural modelling, electrophysiology, and in vivo disease modelling were integrated to demonstrate that pharmacological enhancement of α1-containing GABA A Rs can ameliorate disease symptoms. Molecular Dynamics (MD) simulations of models derived from cryogenic electron microscopy (cryo-EM) structures showed antibody-dependent alterations in receptor conformational behavior, with the α1-selective modulator zolpidem (ZPD) associated with changes in GABA- and benzodiazepine-site interface geometry. In a passive transfer rat disease model induced by intracerebroventricular antibody infusion, ZPD reduced seizure burden, normalized network hyperexcitability and preserved cognitive performance. Together, the computational findings were consistent with the experimental observations demonstrating ZPD-associated functional improvement. These findings demonstrate that symptoms resulting from antibody-mediated GABAAR dysfunction can be pharmacologically ameliorated and support subtype-selective receptor modulation as a potential adjunctive therapeutic strategy in autoimmune encephalitis alongside immunotherapy.",
+      "date": "2026-12-25",
+      "dateLabel": "Published",
+      "doi": "10.1002/advs.79223",
+      "url": "https://doi.org/10.1002/advs.79223",
+      "source": "Europe PMC",
+      "venue": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "publicationType": "Journal article",
+      "version": "",
+      "license": "",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": false,
+      "inEuropePmc": false,
+      "categories": [
+        "Immunotherapy"
+      ],
+      "relevanceScore": 5,
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "id": "doi:10.1136/jitc-2026-016533",
+      "title": "Harmonizing in vivo models for cancer immunotherapy: community standards, consensus, and methodology.",
+      "authors": "Lau D, Peixoto A, Douni E, Dietis N, Esendağli G, Stripecke R, Marek-Trzonkowska N, Yakubogullari N, da Silva IV, Kranjc Brezar S, Smolkova B, Markkanen E, Rodriguez-Manzaneque JC, Tunca B, González-Navajas JM, Shichkin VP, Pherez-Farah A, Castro F, Ercelik M, Tekin Ç, Olagunju AS, Martínez AR, Pedro L, Cheng VW, Głuchowska KM, Escamilla-Sánchez A, Gülaldi NCM, Callari M, Skalniak Ł, McCormack E, IMMUNO-model COST Action (CA21135).",
+      "abstract": "Cancer immunotherapy has transformed the treatment of multiple malignancies, yet the translation of promising preclinical findings into clinical benefit remains inconsistent. One important contributor to this gap is the lack of consistency in the selection, implementation, and reporting of in vivo models used to evaluate immunotherapeutic strategies. In this review, members of the IMMUNO-model EU COST Action, an interdisciplinary network of academic, clinical, and industry experts, present a community-derived roadmap and consensus recommendations aimed at improving the translational value of preclinical immunotherapy research. We compare the principal in vivo models used in immuno-oncology and evaluate their suitability for different therapeutic modalities and biological questions. We propose practical recommendations for model selection, experimental design, standardized reporting, data sharing, and quality control, supported by collaborative community resources and protocol repositories. We also examine the biological and methodological factors that contribute to discordance between preclinical and clinical outcomes, and discuss strategies to improve reproducibility and translational predictability. Importantly, this review is framed within the context of evolving international discussions surrounding animal research, reproducibility, and the emergence of New Approach Methodologies. We highlight opportunities to improve the translational relevance of in vivo models through advances in humanized models, spatial biology, and computational modeling. Overall, these recommendations provide a practical roadmap for more harmonized, reproducible, and clinically relevant preclinical studies, helping to accelerate the development of effective cancer immunotherapies.",
+      "date": "2026-12-25",
+      "dateLabel": "Published",
+      "doi": "10.1136/jitc-2026-016533",
+      "url": "https://doi.org/10.1136/jitc-2026-016533",
+      "source": "Europe PMC",
+      "venue": "Journal for immunotherapy of cancer",
+      "publicationType": "Journal article",
+      "version": "",
+      "license": "",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": false,
+      "inEuropePmc": false,
+      "categories": [
+        "Immunotherapy"
+      ],
+      "relevanceScore": 5,
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "id": "doi:10.1016/j.bcp.2026.118774",
+      "title": "Structural, functional, and toxicological perspectives of glycan-mediated modulation of snake venom toxins.",
+      "authors": "Kakati H, Kumari K, Sen D, Mukherjee AK.",
+      "abstract": "Snake venom is a very complex mixture of physiologically active proteins and peptides, called toxins, that are of great medicinal and pharmacological importance. Snake venom toxins are affected by post-translational modifications (PTMs) such as glycosylation that increase the total mass of venom proteins, and are important in regulating their solubility, stability, structural integrity, potency, resistance to proteolytic digestion, immunogenicity, circulatory half-life and interactions with their biological targets and receptors, as well as avoiding recognition by the immune system during envenomation. However, these effects are toxin- and glycan-dependent and may enhance, reduce or have little effect on specific biological activities. This review examines the occurrence and biological significance of glycosylated components across major snake venom protein families, with emphasis on structural properties, three-dimensional organization, functional consequences and implications for venom diversity. Evidence from purified glycoproteins and whole-venom studies are considered separately, while distinguishing among gel-based observations, characterization from lectin enrichment, direct site-specific glycopeptide analysis, and computational predictions. Literature assessment suggests that the effect of glycosylation on venom structure and function is not well understood due to the dearth of research on snake venom glycoproteomics compared to venom proteomics. Glycosylation may influence toxin activity and antibody recognition and this may have consequences for antivenom development, while the direct identification of glycan epitopes by antibodies and their significance in functional neutralization remains unknown. This complexity necessitates a multidimensional approach including mass spectrometry, glycan structure characterization, glycopeptide analysis and functional and biochemical testing. Combining these datasets with credible bioinformatics approaches is necessary to comprehend the venom glycoproteins.",
+      "date": "2026-12-25",
+      "dateLabel": "Published",
+      "doi": "10.1016/j.bcp.2026.118774",
+      "url": "https://doi.org/10.1016/j.bcp.2026.118774",
+      "source": "Europe PMC",
+      "venue": "Biochemical pharmacology",
+      "publicationType": "Journal article",
+      "version": "",
+      "license": "",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": false,
+      "inEuropePmc": false,
+      "categories": [
+        "Antigen & receptor prediction"
+      ],
+      "relevanceScore": 2,
+      "firstSeen": "2026-12-27"
     },
     {
       "id": "doi:10.64898/2026.08.21.746134",
@@ -144,7 +372,10 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 14,
-      "firstSeen": "2026-12-26"
+      "figure": null,
+      "figureCheckedAt": "",
+      "firstSeen": "2026-12-26",
+      "jatsUrl": ""
     },
     {
       "id": "doi:10.1016/j.jprot.2026.105771",
@@ -169,7 +400,10 @@
         "Antigen & receptor prediction"
       ],
       "relevanceScore": 9,
-      "firstSeen": "2026-12-26"
+      "figure": null,
+      "figureCheckedAt": "",
+      "firstSeen": "2026-12-26",
+      "jatsUrl": ""
     },
     {
       "id": "doi:10.26508/lsa.202603767",
@@ -194,7 +428,10 @@
         "Antigen & receptor prediction"
       ],
       "relevanceScore": 9,
-      "firstSeen": "2026-12-26"
+      "figure": null,
+      "figureCheckedAt": "",
+      "firstSeen": "2026-12-26",
+      "jatsUrl": ""
     },
     {
       "id": "doi:10.1136/jitc-2026-016308",
@@ -219,7 +456,10 @@
         "Immunotherapy"
       ],
       "relevanceScore": 8,
-      "firstSeen": "2026-12-26"
+      "figure": null,
+      "figureCheckedAt": "",
+      "firstSeen": "2026-12-26",
+      "jatsUrl": ""
     },
     {
       "id": "doi:10.1136/jitc-2026-016248",
@@ -244,7 +484,10 @@
         "Immunotherapy"
       ],
       "relevanceScore": 7,
-      "firstSeen": "2026-12-26"
+      "figure": null,
+      "figureCheckedAt": "",
+      "firstSeen": "2026-12-26",
+      "jatsUrl": ""
     },
     {
       "id": "doi:10.1021/acs.jcim.6c04415",
@@ -295,7 +538,10 @@
         "Systems immunology"
       ],
       "relevanceScore": 5,
-      "firstSeen": "2026-12-26"
+      "figure": null,
+      "figureCheckedAt": "",
+      "firstSeen": "2026-12-26",
+      "jatsUrl": ""
     },
     {
       "id": "doi:10.3892/mmr.2026.14109",
@@ -346,7 +592,10 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 4,
-      "firstSeen": "2026-12-26"
+      "figure": null,
+      "figureCheckedAt": "",
+      "firstSeen": "2026-12-26",
+      "jatsUrl": ""
     },
     {
       "id": "doi:10.1016/j.brainresbull.2026.112289",
@@ -371,7 +620,10 @@
         "Immunotherapy"
       ],
       "relevanceScore": 4,
-      "firstSeen": "2026-12-26"
+      "figure": null,
+      "figureCheckedAt": "",
+      "firstSeen": "2026-12-26",
+      "jatsUrl": ""
     },
     {
       "id": "doi:10.1038/s41392-026-02893-0",
@@ -1114,7 +1366,10 @@
         "Systems immunology"
       ],
       "relevanceScore": 2,
-      "firstSeen": "2026-12-26"
+      "figure": null,
+      "figureCheckedAt": "",
+      "firstSeen": "2026-12-26",
+      "jatsUrl": ""
     },
     {
       "id": "doi:10.1038/s41423-026-01500-0",
@@ -1839,6 +2094,30 @@
       "jatsUrl": ""
     },
     {
+      "id": "doi:10.55563/clinexprheumatol/77lmkl",
+      "title": "Advances in the pathogenesis of Sjögren's disease: one year in review 2026.",
+      "authors": "Baldini C, Chatzis LG, Sobrado M, Dei B, Donati S, Pagni B, Pontarini E, Bombardieri M.",
+      "abstract": "Sjögren's disease (SjD) is a systemic autoimmune disease characterised by a relevant clinical and biological heterogeneity. Studies published over the past year have provided further insights into the mechanisms underlying tissue injury, chronic inflammation and systemic immune dysregulation. Single-cell and spatial analyses, combined with experimental models, have contributed to a more detailed characterisation of the interactions between epithelial, stromal and immune cells within the salivary glands. Recent findings have identified epithelial cell states associated with mitochondrial dysfunction and selective acinar injury and have provided new evidence of Ro60-specific T-B cell interactions. Other studies have investigated the contribution of stromal cells and metabolic alterations to the organisation and persistence of glandular inflammation. Large-scale molecular studies have further characterised interferon activation, B-cell abnormalities and their associations with autoantibody profiles and disease heterogeneity. The relationship between systemic immune activation and glandular pathology, and the relevance of these findings to patient stratification, remain to be fully characterised. This One Year in Review discusses these advances and their implications for understanding SjD pathogenesis.",
+      "date": "2026-12-22",
+      "dateLabel": "Published",
+      "doi": "10.55563/clinexprheumatol/77lmkl",
+      "url": "https://doi.org/10.55563/clinexprheumatol/77lmkl",
+      "source": "Europe PMC",
+      "venue": "Clinical and experimental rheumatology",
+      "publicationType": "Journal article",
+      "version": "",
+      "license": "",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": false,
+      "inEuropePmc": false,
+      "categories": [
+        "Single-cell immunology"
+      ],
+      "relevanceScore": 4,
+      "firstSeen": "2026-12-27"
+    },
+    {
       "id": "doi:10.1080/19420862.2026.2779556",
       "title": "Fc engineering in the era of data-driven analysis: historical pitfalls, current trends and motifs, and computationally driven discovery.",
       "authors": "Chrysostomou C, Kelton W, Aglietti RA, Brezski RJ.",
@@ -2530,9 +2809,21 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 7,
-      "figure": null,
-      "figureCheckedAt": "",
-      "figureCheckStatus": "source-unavailable",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d134/13893127/05b487fc1625/pone.0364847.g001.webp",
+        "label": "Fig 1",
+        "caption": "Analytical framework and immune-abundance coupling. (A) Fixed score definition, bulk evaluation and single-cell interpretive analyses. (B) Spearman correlations of the original composite with ESTIMATE ImmuneScore and selected MCP-counter summaries in each parent cohort. These measurements are expression-based summaries rather than observed cell fractions. Correlation intervals and non-overlap sensitivities are supplied in S2 Table .",
+        "sourceUrl": "https://europepmc.org/articles/PMC13893127#pone.0364847.g001",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "© 2026 Wang et al",
+        "verifiedAt": "2026-12-27T07:20:32.934Z"
+      },
+      "figureCheckedAt": "2026-12-27",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified",
       "firstSeen": "2026-12-23",
       "jatsUrl": ""
     },
@@ -2706,7 +2997,10 @@
         "Immunotherapy"
       ],
       "relevanceScore": 5,
-      "firstSeen": "2026-12-26"
+      "figure": null,
+      "figureCheckedAt": "",
+      "firstSeen": "2026-12-26",
+      "jatsUrl": ""
     },
     {
       "id": "doi:10.1021/acs.nanolett.6c04434",
@@ -4427,7 +4721,10 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 4,
-      "firstSeen": "2026-12-26"
+      "figure": null,
+      "figureCheckedAt": "",
+      "firstSeen": "2026-12-26",
+      "jatsUrl": ""
     },
     {
       "id": "doi:10.1016/j.intimp.2026.117833",
@@ -9800,11 +10097,23 @@
         "Immunotherapy"
       ],
       "relevanceScore": 7,
-      "figure": null,
-      "figureCheckedAt": "",
-      "figureCheckStatus": "source-unavailable",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0cdf/13860327/48e8832bade6/sciadv.aee7254-f2.webp",
+        "label": "Fig. 2.",
+        "caption": "Spatial cellular landscape of the tumor microenvironment in in-transit metastatic melanoma. ( A ) Heatmaps showing semisupervised clustering and annotation of cell types in whole-tissue CODEX images obtained from patients with in-transit metastasis (ITM). ( B ) UMAP (uniform manifold approximation and projection) dimensionality reduction colored by key cell types and samples in the CODEX data. ( C ) Stacked bar graphs showing the average percentage of cell subpopulations in stroma, tumor, and tumor margins across different treatment outcomes. The colors correspond to the annotated cell subpopulations as indicated in the legend. ( D ) Box plots showing the comparison of cell-type percentages that are significantly different between response groups in tumor and stroma. The P value is shown for Kruskal-Wallis test. P values for the overall Kruskal-Wallis comparison and pairwise Wilcoxon rank-sum comparisons, together with their BH-adjusted P values, are provided in table S4. ( E ) Heatmap showing the composition of spatial cellular niches (CNs) identified in ITM tumor microenvironments. Spatial CNs were clustered based on the log FC (fold change) of cell subpopulations and annotated by their cell composition and spatial locations. Row annotations are colored by CNs as defined in the legend in (G). ( F ) Representative spatial plots of responsive and resistant patients at pretreatment and a resistant patient at disease progression. Cells (dots) are colored by CNs. ( G ) Stacked bar graph and ( H ) box plots showing the composition and average percentages of CNs across response groups. ( I ) Top 10 significant pairwise cell interactions ( P adj",
+        "sourceUrl": "https://europepmc.org/articles/PMC13860327#F2",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "Copyright © 2026 The Authors, some rights reserved; exclusive licensee American Association for the Advancement of Science. No claim to original U.S. Government Works. Distributed under a Creative Commons Attribution License 4.0 (CC BY).",
+        "verifiedAt": "2026-12-27T07:20:34.571Z"
+      },
+      "figureCheckedAt": "2026-12-27",
+      "figureCheckStatus": "verified",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figurePolicyVersion": 2
     },
     {
       "id": "doi:10.1126/sciimmunol.aei0178",
@@ -11542,9 +11851,21 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 10,
-      "figure": null,
-      "figureCheckedAt": "",
-      "figureCheckStatus": "source-unavailable",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f14d/13896436/4fd7d6483de0/fimmu-17-2011788-g001.webp",
+        "label": "Figure 1",
+        "caption": "Systematic female-state screening of circulating features nominates N-α-acetyl-L-arginine. (A) Study overview. For the female CIMA subset, targeted plasma metabolomic and lipidomic profiles were combined with PBMC scRNA-seq and scATAC-seq data. Regulatory and genetic information came from CIMA gene regulatory network (GRN), cell-type-resolved xQTL and genotype resources. The analytical workflow comprised circulating-feature screening, immune-cell abundance and transcriptional-program analyses, cell-type-specific RNA and ATAC associations, peak–gene–motif–GRN integration, eQTL/caQTL anchoring, female-cancer GWAS integration and downstream functional validation. (B) Definitions and distributions of female-state variables. (C) Three-model circulating-feature screening framework. The menstrual, mood and burden models identified 34, 27 and 47 nominally associated features, respectively (P (D) Effect landscape of nominally associated circulating features. The heatmap shows the union of 78 features associated at P (E) Overlap of nominal feature sets. The UpSet plot shows model-specific and shared features from the menstrual (n = 34), mood (n = 27) and female-state burden (n = 47) models. (F) Molecular-class composition of nominally associated features. Stacked bars show features with P (G) Associations of plasma NAA with female-state variables. Left, forest plot showing adjusted regression coefficients (β; points) and 95% confidence intervals (horizontal lines) from three separate linear models of log 2 -transformed, standardized NAA abundance: menstruation versus non-menstrual status (n = 184), mood-low versus mood-good status (n = 213), and each one-point increase in the female-state burden score (0–2; n = 184). The right panel shows covariate-adjusted partial residuals for NAA across the female-state burden score. Circulating features were log 2 -transformed using a dataset-specific offset and standardized feature-wise in the source matrix. Multiple-testing adjustment used the Benjamini–Hochberg procedure separately within each model’s set of 884 features. Unless stated otherwise, P values are two-sided.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13896436#f1",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "Copyright © 2026 Wang, Hu, Wang, Li, Zhang, Chen, Shen, Liu and Hong.",
+        "verifiedAt": "2026-12-27T07:20:39.423Z"
+      },
+      "figureCheckedAt": "2026-12-27",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified",
       "firstSeen": "2026-12-25",
       "jatsUrl": ""
     },
@@ -11722,9 +12043,21 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 9,
-      "figure": null,
-      "figureCheckedAt": "",
-      "figureCheckStatus": "source-unavailable",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6753/13896427/d896fadc21c4/fimmu-17-2000806-g001.webp",
+        "label": "Figure 1",
+        "caption": "Study design and cross-sectional age-group differences in cellular and serum features across the recombinant zoster vaccine (RZV) schedule. (A) Longitudinal study design and sample availability. Clinical immunogenicity measurements, including VZV antibody responses and gE-specific cell-mediated-immunity (CMI) measures, were available at D0 and D90 for 94 participants (Y, n = 74; O, n = 20); serum Olink proteomics was available at D0, D1, D60 and D61 for 50 participants (Y, n = 35; O, n = 15); and scRNA-seq was available at D0, D1, D60, D61 and D90 for a nested subset of 18 participants (Y, n = 10; O, n = 8). Panel A includes Figdraw elements. (B) Clinical immunogenicity measures at D0 and D90 in Y and O participants. Serum gE-specific and VZV-specific antibody titres and gE-specific CD4 + T-cell responses (IFN-γ + and IL-2 + ; S-N) are shown. Lines connect paired samples; boxes indicate medians and interquartile ranges. Antibody titres are shown on a log 10 scale and T-cell measures on a pseudo-log scale. Between-group and paired within-group comparisons used two-sided Wilcoxon tests with Benjamini–Hochberg adjustment. (C) UMAP visualization of 440,042 quality-controlled PBMCs, showing broad immune compartments and fine cell-type annotations. (D) Sex-adjusted O-minus-Y differences in log 2 centred log-ratio (CLR)-transformed relative abundance across visits. Bars indicate cell counts for each cell type. Asterisks indicate FDR significance, and plus signs indicate nominal significance when FDR ≥0.05, as defined in the panel. (E) CLR-transformed relative abundance of CD4.Tn and CD8.Tn cells across visits. Points represent participants, boxes indicate medians and interquartile ranges, and lines connect group medians. For (D, E) , P values were obtained from sex-adjusted linear models, with FDR calculated across 26 cell types at each visit. (F) Gene-wise variance fractions attributed to terms in the global pseudobulk variance-partition model. (G) Static age-associated differentially expressed genes with FDR 2 fold changes from edgeR quasi-likelihood models; colours indicate visits and lines indicate approximate pointwise 95% confidence intervals. FDR was calculated across tested genes within each cell type and visit.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13896427#f1",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "Copyright © 2026 Jiang, Jin, Jiang, Xue, Wei, Cheng, Wang, Zhang and Li.",
+        "verifiedAt": "2026-12-27T07:20:41.977Z"
+      },
+      "figureCheckedAt": "2026-12-27",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified",
       "firstSeen": "2026-12-25",
       "jatsUrl": ""
     },
@@ -15504,9 +15837,21 @@
         "Antigen & receptor prediction"
       ],
       "relevanceScore": 11,
-      "figure": null,
-      "figureCheckedAt": "",
-      "figureCheckStatus": "source-unavailable",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f41a/13881834/4dbd7068eaf0/fimmu-17-1918817-g001.webp",
+        "label": "Figure 1",
+        "caption": "Clinical course, antibody testing, imaging, and tumor pathology. (A) The series of treatments administered to this patient since admission. (B) Cell-based assay (CBA) testing of the patient’s peripheral blood and cerebrospinal fluid revealed positive results for anti-amphiphysin and anti-SOX1 antibodies; tissue-based assay (TBA) was used for antibody detection. (C) Abdominal MRI and FDG-PET images of this patient; the yellow arrow indicates a lesion located in the tail of the pancreas. (D) Hematoxylin and eosin and immunohistochemical staining of the patient’s tumor tissue showed positivity for β-catenin, HuR, and PNMA1 and negativity for SOX1. Scale bar = 200 μm. CBA, cell-based assay; FDG-PET, fluorodeoxyglucose positron emission tomography; HE, hematoxylin and eosin; HuR, human antigen R; MRI, magnetic resonance imaging; PNMA1, paraneoplastic antigen Ma1; SOX1, SRY-box transcription factor 1; TBA, tissue-based assay; DFPP, double-filtration plasmapheresis; IVMP, intravenous methylprednisolone pulse; TACI, telitacicept; MMF, mycophenolate mofetil.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13881834#f1",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "Copyright © 2026 Peng, Chen, Zhou, Meng, Niu, Chen, Wu, Xue and Hao.",
+        "verifiedAt": "2026-12-27T07:20:41.326Z"
+      },
+      "figureCheckedAt": "2026-12-27",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified",
       "firstSeen": "2026-12-22",
       "jatsUrl": ""
     },
@@ -15651,11 +15996,23 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 9,
-      "figure": null,
-      "figureCheckedAt": "",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/82d2/13843403/56f359842767/ga1.webp",
+        "label": "Article figure",
+        "caption": "",
+        "sourceUrl": "https://europepmc.org/articles/PMC13843403#fig0008",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "license": "CC BY-NC-ND",
+        "nonCommercial": true,
+        "noDerivatives": true,
+        "credit": "© 2026 The Authors",
+        "verifiedAt": "2026-12-27T07:20:45.695Z"
+      },
+      "figureCheckedAt": "2026-12-27",
       "firstSeen": "2026-12-07",
       "jatsUrl": "",
-      "figureCheckStatus": "source-unavailable"
+      "figureCheckStatus": "verified",
+      "figurePolicyVersion": 2
     },
     {
       "id": "doi:10.3389/fcell.2026.1930975",
@@ -15993,11 +16350,23 @@
         "Immunotherapy"
       ],
       "relevanceScore": 7,
-      "figure": null,
-      "figureCheckedAt": "",
-      "figureCheckStatus": "source-unavailable",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a724/13859822/7678111f5069/ijms-27-10989-g001.webp",
+        "label": "Figure 1",
+        "caption": "Pan-cancer single-cell landscape and distribution of itaconate metabolism across cell types. ( A ) Overview of cell-type compositions across 135 human pan-cancer scRNA-seq datasets. Each stacked bar represents the proportional abundance of annotated cell populations in an individual dataset. ( B ) Counts of cells with complete cell-type annotations and scores for each single-cell dataset, with stacked colors indicating the contribution of individual cell types. ( C ) Distribution of itaconate metabolism scores across all annotated cell types and datasets. Each dot represents the mean itaconate score for a given cell type in a specific dataset, illustrating marked heterogeneity among TME populations. ( D ) Ranking of cell types by mean itaconate metabolism score, highlighting the top 10 and bottom 10 populations. TAMs exhibit the highest mean itaconate scores. Error bars represent the standard error of the mean.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13859822#ijms-27-10989-f001",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "© 2026 by the authors.",
+        "verifiedAt": "2026-12-27T07:20:45.456Z"
+      },
+      "figureCheckedAt": "2026-12-27",
+      "figureCheckStatus": "verified",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figurePolicyVersion": 2
     },
     {
       "id": "doi:10.3390/ijms272311021",
@@ -16224,11 +16593,23 @@
         "Immunotherapy"
       ],
       "relevanceScore": 5,
-      "figure": null,
-      "figureCheckedAt": "",
-      "figureCheckStatus": "source-unavailable",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/77a6/13860264/4d1c9094db9d/molecules-31-04464-g001.webp",
+        "label": "Figure 1",
+        "caption": "Comparison of generalization performance between FlexMHC Net and three advanced algorithms in the Test Set.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13860264#molecules-31-04464-f001",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "© 2026 by the authors.",
+        "verifiedAt": "2026-12-27T07:21:28.608Z"
+      },
+      "figureCheckedAt": "2026-12-27",
+      "figureCheckStatus": "verified",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figurePolicyVersion": 2
     },
     {
       "id": "doi:10.1371/journal.pone.0357066",
@@ -16253,11 +16634,23 @@
         "Immunotherapy"
       ],
       "relevanceScore": 4,
-      "figure": null,
-      "figureCheckedAt": "",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8ebd/13838227/5e63b36fcfd2/pone.0357066.g001.webp",
+        "label": "Fig 1",
+        "caption": "Study design and analytic workflow. (A) Analytic workflow, five steps: public human cardiac single-cell and single-nucleus RNA-sequencing (sc/snRNA-seq) datasets; cohort-specific preprocessing and cell-class mapping (the reprocessed cohorts were integrated with Seurat reciprocal principal-component analysis or canonical-correlation analysis and assigned to eight marker-defined classes, whereas the other cohorts retained the authors’ annotations; the myeloid/macrophage definition of each cohort is listed in S2 Table ); isolation of the myeloid/macrophage subset; the depth-controlled per-donor UBL3 transcript detection endpoint; and within-cohort, donor-level disease-versus-control comparison. In the primary analysis, only the three dilated cardiomyopathy cohorts (Koenig, Chaffin, Guo) enter the sample-size-weighted Stouffer meta-analysis and every other cohort is analysed within-cohort; the Reichart cohort additionally enters a separately reported, descriptive four-cohort combination. (B) Analysed disease-control comparisons and donor counts, with disease donors coloured by aetiology (non-ischaemic orange, ischaemic blue, inflammatory green) and control donors grey. The double dagger (‡) marks the three cohorts whose cohort-level P values entered the Stouffer meta-analysis; it denotes the data structure (three cohorts of one disease). Cohort labels combine disease and dataset (DCM, dilated cardiomyopathy; HCM, hypertrophic cardiomyopathy; AS, aortic stenosis; DoxCM, doxorubicin cardiomyopathy; NICM, non-ischaemic cardiomyopathy; ICM, ischaemic cardiomyopathy; AMI, acute myocardial infarction; MI, myocardial infarction; ICI, immune-checkpoint inhibitor). All fourteen analysed disease-control comparisons are plotted, grouped by disease (the two hypertrophic cardiomyopathy cohorts placed adjacent); the Reichart dilated cardiomyopathy cohort is labelled as secondary within the dilated cardiomyopathy group and is not marked with the double dagger. AI-assisted coding supported the programmatic assembly of this figure; the counts shown in panel B correspond to the source table provided in S1 Data , and no generative-image model was used. The Guo DCM counts exclude author-confirmed donor 1617 (five disease and eight control donors); S1 Table describes the shared controls and overlap sensitivities.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13838227#pone.0357066.g001",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "© 2026 Tang et al",
+        "verifiedAt": "2026-12-27T07:21:30.142Z"
+      },
+      "figureCheckedAt": "2026-12-27",
       "firstSeen": "2026-12-06",
       "jatsUrl": "",
-      "figureCheckStatus": "source-unavailable"
+      "figureCheckStatus": "verified",
+      "figurePolicyVersion": 2
     },
     {
       "id": "doi:10.1371/journal.pone.0364058",
@@ -16891,11 +17284,23 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 7,
-      "figure": null,
-      "figureCheckedAt": "",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2ecc/13869123/d7ab295c3e66/pgen.1012072.g001.webp",
+        "label": "Fig 1",
+        "caption": "Overview of the study design for identifying genetic regulation of immune cell type proportions and their disease associations. a, Data Processing. Single-cell RNA-seq (scRNA-seq) data were processed to filter out low-quality genes, cells with extreme cell type proportions, and technical outliers. Individuals with sufficient sequencing depth were retained for genome-wide association studies (GWAS). b, GWAS Analysis. A weighted quasi-binomial model was applied to test associations between genetic variants and proportions of immune cell types. Binomial enrichment tests were then used to identify disease-relevant cell types. Literature-based evidence was gathered to support biological interpretations. c, Disease Association Testing. Polygenic risk score (PRS) models were trained using cell type GWAS results and applied to disease GWAS summary statistics. Cell-type Wide Association Studies (cWAS) were performed to identify significant genetically regulated cell type proportion (GRP) associations with autoimmune diseases.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13869123#pgen.1012072.g001",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "© 2026 Lin et al",
+        "verifiedAt": "2026-12-27T07:21:11.656Z"
+      },
+      "figureCheckedAt": "2026-12-27",
       "firstSeen": "2026-12-04",
       "jatsUrl": "",
-      "figureCheckStatus": "source-unavailable"
+      "figureCheckStatus": "verified",
+      "figurePolicyVersion": 2
     },
     {
       "id": "doi:10.1371/journal.pone.0362679",
@@ -17419,11 +17824,23 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 4,
-      "figure": null,
-      "figureCheckedAt": "",
-      "figureCheckStatus": "source-unavailable",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2324/13858326/3b94b0212abc/biology-15-02261-g001.webp",
+        "label": "Figure 1",
+        "caption": "Characterization of the ASFV-permissive porcine kidney-derived cell clone pKC-F9. ( A ) Comparison of ASFV susceptibility between pKC mixed-population (p.27) and pKC-F9 (p.35). Cells were infected with rASFV-mChNluc at an MOI of 0.5. The representative fluorescence images were acquired at 2 dpi. The mCherry-positive infected cells (mCh) are shown in red, and nuclei were counterstained with Hoechst (blue). Viral titer was monitored at indicated time points by qPCR. ( B ) pKC mixed-population (p.27) and pKC-F9 (p.35) were infected with wild-type ASFV (wtASFV) at an MOI of 0.5. ASFV protein was detected at 3 dpi by IFA using an α-p30 antibody (green), with nuclei counterstained with Hoechst (blue). ( C ) Representative morphology of pKC-F9 cells during long-term serial passaging at passages 35, 50, and 80 (p.35, p.50, and p.80). Scale bars = 100 μm. ( D ) Doubling times of pKC-F9 cells at different passages. ( E ) Susceptibility of pKC-F9 cells at different passages to rASFV-mChNluc infection at an MOI of 0.5. Viral titer was measured by qPCR at indicated time points. LOD = limit of detection. Data are presented as mean ± SD, with error bars indicating variability among replicates. Viral DNA copies/mL in ( A ), ( B ), and ( E ) were compared between the corresponding cell groups at each time point. Asterisks indicate statistically significant differences between pKC-F9 and the pKC mixed-population or different passage of pKC-F9 at the corresponding time points (* p p",
+        "sourceUrl": "https://europepmc.org/articles/PMC13858326#biology-15-02261-f001",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "© 2026 by the authors.",
+        "verifiedAt": "2026-12-27T07:21:31.906Z"
+      },
+      "figureCheckedAt": "2026-12-27",
+      "figureCheckStatus": "verified",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figurePolicyVersion": 2
     },
     {
       "id": "doi:10.64898/2026.11.19.767710",
@@ -17848,11 +18265,23 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 9,
-      "figure": null,
-      "figureCheckedAt": "",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e97c/13851979/ee61eca612c6/41588_2026_2836_Fig1_HTML.webp",
+        "label": "Fig. 1",
+        "caption": "Single-cell multi-omics atlas of the human fetal and adult bone marrow. a , Schematic of study design. Multi-omics profiling (scRNA-seq, scVDJ-seq and scATAC-seq) from fetal and adult bone marrow and integrated with publicly available scRNA-seq datasets to define (1) B cell states; (2) antigen receptor repertoire; (3) comparison of fetal and adult B lymphopoiesis trajectories; (4) reconstruction of gene regulatory networks; (5) mapping of B cell and bone marrow niche interactions; and (6) development of protocols for in vitro B cell modeling. b , List of datasets analyzed, with donor and cell counts per dataset. c , Batch-corrected uniform manifold approximation and projection (UMAP) of the integrated bone marrow scRNA-seq data. d , Schematic illustration of the B cell differentiation process in fetal and adult bone marrow. ELPs and preProB cells are only defined in the fetal bone marrow. CLPs and preProB-like cells are only defined in the adult bone marrow. e , Batch-corrected UMAP embedding of the HS cell differentiation to B cells containing exclusively cells sequenced for this study, colored by cell type (left) and their origin (right). f , Dot plot showing log-transformed, min–max-normalized expression of marker genes for adult preProB-like cells. Populations highlighted in gray were included in the differential gene expression analysis between fetal and adult bone marrow (log(fold change) > 1, adjusted P g , Batch-corrected UMAP showing expression of CD34, CD19 and MME (CD10). h , Flow cytometric analysis of the preProB and preProB-like population, shown for one representative fetal and adult bone marrow donor. Representative gating strategy is shown in Extended Data Fig. 5c . i , Frequency of fetal preProB cells and adult preProB-like cells as a percentage of CD34 + cytoplasmic (cy)IgM − cells in fetal ( n = 7) and adult ( n = 7) bone marrow donors. Data were analyzed using a two-sided Mann–Whitney test and depicted as *** P = 0.0006. j , Median fluorescence intensity (MFI) for CD38, CD24 and PAX5 measured in indicated subpopulations of fetal and adult bone marrow. Data are shown as the mean of seven biological replicates; error bars, s.e.m. k , Box plot of the proportion of cells with productive or nonproductive heavy chain ( IGH ) and light chain ( IGK or IGL ). Orange color represents fetal samples; blue color represents adult samples. Each point represents one donor sample ( n = 10–14). Boxes capture the first to third quartiles, and whiskers span a further 1.5× interquartile range on each side of the box. Statistical significance is defined using a generalized linear model, with P values calculated with a two-sided Wald test; differences are indicated by asterisks (* P P P l , Box plot representing the inverse Simpson index for a group of early (largePreB and smallPreB) and late (immatureB and preNaiveB) B cell progenitors. Orange color represents fetal samples; blue color represents adult samples. Each point represents one donor sample ( n = 8–10). Boxes capture the first to third quartiles, and whiskers span a further 1.5× interquartile range on each side of the box. Statistical significance is defined using a generalized linear model, with P values calculated with a two-sided Wald test. BM, bone marrow; yo, years old; MPP, multipotent progenitor; CMP, common myeloid progenitor; MEMP, megakaryocyte–erythorid–mast progenitor; GMP, granulocyte–monocyte progenitor; LMPP, lympho-myeloid primed progenitor; Eo, eosinophil; Baso, basophil; MK, megakaryocyte; MOP, myeloid progenitor; PDC, plasmacytoid dendritic cell; CDP, common dendritic cell; DC1, dendritic cell type 1; DC2, dendritic cell type 2; ILC3, innate lymphoid cell type 3; NK, natural killer; NKT, natural killer-T; T-DP, T cell double positive; T reg , regulatory T cell; EC/Endo, endothelial; MSC, mesenchymal stromal cell; VSMC, vascular smooth muscle cell; Pre, precursor; IGH , immunoglobulin heavy locus; IGK , immunoglobulin kappa locus; IGL , immunoglobulin lambda locus. Source data",
+        "sourceUrl": "https://europepmc.org/articles/PMC13851979#Fig1",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "© The Author(s) 2026",
+        "verifiedAt": "2026-12-27T07:21:31.645Z"
+      },
+      "figureCheckedAt": "2026-12-27",
       "firstSeen": "2026-12-04",
       "jatsUrl": "",
-      "figureCheckStatus": "source-unavailable"
+      "figureCheckStatus": "verified",
+      "figurePolicyVersion": 2
     },
     {
       "id": "doi:10.1128/jvi.00959-26",
@@ -18443,9 +18872,21 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 7,
-      "figure": null,
-      "figureCheckedAt": "",
-      "figureCheckStatus": "source-unavailable",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1601/13873748/d686bf9ff084/fneur-17-1945159-g001.webp",
+        "label": "Figure 1",
+        "caption": "Single-cell transcriptomic landscape of TBI-affected brain tissues (A) UMAP visualization of brain cell clusters in TBI and control groups. (B) UMAP showing the distribution of brain cell populations in TBI and control groups. (C) dot plot depicting the expression of marker genes for each cell type. (D) proportion analysis of major cell populations in TBI and control groups, showing differential cell distribution between the two conditions.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13873748#fig1",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "Copyright © 2026 Zhang, Pan, Chen, Yang, Huang and Wang.",
+        "verifiedAt": "2026-12-27T07:22:04.030Z"
+      },
+      "figureCheckedAt": "2026-12-27",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified",
       "firstSeen": "2026-12-18",
       "jatsUrl": ""
     },
@@ -18767,9 +19208,21 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 4,
-      "figure": null,
-      "figureCheckedAt": "",
-      "figureCheckStatus": "source-unavailable",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ada2/13873605/6936b950b915/fimmu-17-1974238-g001.webp",
+        "label": "Figure 1",
+        "caption": "Single-cell atlas of PBMCs across disease states in gout patients. (A) Schematic illustration of study design. (B) UMAP visualization of all samples’ single-cell RNA sequencing data, color-coded by cell type. (C) Distribution of cell counts across clusters. (D) Heatmap depicting marker gene expression across major cell types. Color intensity reflects normalized mean expression of marker genes within each cell type; dot size corresponds to the proportion of cells expressing the respective marker gene within each cluster. (E) Abundance changes of defined cell types across sample groups. (F) UMAP visualization of Mono_C1 and Mono_C2 clusters across experimental groups.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13873605#f1",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "Copyright © 2026 Lei, Liu, Chen, Zhou, Li, Zhang, Qing and Duan.",
+        "verifiedAt": "2026-12-27T07:22:03.973Z"
+      },
+      "figureCheckedAt": "2026-12-27",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified",
       "firstSeen": "2026-12-18",
       "jatsUrl": ""
     },
@@ -18931,9 +19384,21 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 14,
-      "figure": null,
-      "figureCheckedAt": "",
-      "figureCheckStatus": "source-unavailable",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4abe/13896770/b1ccf0a46d22/AJI-96-e70369-g003.webp",
+        "label": "FIGURE 1",
+        "caption": "THP‐1 macrophages were stimulated for 4hr with GBS. (A) Supernatants were harvested for ELISA analysis (IL‐8, IL‐1β, TNF) ( n = 8). Cells were fixed for scRNAseq ( n = 4). (B) Uniform Manifold Approximation and Projection (UMAP) of scRNA‐seq transcriptomic data of control and stimulated cells. (C) UMAP of scRNA‐seq transcriptomic data of control and stimulated cells split by condition to more clearly show overlap. (D) Differentially expressed genes in stimulated cells relative to control cells. Significance cutoff was p‐val adj ≤ 10 −3 and |log 2 (FC)| ≥ 1. STATS : (A) Paired t‐test between control and GBS‐stimulated; mean ± SEM; **",
+        "sourceUrl": "https://europepmc.org/articles/PMC13896770#aji70369-fig-0001",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "© 2026 The Author(s). American Journal of Reproductive Immunology published by John Wiley & Sons Ltd.",
+        "verifiedAt": "2026-12-27T07:22:01.340Z"
+      },
+      "figureCheckedAt": "2026-12-27",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified",
       "firstSeen": "2026-12-24",
       "jatsUrl": ""
     },
@@ -19125,9 +19590,21 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 12,
-      "figure": null,
-      "figureCheckedAt": "",
-      "figureCheckStatus": "source-unavailable",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/fe46/13895125/bf592325ea27/CNS-32-e71338-g005.webp",
+        "label": "FIGURE 1",
+        "caption": "Identification of two ribonuclease clusters by unsupervised clustering in multi‐center cohorts. (A) Expression differences of the 12 ribonuclease molecules among LGG, glioblastoma, and normal brain tissues. (B) Correlation between these 12 ribonuclease molecules. (C) The heatmap showed the prognostic value of all ribonuclease genes in six cohorts. (D, E) The scatterplots showed the expression baseline of the six cohorts before (D) and after (E) removing the batch effect. (F) PCA for the transcriptome profiles of ribonuclease clusters in the meta‐cohort revealed a significant expression variation between the two clusters. (G) The Kaplan–Meier curves revealed significant prognostic differences between the two ribonuclease clusters in meta‐cohort. (H) The heatmap demonstrated the relationships between the two ribonuclease family phenotypes, clinicopathologic characteristics, and the expression variations of the 12 ribonuclease‐related genes. The top portion represented Fisher's exact test. The lower portion indicated the Wilcoxon rank‐sum test. *** p p p",
+        "sourceUrl": "https://europepmc.org/articles/PMC13895125#cns71338-fig-0001",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "© 2026 The Author(s). CNS Neuroscience & Therapeutics published by John Wiley & Sons Ltd.",
+        "verifiedAt": "2026-12-27T07:22:05.172Z"
+      },
+      "figureCheckedAt": "2026-12-27",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified",
       "firstSeen": "2026-12-23",
       "jatsUrl": ""
     },
@@ -19193,9 +19670,21 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 12,
-      "figure": null,
-      "figureCheckedAt": "",
-      "figureCheckStatus": "source-unavailable",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/044e/13895944/fa5e139c6ddb/JCMM-30-e71492-g006.webp",
+        "label": "FIGURE 1",
+        "caption": "Single‐cell transcriptomic profiling reveals cellular heterogeneity across thyroid‐associated tissues. (A) UMAP visualization of single‐cell RNA‐sequencing data across four sample types: HT, lymph node (LN), papillary thyroid carcinoma tumour (PTC_T) and peritumoral thyroid tissue (PTC_P). Eleven major cell types were identified, including T cells, B cells, plasma cells, pro‐B cells, macrophages, monocytes, pDCs, endothelial cells, fibroblasts, smooth muscle cells (SMC) and thyrocytes. (B) Dot plot showing the expression of representative marker genes across the identified cell types. Dot size reflects the percentage of cells expressing the gene and colour intensity indicates average expression level. (C) Stacked bar plot showing the distribution of major cell types across HT, LN, PTC_P and PTC_T samples. (D) Violin plots illustrating the expression levels of canonical marker genes across different cell types. (E) Observed‐to‐expected (Ro/e) ratio analysis indicating relative enrichment or depletion of cell types across sample groups. Permutation‐based statistical testing ( n = 1000 random permutations) was performed to evaluate whether the observed cell‐type proportions significantly deviated from expected background frequencies. (F) Group‐specific proportion of each cell type, showing distinct immune and stromal composition patterns between autoimmune and tumour samples.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13895944#jcmm71492-fig-0001",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "© 2026 The Author(s). Journal of Cellular and Molecular Medicine published by Foundation for Cellular and Molecular Medicine and John Wiley & Sons Ltd.",
+        "verifiedAt": "2026-12-27T07:22:06.037Z"
+      },
+      "figureCheckedAt": "2026-12-27",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified",
       "firstSeen": "2026-12-24",
       "jatsUrl": ""
     },
@@ -19493,6 +19982,30 @@
       "jatsUrl": "",
       "figurePolicyVersion": 2,
       "figureCheckStatus": "no-reusable-figure"
+    },
+    {
+      "id": "doi:10.1002/cns.71320",
+      "title": "Integrated Multi-Omics Reveals a Shared Calcium-Immune Dysregulation Axis Linking Atrial Fibrillation and Alzheimer's Disease.",
+      "authors": "Wang Y, Deng L, Ou H, Chen F, Lei P, Yin Z.",
+      "abstract": "Objectives This study aimed to identify shared genetic drivers and pathological mechanisms linking atrial fibrillation (AF) and Alzheimer's disease (AD), focusing on calcium dysregulation and immune inflammation. Design and methods Integrated bioinformatics analysis was performed on transcriptomic datasets from AD (GSE5281, GSE122063) and AF (GSE31821, GSE41177, GSE79768) cohorts. Differential expression analysis and weighted gene co-expression network analysis (WGCNA) identified conserved genes. Functional enrichment, protein-protein interaction networks, and machine learning (LASSO regression, SVM-RFE) prioritized hub genes. Immune infiltration was assessed via CIBERSORT, with single-cell validation using the DISCO database. Molecular docking simulated drug-target interactions. Hub genes were validated at the protein level by Western blot in APP/PS1 mice and ACh-CaCl 2 -induced AF rats. Results Fifty-two common driver genes were identified. Enrichment analysis revealed dysregulation in calcium signaling (SYT4, CALM1), immune inflammation (CXCR4, CCR3), and synaptic function (CD200). Five hub genes (PPIB, ALDH1A1, CXCR4, CD200, BEX5) were validated: in AD, BEX5, CD200, and CXCR4 showed AUCs > 0.70; in AF, all five genes achieved AUCs > 0.70. Both diseases exhibited altered immune landscapes. Western blotting confirmed CXCR4 upregulation and CD200 downregulation in both models, corroborating the transcriptomic predictions. Molecular docking confirmed strong binding affinity of gallic acid and eugenol with ALDH1A1. Conclusions This study reveals a shared molecular axis of calcium dysregulation and immune dysfunction in AF and AD. The five-gene panel can distinguish AD and AF patients from healthy controls individually and may serve as potential shared biomarkers for AD and AF.",
+      "date": "2026-12-01",
+      "dateLabel": "Published",
+      "doi": "10.1002/cns.71320",
+      "url": "https://doi.org/10.1002/cns.71320",
+      "source": "Europe PMC",
+      "venue": "CNS neuroscience & therapeutics",
+      "publicationType": "Journal article",
+      "version": "",
+      "license": "",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": false,
+      "inEuropePmc": false,
+      "categories": [
+        "Single-cell immunology"
+      ],
+      "relevanceScore": 10,
+      "firstSeen": "2026-12-27"
     },
     {
       "id": "doi:10.1002/ctm2.70918",
@@ -19913,10 +20426,11 @@
       ],
       "relevanceScore": 9,
       "figure": null,
-      "figureCheckedAt": "",
+      "figureCheckedAt": "2026-12-27",
       "firstSeen": "2026-12-04",
       "jatsUrl": "",
-      "figureCheckStatus": "source-unavailable"
+      "figureCheckStatus": "no-reusable-figure",
+      "figurePolicyVersion": 2
     },
     {
       "id": "doi:10.1038/s41592-026-03328-y",
@@ -20022,11 +20536,23 @@
         "Repertoire & clonal dynamics"
       ],
       "relevanceScore": 9,
-      "figure": null,
-      "figureCheckedAt": "",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d24b/13856102/cabd92455eac/msag295f1.webp",
+        "label": "Figure 1",
+        "caption": "Detecting entrenchment at germline divergent sites using DASM selection factors. a) When V genes have different germline amino acids at homologous positions, epistatic interactions can cause substitutions toward the other V gene’s germline state to be strongly selected against in each genetic background. Examining entropy across sites reveals regions with germline diversity; entrenchment analysis requires such diversity at a site. We select site 50, which has germline diversity, as an example for this figure; in this example it contains a tryptophan (W), a glycine (G), an arginine (R) or other less common options, depending on the V gene. b) To test entrenchment between every two options, for example tryptophan and glycine, we compare the selection on a germline W mutating to G versus a germline G mutating to W. Three outcomes are possible: diversifying selection at the site (substitutions in both directions are favored), directional selection (one amino acid is always preferred), or entrenchment, where both reciprocal substitutions are disfavored, indicating the site resists change toward its homologous state. c) Approach: we use a DASM model trained on clonal families across all V family types to predict selection factors per site, running inference on a held-out test dataset. Sequences are divided by their germline amino acid at the site of interest, if unmutated at that site. We then examine what DASM predicts as the selection factor at the site: in this site 50 example for W → G in one group and G → W in the other.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13856102#msag295-F1",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "© The Author(s) 2026. Published by Oxford University Press on behalf of Society for Molecular Biology and Evolution.",
+        "verifiedAt": "2026-12-27T07:22:34.451Z"
+      },
+      "figureCheckedAt": "2026-12-27",
       "firstSeen": "2026-12-02",
       "jatsUrl": "",
-      "figureCheckStatus": "source-unavailable"
+      "figureCheckStatus": "verified",
+      "figurePolicyVersion": 2
     },
     {
       "id": "doi:10.1096/fj.202602973r",
@@ -20764,9 +21290,21 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 7,
-      "figure": null,
-      "figureCheckedAt": "",
-      "figureCheckStatus": "source-unavailable",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/11b0/13869099/3813597aa800/JBT-40-e71193-g004.webp",
+        "label": "Figure 1",
+        "caption": "Basic characterization of mucosa‐associated microbial composition in non‐tumor colorectal mucosa and CRC tumor mucosa. (A) Workflow of mucosal 16S rRNA sequencing‐data analysis; (B) Rarefaction curves assessing sequencing depth and coverage; (C) Venn diagram showing the distribution and overlap of OTUs between tissue groups; (D) Phylogenetic tree illustrating the taxonomic distribution of dominant phyla across mucosal samples. Non‐tumor mucosa group, n = 20; CRC tumor mucosa group, n = 20.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13869099#jbt71193-fig-0001",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "license": "CC BY-NC",
+        "nonCommercial": true,
+        "noDerivatives": false,
+        "credit": "© 2026 The Author(s). Journal of Biochemical and Molecular Toxicology published by Wiley Periodicals LLC.",
+        "verifiedAt": "2026-12-27T07:23:13.622Z"
+      },
+      "figureCheckedAt": "2026-12-27",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified",
       "firstSeen": "2026-12-18",
       "jatsUrl": ""
     },
@@ -21013,11 +21551,23 @@
         "Immunotherapy"
       ],
       "relevanceScore": 7,
-      "figure": null,
-      "figureCheckedAt": "",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e36a/13842049/52c6a819c909/noag173f7.webp",
+        "label": "Graphical Abstract",
+        "caption": "",
+        "sourceUrl": "https://europepmc.org/articles/PMC13842049#noag173-F7",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "© The Author(s) 2026. Published by Oxford University Press on behalf of the Society for Neuro-Oncology.",
+        "verifiedAt": "2026-12-27T07:22:58.833Z"
+      },
+      "figureCheckedAt": "2026-12-27",
       "firstSeen": "2026-12-08",
       "jatsUrl": "",
-      "figureCheckStatus": "source-unavailable"
+      "figureCheckStatus": "verified",
+      "figurePolicyVersion": 2
     },
     {
       "id": "doi:10.1093/neuonc/noag202",
@@ -21041,11 +21591,23 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 7,
-      "figure": null,
-      "figureCheckedAt": "",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6300/13842047/ce725dc1b61c/noag202f7.webp",
+        "label": "Graphical Abstract",
+        "caption": "",
+        "sourceUrl": "https://europepmc.org/articles/PMC13842047#noag202-F7",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "license": "CC BY-NC",
+        "nonCommercial": true,
+        "noDerivatives": false,
+        "credit": "© The Author(s) 2026. Published by Oxford University Press on behalf of the Society for Neuro-Oncology.",
+        "verifiedAt": "2026-12-27T07:23:13.915Z"
+      },
+      "figureCheckedAt": "2026-12-27",
       "firstSeen": "2026-12-08",
       "jatsUrl": "",
-      "figureCheckStatus": "source-unavailable"
+      "figureCheckStatus": "verified",
+      "figurePolicyVersion": 2
     },
     {
       "id": "doi:10.1096/fj.202505065r",
@@ -21204,11 +21766,23 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 7,
-      "figure": null,
-      "figureCheckedAt": "",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/559a/13855660/23f9f0cbfae6/ACEL-25-e70887-g003.webp",
+        "label": "FIGURE 1",
+        "caption": "Aging mice exhibit aggravated liver injury and inflammatory responses after HIRI. (A) Schematic illustration of the murine partial warm HIRI model. (B) Serum ALT and AST levels in young and aging mice after HIRI. (C) Serum IL‐6, TNF‐α, and IL‐1β concentrations at 6 h after reperfusion. (D) Hepatic mRNA expression levels of Il6 , Il1b , and Tnf . (E) Representative hematoxylin and eosin (H&E) staining images and corresponding Suzuki scores of liver tissues. (F) Gene set enrichment analysis (GSEA) of apoptosis and inflammatory response‐related gene sets in liver tissues from Aging HIRI versus Young HIRI mice. In GSEA plots, p values displayed as 0 indicate values below the reporting resolution, rather than exact zeros. (G) Volcano plot of differentially expressed genes (DEGs) between Aging HIRI and Young HIRI groups. (H) GO enrichment analysis of upregulated and downregulated DEGs. (I) KEGG pathway enrichment analysis of DEGs. (J) Heatmap of representative genes associated with inflammatory responses, apoptosis, and oxidative stress. Quantitative data are presented as mean ± SEM. Significance: * p p p p",
+        "sourceUrl": "https://europepmc.org/articles/PMC13855660#acel70887-fig-0001",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "© 2026 The Author(s). Aging Cell published by the Anatomical Society and John Wiley & Sons Ltd.",
+        "verifiedAt": "2026-12-27T07:23:28.781Z"
+      },
+      "figureCheckedAt": "2026-12-27",
       "firstSeen": "2026-12-18",
       "jatsUrl": "",
-      "figureCheckStatus": "source-unavailable"
+      "figureCheckStatus": "verified",
+      "figurePolicyVersion": 2
     },
     {
       "id": "doi:10.1136/gutjnl-2025-337595",
@@ -21442,10 +22016,23 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 7,
-      "figure": null,
-      "figureCheckedAt": "",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/05c2/13852378/a16b9bbde065/10.1177_20420188261512041-fig1.webp",
+        "label": "Figure 1.",
+        "caption": "Workflow for applying single-cell (scRNA-seq) and spatial transcriptomics (ST) applications in AITD. PBMCs, peripheral blood mononuclear cells; FNA, fine-needle aspiration.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13852378#fig1-20420188261512041",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "© The Author(s) 2026",
+        "verifiedAt": "2026-12-27T07:23:24.165Z"
+      },
+      "figureCheckedAt": "2026-12-27",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified"
     },
     {
       "id": "doi:10.1182/blood.2026033685",
@@ -21496,10 +22083,23 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 7,
-      "figure": null,
-      "figureCheckedAt": "",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e79e/13871269/153ae4cb2016/BLOODA_ADV-2026-020503-ga1.webp",
+        "label": "Article figure",
+        "caption": "",
+        "sourceUrl": "https://europepmc.org/articles/PMC13871269#undfig1",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "license": "CC BY-NC-ND",
+        "nonCommercial": true,
+        "noDerivatives": true,
+        "credit": "© 2026 American Society of Hematology. Published by Elsevier Inc. Licensed under Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0), permitting only noncommercial, nonderivative use with attribution. All other rights reserved.",
+        "verifiedAt": "2026-12-27T07:23:49.369Z"
+      },
+      "figureCheckedAt": "2026-12-27",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified"
     },
     {
       "id": "doi:10.14814/phy2.71255",
@@ -21523,8 +22123,21 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 7,
-      "figure": null,
-      "figureCheckedAt": "",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b67b/13894030/63ea9d7bd013/PHY2-14-e71255-g004.webp",
+        "label": "FIGURE 1",
+        "caption": "Gastrocnemius muscles of mice with FAL injury are hypoxic, necroptotic, and inflamed. (a) H&E staining revealed immune cell infiltration in the gastrocnemius muscle of FAL mice. The boxed regions are shown at higher magnification on the bottom for detailed visualization. Scale bar = 100 μm (top, low magnification) and 50 μm (bottom, high magnification). (b) qPCR analysis showed increased Hif1a expression across rostral‐mid‐caudal gastrocnemius regions of FAL‐ versus Sham‐operated mice. N = 3 animals per group. (c) qPCR analysis showed increased Ripk1 , Ripk3 , and Mlkl expression across rostral‐mid‐caudal gastrocnemius regions of FAL‐ versus Sham‐operated mice. N = 3 animals per group. (d) Representative western blot for phosphorylated MLKL (p‐MLKL), with VINCULIN as loading controls, in the gastrocnemius muscle of Sham and FAL‐operated mice. N = 4 animals per group. (e) Quantification shows increased p‐MLKL in the gastrocnemius muscle of FAL‐ versus Sham‐operated mice normalized to VINCULIN. a.u: Indicate arbitrary units. N = 4 animals per group. Data are expressed as mean ± SEM. Exact p ‐values for significant comparisons are indicated on the graphs. Each dot represents an individual mouse.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13894030#phy271255-fig-0001",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "© 2026 The Author(s). Physiological Reports published by Wiley Periodicals LLC on behalf of The Physiological Society and the American Physiological Society.",
+        "verifiedAt": "2026-12-27T07:23:54.085Z"
+      },
+      "figureCheckedAt": "2026-12-27",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified",
       "firstSeen": "2026-12-23",
       "jatsUrl": ""
     },
@@ -21550,10 +22163,23 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 7,
-      "figure": null,
-      "figureCheckedAt": "",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f3cf/13840207/d4d58b8e3b85/JIR-19-655617-g0001.webp",
+        "label": "Figure 1",
+        "caption": "Reduced serum TET2 levels and elevated inflammatory factors in patients with psoriasis. ( A ) Serum TET2 levels in healthy controls (normal, n=29) and patients with psoriasis (psoriasis, n=81). ( B – D ) Serum levels of IL-17A, IL-23, and IFN-γ in the two groups. ( E ) ROC curves of TET2, IL-17A, IL-23, IFN-γ, and their combined model for discriminating psoriasis patients from healthy controls. Data are presented as mean ± SD. Comparisons between groups were performed using the unpaired two-tailed Student’s t-test. *P",
+        "sourceUrl": "https://europepmc.org/articles/PMC13840207#f0001",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "license": "CC BY-NC",
+        "nonCommercial": true,
+        "noDerivatives": false,
+        "credit": "© 2026 Yang et al.",
+        "verifiedAt": "2026-12-27T07:23:47.429Z"
+      },
+      "figureCheckedAt": "2026-12-27",
       "firstSeen": "2026-12-07",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified"
     },
     {
       "id": "doi:10.2147/vhrm.s628329",
@@ -21577,10 +22203,23 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 7,
-      "figure": null,
-      "figureCheckedAt": "",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e2f7/13840045/d94771d3e8af/VHRM-22-628329-g0001.webp",
+        "label": "Figure 1",
+        "caption": "Flow diagram of data processing.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13840045#f0001",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "license": "CC BY-NC",
+        "nonCommercial": true,
+        "noDerivatives": false,
+        "credit": "© 2026 Jiang et al.",
+        "verifiedAt": "2026-12-27T07:24:11.523Z"
+      },
+      "figureCheckedAt": "2026-12-27",
       "firstSeen": "2026-12-07",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified"
     },
     {
       "id": "doi:10.3389/fcell.2026.1879122",
@@ -21605,8 +22244,21 @@
         "Antigen & receptor prediction"
       ],
       "relevanceScore": 7,
-      "figure": null,
-      "figureCheckedAt": "",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9ebf/13871163/7beefa5614a0/fcell-14-1879122-g001.webp",
+        "label": "FIGURE 1",
+        "caption": "FARSB is upregulated and prognostically relevant in gastric cancer. (A) Boxplot showing the expression levels of AARS family genes between gastric cancer and normal gastric tissues in the integrated GEO discovery cohort. (B) Heatmap showing the expression pattern of representative dysregulated AARS genes across tumor and normal samples. Rows represent genes and columns represent samples; gene expression was scaled by row z-score. (C) Ranked lollipop plot showing differential expression effect sizes of AARS family members between gastric cancer and normal tissues. The x-axis indicates log2 fold change, and point size represents −log10 adjusted P value. (D) Kaplan–Meier overall survival analysis of TCGA-STAD patients stratified into FARSB-high and FARSB-low groups according to the median FARSB expression level. The P value was calculated by the log-rank test. For differential expression analyses, two-sided Wilcoxon rank-sum tests were used, and P values were adjusted by the Benjamini–Hochberg method. *P",
+        "sourceUrl": "https://europepmc.org/articles/PMC13871163#F1",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "Copyright © 2026 Wu, Zhao, Xue, Liu, Yu, Lv, Wang, Song and Sun.",
+        "verifiedAt": "2026-12-27T07:24:04.114Z"
+      },
+      "figureCheckedAt": "2026-12-27",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified",
       "firstSeen": "2026-12-18",
       "jatsUrl": ""
     },
@@ -21636,6 +22288,7 @@
       "relevanceScore": 7,
       "figure": null,
       "figureCheckedAt": "",
+      "figureCheckStatus": "source-unavailable",
       "firstSeen": "2026-12-18",
       "jatsUrl": ""
     },
@@ -21661,10 +22314,23 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 7,
-      "figure": null,
-      "figureCheckedAt": "",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/02b5/13858910/8425e5c27495/ijms-27-10859-g001.webp",
+        "label": "Figure 1",
+        "caption": "From anatomy-based management toward etiology-informed research and clinical strategies: The initiating cause of conventional human abdominal aortic aneurysm (AAA) remains unknown, although self-derived or microbial antigens may contribute to inflammation and structural destruction of the aortic wall. Current management relies primarily on imaging surveillance and open surgical or endovascular repair for rupture prevention. Antigen discovery guided by lesion-derived T-cell receptors (TCRs) could identify antigens recognized by clonally expanded T cells in human AAA. Subsequent studies would be required to determine whether these antigen-specific responses initiate AAA, amplify established disease, or arise secondarily to tissue injury. Following causal validation, antigen discovery could support preventive or immunomodulatory research, etiology-informed therapeutic development, experimental modeling, and prospective evaluation of circulating immune biomarkers.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13858910#ijms-27-10859-f001",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "© 2026 by the author.",
+        "verifiedAt": "2026-12-27T07:24:36.215Z"
+      },
+      "figureCheckedAt": "2026-12-27",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified"
     },
     {
       "id": "doi:10.3390/ijms272310887",
@@ -21688,10 +22354,23 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 7,
-      "figure": null,
-      "figureCheckedAt": "",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/78cb/13859916/4ff3f32c4c82/ijms-27-10887-g001.webp",
+        "label": "Figure 1",
+        "caption": "Bronchial biopsy sample characteristics by scRNA-seq technique. ( a ) Uniform Manifold Approximation and Projection (UMAP) representation of 18,477 cells from bronchial biopsy samples collected from 3 severe eosinophilic asthmatic patients, before starting treatment with a biological drug. UMAP representation of 2886 cells from bronchial biopsy samples collected from 3 severe eosinophilic asthmatic patients, after failing treatment with an anti-IL-5/anti-IL-5Rα therapy; ( b ) column bar graph showing cell type proportion in asthmatic patients who have not received biologic therapy (naïve) and asthmatic patients who have previously failed treatment with an anti-IL-5/anti-IL-5Rα therapy (failure). Data from each patient is represented by a different black symbol.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13859916#ijms-27-10887-f001",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "© 2026 by the authors.",
+        "verifiedAt": "2026-12-27T07:24:21.520Z"
+      },
+      "figureCheckedAt": "2026-12-27",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified"
     },
     {
       "id": "doi:10.34133/research.1484",
@@ -21999,7 +22678,11 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 6,
-      "firstSeen": "2026-12-18"
+      "firstSeen": "2026-12-18",
+      "figure": null,
+      "figureCheckedAt": "2026-12-27",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "no-reusable-figure"
     },
     {
       "id": "doi:10.1096/fj.202601769r",
@@ -22050,10 +22733,23 @@
         "Systems immunology"
       ],
       "relevanceScore": 5,
-      "figure": null,
-      "figureCheckedAt": "",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0562/13852863/f9b18611d359/CAM4-15-e72524-g002.webp",
+        "label": "FIGURE 1",
+        "caption": "Study flowchart and analytical framework. CEA, carcinoembryonic antigen; CA19‐9, carbohydrate antigen 19–9; CRP, C‐reactive protein; WBC, white blood cell count; ROC, receiver operating characteristic curve; AUC, area under the curve; PPV, positive predictive value; NPV, negative predictive value; DCA, decision curve analysis; SHAP, Shapley additive explanations; KM, Kaplan–Meier.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13852863#cam472524-fig-0001",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "license": "CC BY-NC-ND",
+        "nonCommercial": true,
+        "noDerivatives": true,
+        "credit": "© 2026 The Author(s). Cancer Medicine published by John Wiley & Sons Ltd.",
+        "verifiedAt": "2026-12-27T07:24:48.272Z"
+      },
+      "figureCheckedAt": "2026-12-27",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified"
     },
     {
       "id": "doi:10.1002/cbdv.71997",
@@ -22079,6 +22775,7 @@
       "relevanceScore": 5,
       "figure": null,
       "figureCheckedAt": "",
+      "figureCheckStatus": "source-unavailable",
       "firstSeen": "2026-12-21",
       "jatsUrl": ""
     },
@@ -22497,8 +23194,21 @@
         "Systems immunology"
       ],
       "relevanceScore": 5,
-      "figure": null,
-      "figureCheckedAt": "",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4635/13870135/59dcdeebe697/fcell-14-1946948-g001.webp",
+        "label": "FIGURE 1",
+        "caption": "Analytical workflow. (A) Data sources and their roles. (B) Candidate selection under the age- and sex-adjusted model, with the pathway-informed and network-informed routes and the resulting 30-gene panel. (C) Supporting analyses. (D) Pilot assessment of capsule tissue.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13870135#F1",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "Copyright © 2026 Hou, Zhang, Li, Nuerlan, Zhang and Wang.",
+        "verifiedAt": "2026-12-27T07:24:43.395Z"
+      },
+      "figureCheckedAt": "2026-12-27",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified",
       "firstSeen": "2026-12-18",
       "jatsUrl": ""
     },
@@ -22554,7 +23264,8 @@
       "figure": null,
       "figureCheckedAt": "",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "doi:10.3390/molecules31234391",
@@ -22578,10 +23289,23 @@
         "Antigen & receptor prediction"
       ],
       "relevanceScore": 5,
-      "figure": null,
-      "figureCheckedAt": "",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c8ea/13860973/e0f62726f8dd/molecules-31-04391-g001.webp",
+        "label": "Figure 1",
+        "caption": "Predicted complexes of the MOTS-c peptide with the TNFRSF14 and UL144 receptors. All panels show computational models generated in this study, not experimentally determined structures, and all contacts shown are predicted contacts. In all structural panels, the receptor is purple, and MOTS-c is pink; for space, the panels label TNFRSF14 as “TNFR” and MOTS-c as “Mots-c”. ( a ) Predicted model of the TNFRSF14–MOTS-c complex (top-ranked AlphaFold2-Multimer model; ipTM = 0.72, pTM = 0.82). The linear sequences of both chains are displayed below the model; residues with at least one atom within 4 Å of the partner chain are highlighted in green. Two further highlight colors appear in the receptor sequence: pale blue marks β-strands and the orange box marks a short helix, both assigned automatically by the ChimeraX sequence viewer from the secondary structure of the model. In TNFRSF14, the helix falls at P63–A64–M65; UL144 contains no helix in its model, which is why no orange box appears in panel ( b ). Neither color forms part of the interface analysis, and where a contacting residue also lies in a β-strand, the green interface highlighting takes precedence. The predicted interface residues fall within the CRD1 region implicated in BTLA binding. ( b ) Predicted model of the UL144–MOTS-c complex (top-ranked ColabFold model of 80; ipTM = 0.51, pTM = 0.73, actifpTM = 0.64). Sequences and the 4 Å green highlighting are as in ( a ). As for TNFRSF14, the predicted interface residues lie within the CRD region associated with BTLA binding. The lower interface confidence of this model, and its dependence on the neural network used, are reported in Section 2 and Supplementary Table S1 . ( c ) PAE-based contact visualization for the predicted TNFRSF14–MOTS-c complex. Lines connect residue pairs whose atoms lie within 8 Å of one another and are colored by the predicted aligned error of that residue pair: blue denotes low PAE (higher positional confidence) and yellow denotes higher PAE (lower confidence). The 8 Å criterion is applied to any pair of atoms, not to Cα–Cα distances, although each line is drawn between the Cα atoms of the paired residues. The color scale spans the full PAE range of the model, from 0 Å to approximately 30 Å. The inset shows the two-dimensional PAE matrix on the same scale, with darker blue denoting lower predicted error. The coloring reports model confidence only and carries no energetic interpretation. ( d ) PAE-based contacts for the predicted UL144–MOTS-c complex, displayed with the same 8 Å threshold and the same PAE color scale as in ( c ). This model shows fewer low-PAE (blue) contacts than the TNFRSF14 complex in ( c ), consistent with its lower ipTM. The contact network is presented as a candidate binding pose; it does not demonstrate a stable interaction. The inset shows the corresponding PAE matrix. ( e ) Predicted hydrogen bonds (green lines) in the TNFRSF14–MOTS-c model, identified in ChimeraX using the geometric criteria given in Section 4 , each annotated with the corresponding interatomic distance in Ångströms as reported by ChimeraX; the annotated values are hydrogen–acceptor distances, not donor–acceptor distances. Lines crossing between the two chains are inter-chain hydrogen bonds at the predicted interface; the shorter lines lying within a single chain are intra-chain hydrogen bonds and are not part of the interface analysis. A slight “explode” transformation separates the chains for visibility and does not alter any reported distance. ( f ) Predicted hydrogen bonds in the UL144–MOTS-c model, identified and annotated exactly as in ( e ). Fewer inter-chain hydrogen bonds are predicted than in the TNFRSF14 model. Whether this local polar network would stabilize the peptide at the CRD interface has not been assessed here and cannot be inferred from the static model.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13860973#molecules-31-04391-f001",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "© 2026 by the authors.",
+        "verifiedAt": "2026-12-27T07:25:06.850Z"
+      },
+      "figureCheckedAt": "2026-12-27",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified"
     },
     {
       "id": "doi:10.36721/pjps.2026.39.12.338.1",
@@ -23287,7 +24011,11 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 4,
-      "firstSeen": "2026-12-18"
+      "firstSeen": "2026-12-18",
+      "figure": null,
+      "figureCheckedAt": "2026-12-27",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "no-reusable-figure"
     },
     {
       "id": "doi:10.1002/alz71966_002918",
@@ -23311,7 +24039,11 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 4,
-      "firstSeen": "2026-12-18"
+      "firstSeen": "2026-12-18",
+      "figure": null,
+      "figureCheckedAt": "2026-12-27",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "no-reusable-figure"
     },
     {
       "id": "doi:10.1002/alz71969_001835",
@@ -23338,7 +24070,8 @@
       "figure": null,
       "figureCheckedAt": "",
       "firstSeen": "2026-12-21",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "doi:10.1002/alz71969_005146",
@@ -23363,9 +24096,11 @@
       ],
       "relevanceScore": 4,
       "figure": null,
-      "figureCheckedAt": "",
+      "figureCheckedAt": "2026-12-27",
       "firstSeen": "2026-12-21",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "no-reusable-figure"
     },
     {
       "id": "doi:10.1002/alz71969_005447",
@@ -23390,9 +24125,11 @@
       ],
       "relevanceScore": 4,
       "figure": null,
-      "figureCheckedAt": "",
+      "figureCheckedAt": "2026-12-27",
       "firstSeen": "2026-12-21",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "no-reusable-figure"
     },
     {
       "id": "doi:10.1002/alz71969_009022",
@@ -23417,9 +24154,11 @@
       ],
       "relevanceScore": 4,
       "figure": null,
-      "figureCheckedAt": "",
+      "figureCheckedAt": "2026-12-27",
       "firstSeen": "2026-12-21",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "no-reusable-figure"
     },
     {
       "id": "doi:10.1002/alz71969_009259",
@@ -23445,9 +24184,11 @@
       ],
       "relevanceScore": 4,
       "figure": null,
-      "figureCheckedAt": "",
+      "figureCheckedAt": "2026-12-27",
       "firstSeen": "2026-12-21",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "no-reusable-figure"
     },
     {
       "id": "doi:10.1002/alz71970_009985",
@@ -23471,7 +24212,11 @@
         "Systems immunology"
       ],
       "relevanceScore": 4,
-      "firstSeen": "2026-12-22"
+      "firstSeen": "2026-12-22",
+      "figure": null,
+      "figureCheckedAt": "2026-12-27",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "no-reusable-figure"
     },
     {
       "id": "doi:10.1002/cam4.72363",
@@ -23496,10 +24241,23 @@
         "Antigen & receptor prediction"
       ],
       "relevanceScore": 4,
-      "figure": null,
-      "figureCheckedAt": "",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e259/13839140/2638fdd8d615/CAM4-15-e72363-g003.webp",
+        "label": "FIGURE 1",
+        "caption": "Untreated GCC samples [H&E: Low power (A) and high power (B)] exhibit greater cellular components and corresponding cellular pleomorphism, among which syncytiotrophoblasts (triangles) are the most prominent. In contrast, post‐treatment drug‐resistant GCC samples [H&E: Low power (C) and high power (D)] tend to display more uniform cells, often resembling the morphological features and biological behavior of epithelioid trophoblastic tumor (ETT). In clinical practice, syncytiotrophoblasts are rarely observed in most drug‐resistant GCC samples, suggesting that different cellular components within GCC may have differential sensitivity to chemotherapeutic agents.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13839140#cam472363-fig-0001",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "license": "CC BY-NC-ND",
+        "nonCommercial": true,
+        "noDerivatives": true,
+        "credit": "© 2026 The Author(s). Cancer Medicine published by John Wiley & Sons Ltd.",
+        "verifiedAt": "2026-12-27T07:26:08.727Z"
+      },
+      "figureCheckedAt": "2026-12-27",
       "firstSeen": "2026-12-06",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified"
     },
     {
       "id": "doi:10.1002/fsn3.72591",
@@ -23659,10 +24417,23 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 4,
-      "figure": null,
-      "figureCheckedAt": "",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1255/13863556/28351df50471/gr1.webp",
+        "label": "Fig. 1",
+        "caption": "Clinicopathological and transcriptomic features of LVI in bladder cancer. (A) Flowchart of LVI assessment in TCGA-BLCA. Of the 413 cases screened, 285 had whole-slide images available for pathological review. Two pathologists assessed LVI status in these cases, classifying 153 as LVI-positive and 132 as LVI-negative. (B) Kaplan-Meier curves for overall and event-free survival stratified by LVI status in TCGA-BLCA. (C) Cox regression evaluating the prognostic contribution of LVI after clinicopathological adjustment. (D) Differential transcriptomic profiles of LVI-positive and LVI-negative TCGA-BLCA tumors. (E, F) Functional annotation of LVI-associated genes using GO and KEGG analyses. (G-I) Single-cell analysis of GSE222315 showing clustering, cell-type annotation, and LVI-status distribution. (J) LVI-stratified differential expression analysis in GSE222315 at the single-cell level.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13863556#fig0001",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "license": "CC BY-NC-ND",
+        "nonCommercial": true,
+        "noDerivatives": true,
+        "credit": "© 2026 The Authors. Published by Elsevier Inc.",
+        "verifiedAt": "2026-12-27T07:26:21.230Z"
+      },
+      "figureCheckedAt": "2026-12-27",
       "firstSeen": "2026-12-07",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified"
     },
     {
       "id": "doi:10.1016/j.yexmp.2026.105105",
@@ -24162,7 +24933,10 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 4,
-      "firstSeen": "2026-12-26"
+      "figure": null,
+      "figureCheckedAt": "",
+      "firstSeen": "2026-12-26",
+      "jatsUrl": ""
     },
     {
       "id": "doi:10.2337/db26-0636",
