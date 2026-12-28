@@ -1,28 +1,79 @@
 {
   "version": 2,
   "coverageStart": "2026-10-01",
-  "updatedThrough": "2026-12-27",
-  "generatedAt": "2026-12-27T07:26:21.231Z",
+  "updatedThrough": "2026-12-28",
+  "generatedAt": "2026-12-28T08:26:27.443Z",
   "timezone": "UTC",
   "status": "complete",
   "searchWindow": {
-    "start": "2026-12-14",
-    "end": "2026-12-27"
+    "start": "2026-12-15",
+    "end": "2026-12-28"
   },
   "sources": [
     {
       "name": "bioRxiv",
       "status": "ok",
-      "records": 508
+      "records": 459
     },
     {
       "name": "Europe PMC",
       "status": "ok",
-      "records": 613
+      "records": 595
     }
   ],
   "selection": "All retrieved papers with computational methods and a substantive immunology focus: immune terminology in the title, receptor-specific evidence, or multiple immune concepts or sentences in the abstract. Automatic topical relevance, not scientific-quality scoring. Dates are publication or preprint posting/revision dates, not historical website editions.",
   "papers": [
+    {
+      "id": "doi:10.64898/2026.12.17.774864",
+      "title": "Phenotypic and spatial mapping of macrophage populations in thyroid cancer identify an association between MARCO expression and outcome",
+      "authors": "Tigue, M. L.; Chi, C.; Chen, H.; Loberg, M. A.; Chen, S.-C.; Wu, C.-C.; Xu, G. J.; Wahoski, C. C.; Caroland, K. P.; Shaddy, S. M.; Netterville, J. L.; Rohde, S. L.; Solorzano, C. C.; Bischoff, L. A.; Baregamian, N.; Belcher, R. H.; Murphy, B. A.; Choe, J. H.; Wang, J. R.; Huang, E. C.; Kagohara, L. T.; Lee, E.; Sheng, Q.; Weiss, V. L.",
+      "abstract": "Tumor-associated macrophages (TAMs) are plastic immune cells that adopt diverse, tissue-specific states and shape the tumor microenvironment. The role of TAMs in thyroid cancer has been understudied despite the high incidence of this cancer. To better understand TAM biology across the spectrum of indolent papillary thyroid carcinoma (PTC) to lethal anaplastic thyroid carcinoma (ATC), we used an integrated single-cell RNA sequencing atlas to define four distinct TAM populations: FOLR2+, SPP1+MARCO+, CXCL10+, and IL1B+. We then used multiplex immunofluorescence and 10x Visium spatial transcriptomics to map their localization and predicted signaling. Finally, we assessed their association with clinical outcomes across three separate bulk sequencing cohorts. We found that all four macrophage populations were present in PTC and ATC, but macrophage composition and interactions shifted with histology. FOLR2+ macrophages showed histology-dependent patterns of cancer-associated fibroblast (CAF) co-localization and predicted signaling. SPP1+MARCO+ macrophages were found at necrotic borders in ATC, and MARCO expression was associated with shorter progression-free survival in the mixed-histology VUMC/UW cohort and in two PTC-only cohorts. CXCL10+ macrophages were enriched in lymphocyte-rich tissues and localized with T cells. Finally, IL1B+ macrophages co-localized with inflammatory cancer-associated fibroblasts (iCAFs) and supported an inflammatory niche that was tumor-distant. Overall, we defined and spatially mapped four distinct macrophage populations across well-differentiated and aggressive thyroid cancers and discovered MARCO expression was associated with poor outcome. This study provides crucial information about macrophage subtypes and their interactions within the tumor microenvironment, laying a foundation for improved diagnostics, prognostication, and immunotherapy for thyroid cancer.",
+      "date": "2026-12-27",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.12.17.774864",
+      "url": "https://doi.org/10.64898/2026.12.17.774864",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "1",
+      "license": "cc_no",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/27/2026.12.17.774864.source.xml",
+      "categories": [
+        "Single-cell immunology",
+        "Immunotherapy"
+      ],
+      "relevanceScore": 7,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "doi:10.64898/2026.12.18.775125",
+      "title": "Type I interferon reprograms lymphoid progenitors to drive cDC2 precursor expansion and cDC2 differentiation during inflammation",
+      "authors": "Hsiao, Y.-L.; Dzhagalov, I. L.; Lee, C.-K.",
+      "abstract": "Conventional dendritic cells (cDCs) arise from lymphoid and myeloid progenitors, but whether these parallel routes are differentially deployed during inflammation remains unclear. Combining in vitro differentiation with Il7r-Cre fate mapping, we show that Toll-like receptor 7 (TLR7) stimulation and influenza A virus (IAV) infection redirect lymphoid progenitors from a default plasmacytoid DC (pDC) fate toward cDC differentiation. Transcriptomic profiling reveals that TLR7 activation attenuates pDC priming while inducing a cDC-associated program, a rewiring that requires IFNAR1 or STAT1. In vivo IAV infection expands lymphoid-derived type 2 cDC precursors (pre-cDC2s) in the bone marrow, while leaving the myeloid-derived pre-cDC2 pool intact. Single-cell profiling shows that lymphoid- and myeloid-derived pre-cDC2s converge on a shared cDC2 identity yet retain origin-associated transcriptional programs. These findings identify lymphoid progenitors as an inducible source of cDC2s and reveal origin-selective control of DC output during antiviral inflammation.",
+      "date": "2026-12-27",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.12.18.775125",
+      "url": "https://doi.org/10.64898/2026.12.18.775125",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "2",
+      "license": "cc_by_nc_nd",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/27/2026.12.18.775125.source.xml",
+      "categories": [
+        "Single-cell immunology"
+      ],
+      "relevanceScore": 7,
+      "figure": null,
+      "figureCheckedAt": "",
+      "firstSeen": "2026-12-28"
+    },
     {
       "id": "doi:10.64898/2026.12.17.774902",
       "title": "Self-reactive TCRs recognizing diverse antigen-presenting molecules drive differentiation along the human unconventional PD-1+ CD8αα+ TCRαβ+ lineage",
@@ -46,7 +97,57 @@
         "Antigen & receptor prediction"
       ],
       "relevanceScore": 9,
+      "figure": null,
+      "figureCheckedAt": "",
       "firstSeen": "2026-12-27"
+    },
+    {
+      "id": "doi:10.1016/j.bbamcr.2026.120260",
+      "title": "YTHDF1 enhances pancreatic cancer malignancy by regulating tumor-intrinsic growth and immune modulation.",
+      "authors": "Liu Z, Chen L, Xu S, Xiao Y, Jia R, Luo Q, Luo X, Gong J, Wang M.",
+      "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is a highly malignant and treatment-resistant disease. The RNA-binding protein YTHDF1 plays a crucial role in various tumors, but its comprehensive effect in PDAC has not been fully characterized. In this study, YTHDF1 expression was elevated in PDAC and was associated with poor survival. Multiple functional experiments in PDAC demonstrated that ablation of YTHDF1 inhibited proliferation, invasion, and migration, whereas YTHDF1 overexpression enhanced these malignant behaviors and reduced sensitivity to gemcitabine and cisplatin. Integrative transcriptomic and proteomic analyses linked YTHDF1 to key oncogenic pathways related to cell growth and apoptosis. Moreover, in immunocompetent mouse models, YTHDF1 knockdown significantly delayed tumor growth and was associated with increased CD8 + T-cell infiltration. Single-cell transcriptomic profiling further showed that this process was closely related to the redistribution of CD8 + T-cell subpopulations. In conclusion, our research indicates that YTHDF1 promotes malignant progression of PDAC through both tumor-intrinsic regulation and extrinsic immune modulation, and suggests that YTHDF1 may represent a candidate target for further therapeutic exploration in PDAC.",
+      "date": "2026-12-26",
+      "dateLabel": "Published",
+      "doi": "10.1016/j.bbamcr.2026.120260",
+      "url": "https://doi.org/10.1016/j.bbamcr.2026.120260",
+      "source": "Europe PMC",
+      "venue": "Biochimica et biophysica acta. Molecular cell research",
+      "publicationType": "Journal article",
+      "version": "",
+      "license": "",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": false,
+      "inEuropePmc": false,
+      "categories": [
+        "Single-cell immunology"
+      ],
+      "relevanceScore": 7,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "doi:10.1016/j.ecoenv.2026.121217",
+      "title": "PM2.5 exposure exacerbates HDM-induced asthma via the cGAS-STING-PD-L1 axis in neutrophils.",
+      "authors": "Jiang M, Li Y, Luo L, Ran Q, Xiong A, Li X, Liu Y, He X, Wang J, Zhang L, Li G.",
+      "abstract": "The lungs represent the primary target organ upon ambient fine particulate matter (PM2.5) exposure. PM2.5 exposure is a well-recognized risk factor for neutrophil-dominant asthma, yet the mechanisms driving PM2.5-induced asthma exacerbations remain poorly understood. Herein, single-cell RNA sequencing (scRNA-seq) of lung tissues from PM2.5-challenged asthmatic mice identified a neutrophil population with elevated PD-L1 expression. Single-cell transcriptomics further pointed to STAT1 and NF-κB signaling as important contributors to PD-L1 expression in neutrophils. Using bone marrow-derived neutrophils, we demonstrated that PM2.5 stimulation triggers the cGAS-STING-TBK1 cascade, which enhances STAT1/NF-κB activity and accompanies PD-L1 upregulation. PM2.5-induced neutrophil activation, oxidative stress, and neutrophil extracellular trap (NET) formation rely on PD-L1. Bioinformatic analysis revealed a close correlation between PD-L1 high neutrophils and Th17 cells, while in vitro data verified that PM2.5-elicited NETs facilitate Th17 differentiation. Consistent with these observations, in vivo PM2.5 challenge facilitated pulmonary NET formation and Th17 accumulation in asthmatic models. Importantly, neutrophil-specific PD-L1 knockdown markedly suppressed NETosis and blunted Th17 immune responses following PM2.5 exposure. Collectively, we identify a PD-L1-expressing neutrophil population that contributes to PM2.5-triggered asthma aggravation. Neutrophil PD-L1 expression is induced via the cGAS-STING signaling pathway and further coordinates NETosis and Th17 immunity. Our findings indicate that PD-L1 participates in PM2.5-triggered pulmonary inflammation and serves as an important downstream mediator of the cGAS-STING axis.",
+      "date": "2026-12-26",
+      "dateLabel": "Published",
+      "doi": "10.1016/j.ecoenv.2026.121217",
+      "url": "https://doi.org/10.1016/j.ecoenv.2026.121217",
+      "source": "Europe PMC",
+      "venue": "Ecotoxicology and environmental safety",
+      "publicationType": "Journal article",
+      "version": "",
+      "license": "",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": false,
+      "inEuropePmc": false,
+      "categories": [
+        "Single-cell immunology"
+      ],
+      "relevanceScore": 7,
+      "firstSeen": "2026-12-28"
     },
     {
       "id": "doi:10.1080/2162402x.2026.2781720",
@@ -71,7 +172,35 @@
         "Immunotherapy"
       ],
       "relevanceScore": 7,
-      "firstSeen": "2026-12-27"
+      "figure": null,
+      "figureCheckedAt": "",
+      "firstSeen": "2026-12-27",
+      "jatsUrl": ""
+    },
+    {
+      "id": "doi:10.1080/20565623.2026.2781993",
+      "title": "Melanoma metabolic reprogramming: global research trends and current insights.",
+      "authors": "Arunasalam M, Rathnayake S, Rmt Balasubramaniam V, Santiago C, Mohammed SM, Ramdas P.",
+      "abstract": "Background: Melanoma remains a major therapeutic challenge because of its metastatic potential and treatment resistance. Metabolic reprogramming contributes to melanoma progression, immune evasion, and therapeutic resistance. This study provides a bibliometric overview of melanoma metabolism research from 2006 to 2025. Methods: Publications indexed in Scopus were screened for relevance. Publication trends, geographical and institutional contributions, leading journals, and author keywords were analyzed using VOSviewer, while keyword burst analysis was performed using the Sci2 Tool. Results: A total of 984 articles were analyzed, showing an increase in research output. The United States and China were the leading contributors, with the United States demonstrating the strongest international collaboration network. Author keyword analysis identified seven thematic clusters. Temporal analysis revealed growing interest in immunometabolism, machine learning, single-cell sequencing, and pan-cancer approaches. Highly cited keywords were predominantly associated with immunometabolism and programmed cell death. Burst analysis showed that apoptosis and mitochondrial research sustained the longest periods of interest, whereas tumor microenvironment and oxidative phosphorylation emerged as recent topics. Conclusion: Melanoma metabolism research has expanded beyond core metabolic pathways toward immune regulation and therapeutic response. Future studies should prioritize metabolic mechanisms underlying immune responses and drug resistance to identify therapeutic targets and improve treatment outcomes.",
+      "date": "2026-12-26",
+      "dateLabel": "Published",
+      "doi": "10.1080/20565623.2026.2781993",
+      "url": "https://doi.org/10.1080/20565623.2026.2781993",
+      "source": "Europe PMC",
+      "venue": "Future science OA",
+      "publicationType": "Journal article",
+      "version": "",
+      "license": "",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": false,
+      "inEuropePmc": false,
+      "categories": [
+        "Single-cell immunology",
+        "Immunotherapy"
+      ],
+      "relevanceScore": 6,
+      "firstSeen": "2026-12-28"
     },
     {
       "id": "doi:10.1080/14737159.2026.2785571",
@@ -122,13 +251,16 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 7,
-      "firstSeen": "2026-12-27"
+      "figure": null,
+      "figureCheckedAt": "",
+      "firstSeen": "2026-12-27",
+      "jatsUrl": ""
     },
     {
       "id": "doi:10.1016/j.canlet.2026.219051",
       "title": "Serial thermal ablation induces systemic antitumor immunity and reveals adaptive myeloid remodeling in pancreatic ductal adenocarcinoma.",
       "authors": "Strickland LN, Demmel MV, Liu W, Waller AM, Turabi K, Dash S, Mardik NR, Van Kirk CJ, O'Brien B, Rowe J, Cen P, Klute KA, Cox JL, Zhao Z, Hingorani SR, Wray CJ, Thosani NC, Bailey-Lundberg JM.",
-      "abstract": "Pancreatic ductal adenocarcinoma (PDAC) remains resistant to immunotherapy despite strategies that promote tumor antigen release and immune activation. Although radiofrequency ablation (RFA) can induce systemic antitumor responses, the mechanisms that constrain durable immunity after serial ablations remain undefined. Here, we demonstrate that serial RFA establishes a dual immune state characterized by enhanced cytotoxic lymphocyte activation and compensatory myeloid remodeling. In a bilateral KPC PDAC model, serial RFA promoted systemic tumor control through CD8-dependent immunity and increased infiltration of CD8+ and GzmB+ T-cells and NK cells. However, single-cell transcriptomic and proteomic profiling revealed concurrent activation of a CSF1/CSF1R-associated myeloid program characterized by immunosuppressive neutrophil and macrophage signatures. Therapeutic reprogramming of this myeloid response using CSF1R inhibition alone did not enhance the therapeutic efficacy of RFA or increase the infiltration of cytotoxic CD8+ T-cells. However, CSF1R inhibition in combination with PD-L1 blockade and CD73 inhibition enhanced the efficacy of serial RFA, increased cytotoxic lymphocyte and NK cell infiltration, and improved control of ablated and distant contralateral tumors. Human PDAC specimens following endoscopic ultrasound-guided RFA (EUS-RFA) demonstrated corresponding immune remodeling consisting of increased CD8+ T cells, and fewer PD-L1+ cells and fewer CD163+ macrophages in long-term survivors. These findings identify adaptive myeloid remodeling as a limiting mechanism of RFA-induced immunity and provide a rationale for myeloid-directed strategies to unlock the systemic antitumor potential of tumor ablation.",
+      "abstract": "Pancreatic ductal adenocarcinoma (PDAC) remains resistant to immunotherapy despite strategies that promote tumor antigen release and immune activation. Although radiofrequency ablation (RFA) can induce systemic antitumor responses, the mechanisms that constrain durable immunity after serial ablations remain undefined. Here, we demonstrate that serial RFA establishes a dual immune state characterized by enhanced cytotoxic lymphocyte activation and compensatory myeloid remodeling. In a bilateral KPC PDAC model, serial RFA promoted systemic tumor control through CD8-dependent immunity and increased infiltration of CD8 + and GzmB + T-cells and NK cells. However, single-cell transcriptomic and proteomic profiling revealed concurrent activation of a CSF1/CSF1R-associated myeloid program characterized by immunosuppressive neutrophil and macrophage signatures. Therapeutic reprogramming of this myeloid response using CSF1R inhibition alone did not enhance the therapeutic efficacy of RFA or increase the infiltration of cytotoxic CD8 + T-cells. However, CSF1R inhibition in combination with PD-L1 blockade and CD73 inhibition enhanced the efficacy of serial RFA, increased cytotoxic lymphocyte and NK cell infiltration, and improved control of ablated and distant contralateral tumors. Human PDAC specimens following endoscopic ultrasound-guided RFA (EUS-RFA) demonstrated corresponding immune remodeling consisting of increased CD8 + T cells, and fewer PD-L1+ cells and fewer CD163+ macrophages in long-term survivors. These findings identify adaptive myeloid remodeling as a limiting mechanism of RFA-induced immunity and provide a rationale for myeloid-directed strategies to unlock the systemic antitumor potential of tumor ablation.",
       "date": "2026-12-25",
       "dateLabel": "Published",
       "doi": "10.1016/j.canlet.2026.219051",
@@ -147,7 +279,10 @@
         "Immunotherapy"
       ],
       "relevanceScore": 7,
-      "firstSeen": "2026-12-27"
+      "figure": null,
+      "figureCheckedAt": "",
+      "firstSeen": "2026-12-27",
+      "jatsUrl": ""
     },
     {
       "id": "doi:10.1016/j.jaut.2026.103682",
@@ -171,7 +306,10 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 7,
-      "firstSeen": "2026-12-27"
+      "figure": null,
+      "figureCheckedAt": "",
+      "firstSeen": "2026-12-27",
+      "jatsUrl": ""
     },
     {
       "id": "doi:10.1136/gutjnl-2026-340191",
@@ -196,7 +334,10 @@
         "Immunotherapy"
       ],
       "relevanceScore": 7,
-      "firstSeen": "2026-12-27"
+      "figure": null,
+      "figureCheckedAt": "",
+      "firstSeen": "2026-12-27",
+      "jatsUrl": ""
     },
     {
       "id": "doi:10.1021/acs.jproteome.6c00947",
@@ -273,7 +414,10 @@
         "Immunotherapy"
       ],
       "relevanceScore": 5,
-      "firstSeen": "2026-12-27"
+      "figure": null,
+      "figureCheckedAt": "",
+      "firstSeen": "2026-12-27",
+      "jatsUrl": ""
     },
     {
       "id": "doi:10.1136/jitc-2026-016533",
@@ -297,7 +441,10 @@
         "Immunotherapy"
       ],
       "relevanceScore": 5,
-      "firstSeen": "2026-12-27"
+      "figure": null,
+      "figureCheckedAt": "",
+      "firstSeen": "2026-12-27",
+      "jatsUrl": ""
     },
     {
       "id": "doi:10.1016/j.bcp.2026.118774",
@@ -321,7 +468,10 @@
         "Antigen & receptor prediction"
       ],
       "relevanceScore": 2,
-      "firstSeen": "2026-12-27"
+      "figure": null,
+      "figureCheckedAt": "",
+      "firstSeen": "2026-12-27",
+      "jatsUrl": ""
     },
     {
       "id": "doi:10.64898/2026.08.21.746134",
@@ -2115,7 +2265,10 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 4,
-      "firstSeen": "2026-12-27"
+      "figure": null,
+      "figureCheckedAt": "",
+      "firstSeen": "2026-12-27",
+      "jatsUrl": ""
     },
     {
       "id": "doi:10.1080/19420862.2026.2779556",
@@ -4016,7 +4169,7 @@
     {
       "id": "doi:10.1016/j.clim.2026.110808",
       "title": "Regulatory T-cell state remodelling in advanced atherosclerosis: Distinguishing adaptation, dysfunction, lineage instability and cell loss.",
-      "authors": "Zhuo C, Abulaiti P, Xilifu D, Lv M, Gao Y, Li H, Abudureyimu P, Abudureyimu S.",
+      "authors": "Chen Z, Abulaiti P, Xilifu D, Lv M, Gao Y, Li H, Abudureyimu P, Abudureyimu S.",
       "abstract": "Purpose of review Regulatory T cells (Tregs) protect against atherosclerotic inflammation, but changes in abundance, function, lineage identity and survival are often conflated. We propose an evidence-calibrated framework distinguishing these states. Recent findings Experimental studies identify adaptively specialised Tregs, functionally impaired Foxp3-retaining cells and lineage-traced ex-Tregs. Human plaque and blood studies reveal transcriptionally remodelled and clonally related populations, but single-cell trajectories and T-cell-receptor clonality cannot establish lineage conversion. Lipid exposure, cytokine signalling and antigen recognition may influence these states. Low-dose interleukin-2 expands Tregs and modulates arterial inflammatory imaging signals, although cardiovascular-event efficacy remains unproven. Summary Six distinct dimensions-changes in abundance, adaptive specialisation, functional dysfunction, lineage instability, ex-Treg conversion and impaired survival-require different evidence. Integrating functional testing, lineage recording and causal perturbation should strengthen interpretation and guide targeted immunotherapy.",
       "date": "2026-12-18",
       "dateLabel": "Published",
@@ -18764,9 +18917,21 @@
         "Immunotherapy"
       ],
       "relevanceScore": 7,
-      "figure": null,
-      "figureCheckedAt": "",
-      "figureCheckStatus": "source-unavailable",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/871e/13875402/5a1c46df32a9/fimmu-17-1967441-g001.webp",
+        "label": "Figure 1",
+        "caption": "Bone-marrow conditioning and stages of skeletal metastasis. Primary-tumor factors and extracellular vesicles alter marrow stromal, osteoblast-lineage, and myeloid populations [upper schematic]. The lower panels depict pre-metastatic conditioning, seeding, extravascular dormancy, reactivation, early outgrowth, and established metastasis. The dashed arrow indicates that prolonged dormancy is not obligatory. CXCL12, C-X-C motif chemokine ligand 12; CXCR4, C-X-C chemokine receptor 4; HSC, hematopoietic stem cell; MDSC, myeloid-derived suppressor cell.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13875402#f1",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "Copyright © 2026 Zhou, He, Almehmadi, Abdulaziz, Allahyani, Aljuaid, Jambi, Ullah, Ullah and Khan.",
+        "verifiedAt": "2026-12-28T08:18:49.284Z"
+      },
+      "figureCheckedAt": "2026-12-28",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified",
       "firstSeen": "2026-12-18",
       "jatsUrl": ""
     },
@@ -20005,7 +20170,10 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 10,
-      "firstSeen": "2026-12-27"
+      "figure": null,
+      "figureCheckedAt": "",
+      "firstSeen": "2026-12-27",
+      "jatsUrl": ""
     },
     {
       "id": "doi:10.1002/ctm2.70918",
@@ -24260,6 +24428,31 @@
       "figureCheckStatus": "verified"
     },
     {
+      "id": "doi:10.1002/ctm2.70958",
+      "title": "An artificial intelligence-driven integrative framework identifies lactylation-related clinical patterns and ARL6IP4 as a potential therapeutic target in clear cell renal cell carcinoma.",
+      "authors": "Liu S, Liu W, Ge L, Zhang Z, Hong P, Guan Y, Lu M, Zhang S.",
+      "abstract": "Background Clinical outcomes and treatment responses vary considerably in clear cell renal cell carcinoma (ccRCC), partly because of molecular heterogeneity. The contribution of protein lactylation to ccRCC biology and its relevance to clinical management remain to be established. Methods Using publicly available multi-omics datasets, we applied an artificial intelligence-driven integrative framework to compare 101 machine learning workflows. The prognostic value of the resulting model and its associations with immune characteristics, targeted therapy outcomes, and immunotherapy outcomes were evaluated across multiple cohorts. Single-cell and spatial transcriptomic analyses were integrated with functional experiments to investigate key lactylation-related genes. Results CoxBoost achieved the best overall performance and was used to construct the Lactylation Clinical Index. High Lactylation Clinical Index scores were associated with unfavourable survival outcomes, features of immune dysfunction, and metabolic alterations. The index was associated with clinical outcomes of targeted therapy and immunotherapy, with treatment-by-index interactions suggesting potential predictive value in specific treatment settings. Single-cell and spatial transcriptomic analyses identified ARF like GTPase 6 interacting protein 4 (ARL6IP4) as a key lactylation-related gene with relatively high expression in malignant cells. ARL6IP4 disruption reduced tumour cell viability, migration, invasion, and xenograft tumour growth, whereas overexpression produced opposite effects. Seahorse assays revealed alterations in cellular energy metabolism following ARL6IP4 disruption. Immunoprecipitation experiments suggested that ARL6IP4 may undergo lysine lactylation. Conclusions The Lactylation Clinical Index provides a framework for prognostic stratification and may have treatment-specific predictive value in ccRCC. The functional evidence supports further exploration of ARL6IP4 as a potential therapeutic target.",
+      "date": "2026-12-01",
+      "dateLabel": "Published",
+      "doi": "10.1002/ctm2.70958",
+      "url": "https://doi.org/10.1002/ctm2.70958",
+      "source": "Europe PMC",
+      "venue": "Clinical and translational medicine",
+      "publicationType": "Journal article",
+      "version": "",
+      "license": "",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": false,
+      "inEuropePmc": false,
+      "categories": [
+        "Single-cell immunology",
+        "Immunotherapy"
+      ],
+      "relevanceScore": 4,
+      "firstSeen": "2026-12-28"
+    },
+    {
       "id": "doi:10.1002/fsn3.72591",
       "title": "Isoquercitrin, a Food-Derived Bioactive Flavonoid, Attenuates Diabetic Kidney Injury by Suppressing PRKCB/p53-Associated Apoptotic Signaling.",
       "authors": "Huang X, Pan J, Cui X, Li Z, Wang B, Pan T, Yin T, Guo Q, Wu X, Jin J.",
@@ -24635,7 +24828,8 @@
       "figure": null,
       "figureCheckedAt": "",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "doi:10.1101/cshperspect.a041820",
@@ -24812,6 +25006,7 @@
       "relevanceScore": 4,
       "figure": null,
       "figureCheckedAt": "",
+      "figureCheckStatus": "source-unavailable",
       "firstSeen": "2026-12-24",
       "jatsUrl": ""
     },
@@ -24991,6 +25186,7 @@
       "relevanceScore": 4,
       "figure": null,
       "figureCheckedAt": "",
+      "figureCheckStatus": "source-unavailable",
       "firstSeen": "2026-12-18",
       "jatsUrl": ""
     },
@@ -25097,7 +25293,8 @@
         "Immunotherapy"
       ],
       "relevanceScore": 2,
-      "firstSeen": "2026-12-18"
+      "firstSeen": "2026-12-18",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "doi:10.1002/alz71966_004073",
@@ -25121,7 +25318,11 @@
         "Systems immunology"
       ],
       "relevanceScore": 2,
-      "firstSeen": "2026-12-18"
+      "firstSeen": "2026-12-18",
+      "figure": null,
+      "figureCheckedAt": "2026-12-28",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "no-reusable-figure"
     },
     {
       "id": "doi:10.1002/alz71966_004651",
@@ -25145,7 +25346,11 @@
         "Immunotherapy"
       ],
       "relevanceScore": 2,
-      "firstSeen": "2026-12-18"
+      "firstSeen": "2026-12-18",
+      "figure": null,
+      "figureCheckedAt": "2026-12-28",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "no-reusable-figure"
     },
     {
       "id": "doi:10.1002/mbo3.70490",
@@ -25169,8 +25374,21 @@
         "Systems immunology"
       ],
       "relevanceScore": 2,
-      "figure": null,
-      "figureCheckedAt": "",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a10f/13889886/4316b7d745a5/MBO3-15-e70490-g001.webp",
+        "label": "Figure 4",
+        "caption": "Mucosal immune responses induced by intranasal vaccination against Pseudomonas aeruginosa . Following antigen uptake and presentation by antigen‐presenting cells (APCs), mucosal vaccination promotes CD4 + T‐cell responses, including Th1‐ and Th17‐mediated immunity, with IL‐17 contributing to neutrophil recruitment. Humoral responses include mucosal IgA‐mediated neutralisation and IgG‐associated opsonic activity. CpG oligodeoxynucleotide (CpG ODN), acting through TLR9, can enhance APC activation and promote mucosal immune responses, contributing to reduced P. aeruginosa colonisation and invasion.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13889886#mbo370490-fig-0004",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "© 2026 The Author(s). MicrobiologyOpen published by John Wiley & Sons Ltd.",
+        "verifiedAt": "2026-12-28T08:21:18.131Z"
+      },
+      "figureCheckedAt": "2026-12-28",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified",
       "firstSeen": "2026-12-23",
       "jatsUrl": ""
     },
@@ -25359,6 +25577,7 @@
       "relevanceScore": 2,
       "figure": null,
       "figureCheckedAt": "",
+      "figureCheckStatus": "source-unavailable",
       "firstSeen": "2026-12-18",
       "jatsUrl": ""
     },
@@ -25387,7 +25606,8 @@
       "figure": null,
       "figureCheckedAt": "",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "doi:10.64898/2026.11.30.769921",
@@ -25730,7 +25950,8 @@
       "figure": null,
       "figureCheckedAt": "",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "doi:10.64898/2026.11.28.769863",
@@ -25784,6 +26005,7 @@
       "relevanceScore": 8,
       "figure": null,
       "figureCheckedAt": "",
+      "figureCheckStatus": "source-unavailable",
       "firstSeen": "2026-12-18",
       "jatsUrl": ""
     },
@@ -26019,7 +26241,8 @@
       "figure": null,
       "figureCheckedAt": "",
       "firstSeen": "2026-12-01",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "doi:10.1371/journal.pone.0361980",
@@ -26085,6 +26308,7 @@
       "relevanceScore": 7,
       "figure": null,
       "figureCheckedAt": "",
+      "figureCheckStatus": "source-unavailable",
       "firstSeen": "2026-12-18",
       "jatsUrl": ""
     },
@@ -26113,6 +26337,7 @@
       "relevanceScore": 7,
       "figure": null,
       "figureCheckedAt": "",
+      "figureCheckStatus": "source-unavailable",
       "firstSeen": "2026-12-18",
       "jatsUrl": ""
     },
@@ -26140,6 +26365,7 @@
       "relevanceScore": 7,
       "figure": null,
       "figureCheckedAt": "",
+      "figureCheckStatus": "source-unavailable",
       "firstSeen": "2026-12-18",
       "jatsUrl": ""
     },
@@ -26273,7 +26499,8 @@
       "figure": null,
       "figureCheckedAt": "",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "doi:10.1016/j.intimp.2026.117725",
@@ -26351,8 +26578,21 @@
         "Systems immunology"
       ],
       "relevanceScore": 5,
-      "figure": null,
-      "figureCheckedAt": "",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3aa7/13885934/a96b0d49f0ee/vbag361f1.webp",
+        "label": "Figure 1",
+        "caption": "H3 loop reconstruction accuracy and representative AbRaCD predictions. (A) Mean RMSDs (Å) of AbRaCD and RosAb-H3 on ALFB ( n = 28) for Top1, Top5, and Top10 predictions, with error bars indicating 95% confidence intervals (Student’s t -distribution). (B) Corresponding RMSD distributions are shown as box plots, indicating medians and interquartile ranges. (C) Six best-ranked conformations of the 19-residue H3 loop in 9XSX, displayed in different colors (RMSDs of 1.3–2.1 Å). The native loop is shown thicker in yellow and the heavy and light chains in green and pink, respectively.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13885934#vbag361-F1",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "© The Author(s) 2026. Published by Oxford University Press.",
+        "verifiedAt": "2026-12-28T08:23:01.035Z"
+      },
+      "figureCheckedAt": "2026-12-28",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified",
       "firstSeen": "2026-12-22",
       "jatsUrl": ""
     },
@@ -26407,6 +26647,7 @@
       "relevanceScore": 5,
       "figure": null,
       "figureCheckedAt": "",
+      "figureCheckStatus": "source-unavailable",
       "firstSeen": "2026-12-18",
       "jatsUrl": ""
     },
@@ -26502,7 +26743,8 @@
       "figure": null,
       "figureCheckedAt": "",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "doi:10.1007/s00284-026-05204-6",
@@ -26700,10 +26942,23 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 7,
-      "figure": null,
-      "figureCheckedAt": "",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/58bc/13858505/06a530d00540/cells-15-02181-sch001.webp",
+        "label": "Scheme 1",
+        "caption": "Schematic illustrating the crosstalk among HSCs, IFN-I, and TLR5.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13858505#cells-15-02181-sch001",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "© 2026 by the authors.",
+        "verifiedAt": "2026-12-28T08:23:04.849Z"
+      },
+      "figureCheckedAt": "2026-12-28",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified"
     },
     {
       "id": "doi:10.3390/vaccines14121044",
@@ -26758,7 +27013,8 @@
       "figure": null,
       "figureCheckedAt": "",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "doi:10.1093/narcan/zcag034",
@@ -26855,7 +27111,8 @@
       "figure": null,
       "figureCheckedAt": "",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "epmc:PMC:PMC13812959",
@@ -27243,7 +27500,8 @@
       "figure": null,
       "figureCheckedAt": "",
       "firstSeen": "2026-11-29",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "doi:10.3389/fimmu.2026.1998784",
@@ -27463,7 +27721,8 @@
       "figure": null,
       "figureCheckedAt": "",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "doi:10.3390/cells15232174",
@@ -27488,10 +27747,23 @@
         "Antigen & receptor prediction"
       ],
       "relevanceScore": 10,
-      "figure": null,
-      "figureCheckedAt": "",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3326/13858282/c8ba00dbc2a0/cells-15-02174-g001.webp",
+        "label": "Figure 1",
+        "caption": "Sub-clustering resolves monocyte and macrophage heterogeneity in the arthritic synovium. Synovial tissue from mice with antigen-induced arthritis (AIA) treated with control or PEPITEM was collected at the peak of inflammation (day 3 post-arthritis induction). CD45+ cells were analysed by scRNA-seq. ( A ) UMAP of all synovial cells annotated by broad population. UMAP of the ( B ) monocyte and ( C ) macrophage compartments following independent sub-clustering, annotated as classical, transitional and non-classical monocytes and MHC-II high and TLF+ resident-like macrophages. ( D ) Expression of canonical lineage marker genes across broad populations, grouped by lineage (bands, above). Expression of canonical ( E ) monocyte and ( F ) macrophage subset marker genes. Colour represents average expression scaled per gene across the population shown. n = 2 control and n = 4 PEPITEM mice.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13858282#cells-15-02174-f001",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "© 2026 by the authors.",
+        "verifiedAt": "2026-12-28T08:23:30.128Z"
+      },
+      "figureCheckedAt": "2026-12-28",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified"
     },
     {
       "id": "doi:10.64898/2026.11.23.768730",
@@ -27829,7 +28101,8 @@
       "figure": null,
       "figureCheckedAt": "",
       "firstSeen": "2026-11-28",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "doi:10.64898/2026.11.25.769235",
@@ -28574,7 +28847,8 @@
       "figure": null,
       "figureCheckedAt": "",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "doi:10.1016/j.ctarc.2026.101561",
@@ -28656,7 +28930,8 @@
       "figure": null,
       "figureCheckedAt": "",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "doi:10.3390/biology15232184",
@@ -28684,7 +28959,8 @@
       "figure": null,
       "figureCheckedAt": "",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "doi:10.64898/2026.11.23.767014",
@@ -28805,7 +29081,8 @@
       "figure": null,
       "figureCheckedAt": "",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "doi:10.64898/2026.11.24.769066",
@@ -28886,7 +29163,8 @@
       "figure": null,
       "figureCheckedAt": "",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "doi:10.1002/adma.75808",
@@ -29063,7 +29341,8 @@
       "figure": null,
       "figureCheckedAt": "",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "doi:10.3389/fimmu.2026.1974579",
@@ -29091,7 +29370,8 @@
       "figure": null,
       "figureCheckedAt": "",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "doi:10.3389/fimmu.2026.1981157",
@@ -29115,10 +29395,23 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 7,
-      "figure": null,
-      "figureCheckedAt": "",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5216/13851913/74eee2751f0b/fimmu-17-1981157-g001.webp",
+        "label": "Figure 1",
+        "caption": "Single-cell and spatial landscape of the gastric cancer microenvironment. (A) UMAP visualization of 375,012 cells colored by major cell type, tissue origin, and sample source. The top panel is colored by cell type, the middle panel by tissue type (normal or tumor), and the bottom panel by individual sample. Each point represents a single cell; colors indicate the sample group. (B) Dot plot showing representative marker-gene expression across the major cell types. Dot size represents the percentage of cells expressing each gene, and color indicates the average expression level. (C) Relative proportions of the major cell types across individual samples. (D) Comparison of the overall cellular composition between normal and tumor tissues. (E) Spatial distributions of celltypes in a representative gastric cancer section. Color intensity indicates the estimated weight of each cell population.",
+        "sourceUrl": "https://europepmc.org/articles/PMC13851913#f1",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "Copyright © 2026 Liu, Zhang, Zhao, Jia and Feng.",
+        "verifiedAt": "2026-12-28T08:24:57.977Z"
+      },
+      "figureCheckedAt": "2026-12-28",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified"
     },
     {
       "id": "doi:10.3389/fimmu.2026.2012890",
@@ -29145,7 +29438,8 @@
       "figure": null,
       "figureCheckedAt": "",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "doi:10.3390/ijms272310717",
@@ -29169,10 +29463,23 @@
         "Single-cell immunology"
       ],
       "relevanceScore": 7,
-      "figure": null,
-      "figureCheckedAt": "",
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9e38/13858906/96d91356e332/ijms-27-10717-g001.webp",
+        "label": "Figure 1",
+        "caption": "Radiation-induced IL-17A contributes to M1 macrophage polarization and intestinal injury. Mice were irradiated with 6-Gy total-body ionizing radiation (TBI) on day-0. Irradiated mice were treated with an anti-IL-17A antibody (Abs) or an IgG isotype control Abs, and intestinal tissues were harvested on day-1. ( A ) Concentration of IL-17A/F in the small-intestinal tissue ( n = 6/group). ( B ) Representative gating strategy of flow cytometry for macrophages (CD11b + F4/80 + ) and subsequent iNOS and CD206 staining to identify M1 and M2 populations. ( C , D ) Percentages of ( C ) M1 and ( D ) M2 macrophages. ( E ) The M1/M2 ratio ( n = 6/group). ( F ) Lengths of the small intestine ( n = 5/group). ( G ) Representative images of hematoxylin and eosin-stained small intestine. Scale bar: 100 µm. ( H ) Villus length of the jejunum ( n = 10/group). ( I , J ) Concentrations of ( I ) IL-6 and ( J ) TNF in the small intestine ( n = 6/group). Data are expressed as means ± SEM and were compared using an unpaired two-tailed Student’s t -test for two groups, and one-way ANOVA followed by Tukey’s multiple comparison test for comparisons among multiple groups (* p # p",
+        "sourceUrl": "https://europepmc.org/articles/PMC13858906#ijms-27-10717-f001",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "license": "CC BY",
+        "nonCommercial": false,
+        "noDerivatives": false,
+        "credit": "© 2026 by the authors.",
+        "verifiedAt": "2026-12-28T08:25:34.076Z"
+      },
+      "figureCheckedAt": "2026-12-28",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figurePolicyVersion": 2,
+      "figureCheckStatus": "verified"
     },
     {
       "id": "doi:10.32604/or.2026.094592",
@@ -29200,7 +29507,8 @@
       "figure": null,
       "figureCheckedAt": "",
       "firstSeen": "2026-12-07",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "doi:10.3389/fimmu.2026.2028204",
@@ -29227,7 +29535,8 @@
       "figure": null,
       "figureCheckedAt": "",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "doi:10.2147/ijwh.s647898",
@@ -29281,6 +29590,7 @@
       "relevanceScore": 4,
       "figure": null,
       "figureCheckedAt": "",
+      "figureCheckStatus": "source-unavailable",
       "firstSeen": "2026-12-18",
       "jatsUrl": ""
     },
@@ -29392,7 +29702,8 @@
       "figure": null,
       "figureCheckedAt": "",
       "firstSeen": "2026-12-07",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "doi:10.3389/fimmu.2026.1962856",
@@ -29419,7 +29730,8 @@
       "figure": null,
       "figureCheckedAt": "",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "doi:10.3389/fmed.2026.2018167",
@@ -29447,7 +29759,8 @@
       "figure": null,
       "figureCheckedAt": "",
       "firstSeen": "2026-12-18",
-      "jatsUrl": ""
+      "jatsUrl": "",
+      "figureCheckStatus": "source-unavailable"
     },
     {
       "id": "doi:10.3390/cells15232160",

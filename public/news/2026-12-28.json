@@ -1,0 +1,175 @@
+{
+  "version": 2,
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T08:26:27.647Z",
+  "timezone": "UTC",
+  "status": "complete",
+  "searchWindow": {
+    "start": "2026-12-15",
+    "end": "2026-12-28"
+  },
+  "sources": [
+    {
+      "name": "bioRxiv",
+      "status": "ok",
+      "records": 459
+    },
+    {
+      "name": "Europe PMC",
+      "status": "ok",
+      "records": 595
+    }
+  ],
+  "selection": "All newly discovered matching records in this collection; no fixed paper-count quota.",
+  "papers": [
+    {
+      "id": "doi:10.64898/2026.12.17.774864",
+      "title": "Phenotypic and spatial mapping of macrophage populations in thyroid cancer identify an association between MARCO expression and outcome",
+      "authors": "Tigue, M. L.; Chi, C.; Chen, H.; Loberg, M. A.; Chen, S.-C.; Wu, C.-C.; Xu, G. J.; Wahoski, C. C.; Caroland, K. P.; Shaddy, S. M.; Netterville, J. L.; Rohde, S. L.; Solorzano, C. C.; Bischoff, L. A.; Baregamian, N.; Belcher, R. H.; Murphy, B. A.; Choe, J. H.; Wang, J. R.; Huang, E. C.; Kagohara, L. T.; Lee, E.; Sheng, Q.; Weiss, V. L.",
+      "abstract": "Tumor-associated macrophages (TAMs) are plastic immune cells that adopt diverse, tissue-specific states and shape the tumor microenvironment. The role of TAMs in thyroid cancer has been understudied despite the high incidence of this cancer. To better understand TAM biology across the spectrum of indolent papillary thyroid carcinoma (PTC) to lethal anaplastic thyroid carcinoma (ATC), we used an integrated single-cell RNA sequencing atlas to define four distinct TAM populations: FOLR2+, SPP1+MARCO+, CXCL10+, and IL1B+. We then used multiplex immunofluorescence and 10x Visium spatial transcriptomics to map their localization and predicted signaling. Finally, we assessed their association with clinical outcomes across three separate bulk sequencing cohorts. We found that all four macrophage populations were present in PTC and ATC, but macrophage composition and interactions shifted with histology. FOLR2+ macrophages showed histology-dependent patterns of cancer-associated fibroblast (CAF) co-localization and predicted signaling. SPP1+MARCO+ macrophages were found at necrotic borders in ATC, and MARCO expression was associated with shorter progression-free survival in the mixed-histology VUMC/UW cohort and in two PTC-only cohorts. CXCL10+ macrophages were enriched in lymphocyte-rich tissues and localized with T cells. Finally, IL1B+ macrophages co-localized with inflammatory cancer-associated fibroblasts (iCAFs) and supported an inflammatory niche that was tumor-distant. Overall, we defined and spatially mapped four distinct macrophage populations across well-differentiated and aggressive thyroid cancers and discovered MARCO expression was associated with poor outcome. This study provides crucial information about macrophage subtypes and their interactions within the tumor microenvironment, laying a foundation for improved diagnostics, prognostication, and immunotherapy for thyroid cancer.",
+      "date": "2026-12-27",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.12.17.774864",
+      "url": "https://doi.org/10.64898/2026.12.17.774864",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "1",
+      "license": "cc_no",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/27/2026.12.17.774864.source.xml",
+      "categories": [
+        "Single-cell immunology",
+        "Immunotherapy"
+      ],
+      "relevanceScore": 7,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "doi:10.64898/2026.12.18.775125",
+      "title": "Type I interferon reprograms lymphoid progenitors to drive cDC2 precursor expansion and cDC2 differentiation during inflammation",
+      "authors": "Hsiao, Y.-L.; Dzhagalov, I. L.; Lee, C.-K.",
+      "abstract": "Conventional dendritic cells (cDCs) arise from lymphoid and myeloid progenitors, but whether these parallel routes are differentially deployed during inflammation remains unclear. Combining in vitro differentiation with Il7r-Cre fate mapping, we show that Toll-like receptor 7 (TLR7) stimulation and influenza A virus (IAV) infection redirect lymphoid progenitors from a default plasmacytoid DC (pDC) fate toward cDC differentiation. Transcriptomic profiling reveals that TLR7 activation attenuates pDC priming while inducing a cDC-associated program, a rewiring that requires IFNAR1 or STAT1. In vivo IAV infection expands lymphoid-derived type 2 cDC precursors (pre-cDC2s) in the bone marrow, while leaving the myeloid-derived pre-cDC2 pool intact. Single-cell profiling shows that lymphoid- and myeloid-derived pre-cDC2s converge on a shared cDC2 identity yet retain origin-associated transcriptional programs. These findings identify lymphoid progenitors as an inducible source of cDC2s and reveal origin-selective control of DC output during antiviral inflammation.",
+      "date": "2026-12-27",
+      "dateLabel": "Posted / revised",
+      "doi": "10.64898/2026.12.18.775125",
+      "url": "https://doi.org/10.64898/2026.12.18.775125",
+      "source": "bioRxiv",
+      "venue": "bioRxiv",
+      "publicationType": "Preprint",
+      "version": "2",
+      "license": "cc_by_nc_nd",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": true,
+      "jatsUrl": "https://www.biorxiv.org/content/early/2026/12/27/2026.12.18.775125.source.xml",
+      "categories": [
+        "Single-cell immunology"
+      ],
+      "relevanceScore": 7,
+      "figure": null,
+      "figureCheckedAt": "",
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "doi:10.1016/j.bbamcr.2026.120260",
+      "title": "YTHDF1 enhances pancreatic cancer malignancy by regulating tumor-intrinsic growth and immune modulation.",
+      "authors": "Liu Z, Chen L, Xu S, Xiao Y, Jia R, Luo Q, Luo X, Gong J, Wang M.",
+      "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is a highly malignant and treatment-resistant disease. The RNA-binding protein YTHDF1 plays a crucial role in various tumors, but its comprehensive effect in PDAC has not been fully characterized. In this study, YTHDF1 expression was elevated in PDAC and was associated with poor survival. Multiple functional experiments in PDAC demonstrated that ablation of YTHDF1 inhibited proliferation, invasion, and migration, whereas YTHDF1 overexpression enhanced these malignant behaviors and reduced sensitivity to gemcitabine and cisplatin. Integrative transcriptomic and proteomic analyses linked YTHDF1 to key oncogenic pathways related to cell growth and apoptosis. Moreover, in immunocompetent mouse models, YTHDF1 knockdown significantly delayed tumor growth and was associated with increased CD8 + T-cell infiltration. Single-cell transcriptomic profiling further showed that this process was closely related to the redistribution of CD8 + T-cell subpopulations. In conclusion, our research indicates that YTHDF1 promotes malignant progression of PDAC through both tumor-intrinsic regulation and extrinsic immune modulation, and suggests that YTHDF1 may represent a candidate target for further therapeutic exploration in PDAC.",
+      "date": "2026-12-26",
+      "dateLabel": "Published",
+      "doi": "10.1016/j.bbamcr.2026.120260",
+      "url": "https://doi.org/10.1016/j.bbamcr.2026.120260",
+      "source": "Europe PMC",
+      "venue": "Biochimica et biophysica acta. Molecular cell research",
+      "publicationType": "Journal article",
+      "version": "",
+      "license": "",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": false,
+      "inEuropePmc": false,
+      "categories": [
+        "Single-cell immunology"
+      ],
+      "relevanceScore": 7,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "doi:10.1016/j.ecoenv.2026.121217",
+      "title": "PM2.5 exposure exacerbates HDM-induced asthma via the cGAS-STING-PD-L1 axis in neutrophils.",
+      "authors": "Jiang M, Li Y, Luo L, Ran Q, Xiong A, Li X, Liu Y, He X, Wang J, Zhang L, Li G.",
+      "abstract": "The lungs represent the primary target organ upon ambient fine particulate matter (PM2.5) exposure. PM2.5 exposure is a well-recognized risk factor for neutrophil-dominant asthma, yet the mechanisms driving PM2.5-induced asthma exacerbations remain poorly understood. Herein, single-cell RNA sequencing (scRNA-seq) of lung tissues from PM2.5-challenged asthmatic mice identified a neutrophil population with elevated PD-L1 expression. Single-cell transcriptomics further pointed to STAT1 and NF-κB signaling as important contributors to PD-L1 expression in neutrophils. Using bone marrow-derived neutrophils, we demonstrated that PM2.5 stimulation triggers the cGAS-STING-TBK1 cascade, which enhances STAT1/NF-κB activity and accompanies PD-L1 upregulation. PM2.5-induced neutrophil activation, oxidative stress, and neutrophil extracellular trap (NET) formation rely on PD-L1. Bioinformatic analysis revealed a close correlation between PD-L1 high neutrophils and Th17 cells, while in vitro data verified that PM2.5-elicited NETs facilitate Th17 differentiation. Consistent with these observations, in vivo PM2.5 challenge facilitated pulmonary NET formation and Th17 accumulation in asthmatic models. Importantly, neutrophil-specific PD-L1 knockdown markedly suppressed NETosis and blunted Th17 immune responses following PM2.5 exposure. Collectively, we identify a PD-L1-expressing neutrophil population that contributes to PM2.5-triggered asthma aggravation. Neutrophil PD-L1 expression is induced via the cGAS-STING signaling pathway and further coordinates NETosis and Th17 immunity. Our findings indicate that PD-L1 participates in PM2.5-triggered pulmonary inflammation and serves as an important downstream mediator of the cGAS-STING axis.",
+      "date": "2026-12-26",
+      "dateLabel": "Published",
+      "doi": "10.1016/j.ecoenv.2026.121217",
+      "url": "https://doi.org/10.1016/j.ecoenv.2026.121217",
+      "source": "Europe PMC",
+      "venue": "Ecotoxicology and environmental safety",
+      "publicationType": "Journal article",
+      "version": "",
+      "license": "",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": false,
+      "inEuropePmc": false,
+      "categories": [
+        "Single-cell immunology"
+      ],
+      "relevanceScore": 7,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "doi:10.1080/20565623.2026.2781993",
+      "title": "Melanoma metabolic reprogramming: global research trends and current insights.",
+      "authors": "Arunasalam M, Rathnayake S, Rmt Balasubramaniam V, Santiago C, Mohammed SM, Ramdas P.",
+      "abstract": "Background: Melanoma remains a major therapeutic challenge because of its metastatic potential and treatment resistance. Metabolic reprogramming contributes to melanoma progression, immune evasion, and therapeutic resistance. This study provides a bibliometric overview of melanoma metabolism research from 2006 to 2025. Methods: Publications indexed in Scopus were screened for relevance. Publication trends, geographical and institutional contributions, leading journals, and author keywords were analyzed using VOSviewer, while keyword burst analysis was performed using the Sci2 Tool. Results: A total of 984 articles were analyzed, showing an increase in research output. The United States and China were the leading contributors, with the United States demonstrating the strongest international collaboration network. Author keyword analysis identified seven thematic clusters. Temporal analysis revealed growing interest in immunometabolism, machine learning, single-cell sequencing, and pan-cancer approaches. Highly cited keywords were predominantly associated with immunometabolism and programmed cell death. Burst analysis showed that apoptosis and mitochondrial research sustained the longest periods of interest, whereas tumor microenvironment and oxidative phosphorylation emerged as recent topics. Conclusion: Melanoma metabolism research has expanded beyond core metabolic pathways toward immune regulation and therapeutic response. Future studies should prioritize metabolic mechanisms underlying immune responses and drug resistance to identify therapeutic targets and improve treatment outcomes.",
+      "date": "2026-12-26",
+      "dateLabel": "Published",
+      "doi": "10.1080/20565623.2026.2781993",
+      "url": "https://doi.org/10.1080/20565623.2026.2781993",
+      "source": "Europe PMC",
+      "venue": "Future science OA",
+      "publicationType": "Journal article",
+      "version": "",
+      "license": "",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": false,
+      "inEuropePmc": false,
+      "categories": [
+        "Single-cell immunology",
+        "Immunotherapy"
+      ],
+      "relevanceScore": 6,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "doi:10.1002/ctm2.70958",
+      "title": "An artificial intelligence-driven integrative framework identifies lactylation-related clinical patterns and ARL6IP4 as a potential therapeutic target in clear cell renal cell carcinoma.",
+      "authors": "Liu S, Liu W, Ge L, Zhang Z, Hong P, Guan Y, Lu M, Zhang S.",
+      "abstract": "Background Clinical outcomes and treatment responses vary considerably in clear cell renal cell carcinoma (ccRCC), partly because of molecular heterogeneity. The contribution of protein lactylation to ccRCC biology and its relevance to clinical management remain to be established. Methods Using publicly available multi-omics datasets, we applied an artificial intelligence-driven integrative framework to compare 101 machine learning workflows. The prognostic value of the resulting model and its associations with immune characteristics, targeted therapy outcomes, and immunotherapy outcomes were evaluated across multiple cohorts. Single-cell and spatial transcriptomic analyses were integrated with functional experiments to investigate key lactylation-related genes. Results CoxBoost achieved the best overall performance and was used to construct the Lactylation Clinical Index. High Lactylation Clinical Index scores were associated with unfavourable survival outcomes, features of immune dysfunction, and metabolic alterations. The index was associated with clinical outcomes of targeted therapy and immunotherapy, with treatment-by-index interactions suggesting potential predictive value in specific treatment settings. Single-cell and spatial transcriptomic analyses identified ARF like GTPase 6 interacting protein 4 (ARL6IP4) as a key lactylation-related gene with relatively high expression in malignant cells. ARL6IP4 disruption reduced tumour cell viability, migration, invasion, and xenograft tumour growth, whereas overexpression produced opposite effects. Seahorse assays revealed alterations in cellular energy metabolism following ARL6IP4 disruption. Immunoprecipitation experiments suggested that ARL6IP4 may undergo lysine lactylation. Conclusions The Lactylation Clinical Index provides a framework for prognostic stratification and may have treatment-specific predictive value in ccRCC. The functional evidence supports further exploration of ARL6IP4 as a potential therapeutic target.",
+      "date": "2026-12-01",
+      "dateLabel": "Published",
+      "doi": "10.1002/ctm2.70958",
+      "url": "https://doi.org/10.1002/ctm2.70958",
+      "source": "Europe PMC",
+      "venue": "Clinical and translational medicine",
+      "publicationType": "Journal article",
+      "version": "",
+      "license": "",
+      "publishedDoi": "",
+      "pmcid": "",
+      "openAccess": false,
+      "inEuropePmc": false,
+      "categories": [
+        "Single-cell immunology",
+        "Immunotherapy"
+      ],
+      "relevanceScore": 4,
+      "firstSeen": "2026-12-28"
+    }
+  ]
+}
