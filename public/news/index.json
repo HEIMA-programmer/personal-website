@@ -1,7 +1,12 @@
 {
   "version": 2,
-  "latest": "2026-12-30",
+  "latest": "2026-12-31",
   "editions": [
+    {
+      "date": "2026-12-31",
+      "count": 48,
+      "status": "complete"
+    },
     {
       "date": "2026-12-30",
       "count": 38,
